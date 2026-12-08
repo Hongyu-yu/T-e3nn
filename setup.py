@@ -24,19 +24,18 @@ def find_version(*file_paths):
 
 
 setup(
-    name="e3nn",
-    version=find_version("e3nn", "__init__.py"),
-    description="Equivariant convolutional neural networks "
-    "for the group E(3) of 3 dimensional rotations, translations, and mirrors.",
+    name="te3nn",
+    version=find_version("te3nn", "__init__.py"),
+    description="T-e3nn: An Accelerated Equivariant Tensor-Product Library with Unified Magnetic Symmetry for Materials.",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://e3nn.org",
-    packages=find_packages(exclude=["tests.*", "tests"]),
+    url="https://github.com/Hongyu-yu/T-e3nn",
+    packages=find_packages(include=["te3nn", "te3nn.*"]),
     install_requires=[
-        "sympy",
-        "scipy",  # only for SphericalTensor.find_peaks
-        "torch>=1.8.0",  # >= 1.8 is required for FX
-        "opt_einsum_fx>=0.1.4",  # optimization of TensorProduct FX code
+        "sympy>=1.12",
+        "scipy>=1.11",
+        "torch>=2.0.0",
+        "opt_einsum_fx>=0.1.4",
     ],
     extras_require={
         "dev": [
@@ -49,15 +48,14 @@ setup(
         "Programming Language :: Python",
         "Programming Language :: Python :: 3",
         "Programming Language :: Python :: 3 :: Only",
-        "Programming Language :: Python :: 3.7",
-        "Programming Language :: Python :: 3.8",
-        "Programming Language :: Python :: 3.9",
         "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
         "License :: OSI Approved :: MIT License",
         "Operating System :: POSIX",
         "Operating System :: MacOS",
     ],
-    python_requires=">=3.7",
+    python_requires=">=3.10",
     license="MIT",
-    license_files="LICENSE",
+    license_files=["LICENSE"],
 )

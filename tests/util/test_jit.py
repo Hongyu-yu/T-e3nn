@@ -3,10 +3,10 @@ import warnings
 
 import torch
 
-from e3nn.o3 import Linear, Irreps
-from e3nn.nn import FullyConnectedNet
-from e3nn.util.jit import script, trace_module, compile_mode, compile
-from e3nn.util.test import assert_equivariant, assert_auto_jitable
+from te3nn.o3 import Linear, Irreps
+from te3nn.nn import FullyConnectedNet
+from te3nn.util.jit import script, trace_module, compile_mode, compile
+from te3nn.util.test import assert_equivariant, assert_auto_jitable
 
 
 def test_submod_tracing():

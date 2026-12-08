@@ -8,21 +8,21 @@ from unittest.mock import patch
 import pytest
 import torch
 
-import e3nn
-from e3nn import o3
-from e3nn.util.test import assert_equivariant
+import te3nn
+from te3nn import o3
+from te3nn.util.test import assert_equivariant
 
-codegen = importlib.import_module("e3nn.o3._tensor_product._codegen")
+codegen = importlib.import_module("te3nn.o3._tensor_product._codegen")
 
 
 @contextmanager
 def _raw_graphs():
-    defaults = e3nn.get_optimization_defaults()
+    defaults = te3nn.get_optimization_defaults()
     try:
-        e3nn.set_optimization_defaults(jit_script_fx=False)
+        te3nn.set_optimization_defaults(jit_script_fx=False)
         yield
     finally:
-        e3nn.set_optimization_defaults(**defaults)
+        te3nn.set_optimization_defaults(**defaults)
 
 
 def _module(count=18, mul=2, shared=False, optimize=True, specialized=True, duplicate=False, zero=False, right=False):

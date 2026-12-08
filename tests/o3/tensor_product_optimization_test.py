@@ -5,9 +5,9 @@ import io
 import pytest
 import torch
 
-import e3nn
-from e3nn import o3
-from e3nn.util.test import assert_equivariant
+import te3nn
+from te3nn import o3
+from te3nn.util.test import assert_equivariant
 
 
 def _dense_reference(module, x, y, weight):
@@ -218,12 +218,12 @@ def test_triangle_zero_paths(mode, weighted, mul, float_tolerance):
 @pytest.mark.skipif(not hasattr(torch, "compile") or not hasattr(torch, "export"), reason="Requires PyTorch compile/export")
 def test_triangle_compile_export(float_tolerance):
     torch._dynamo.reset()
-    defaults = e3nn.get_optimization_defaults()
+    defaults = te3nn.get_optimization_defaults()
     try:
-        e3nn.set_optimization_defaults(jit_script_fx=False)
+        te3nn.set_optimization_defaults(jit_script_fx=False)
         module = _triangle("u<vw", True, shared=False)
     finally:
-        e3nn.set_optimization_defaults(**defaults)
+        te3nn.set_optimization_defaults(**defaults)
     args = (torch.randn(2, 12), torch.randn(2, 12), torch.randn(2, module.weight_numel))
     expected = module(*args)
     compiled = torch.compile(module, backend="aot_eager", fullgraph=True)
@@ -342,12 +342,12 @@ def test_uvuv_layout_and_script(ells, layout, float_tolerance):
 @pytest.mark.parametrize("ells", [(0, 0, 0), (0, 2, 2), (2, 0, 2), (2, 2, 0)])
 def test_uvuv_compile_export(ells, float_tolerance):
     torch._dynamo.reset()
-    defaults = e3nn.get_optimization_defaults()
+    defaults = te3nn.get_optimization_defaults()
     try:
-        e3nn.set_optimization_defaults(jit_script_fx=False)
+        te3nn.set_optimization_defaults(jit_script_fx=False)
         module = _uvuv(ells, True, shared=False)
     finally:
-        e3nn.set_optimization_defaults(**defaults)
+        te3nn.set_optimization_defaults(**defaults)
     args = (
         torch.randn(2, module.irreps_in1.dim),
         torch.randn(2, module.irreps_in2.dim),

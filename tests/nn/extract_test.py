@@ -4,8 +4,8 @@ import copy
 
 import torch
 
-from e3nn.nn import Extract, ExtractIr
-from e3nn.util.test import assert_auto_jitable, assert_equivariant
+from te3nn.nn import Extract, ExtractIr
+from te3nn.util.test import assert_auto_jitable, assert_equivariant
 
 
 def test_extract():

@@ -1,0 +1,78 @@
+# T-e3nn (te3nn==1.0.0) Live H100 cpc_test_run.py --require-native Transcript
+# UTC: 2026-12-03T06:05:31Z
+# GPU: NVIDIA H100 80GB HBM3, GPU-5d4b267b-348c-feb3-84ce-b8b25a3a0188, 595.58.03
+# ENV: CUBLAS_WORKSPACE_CONFIG=:4096:8 NVIDIA_TF32_OVERRIDE=0
+
+>>> COLD RUN (fresh CACHE_DIR=/tmp/tmp.TObeUTYdv9)
+==============================================================================
+T-e3nn Official CPC Program Library Verification & Test Run
+==============================================================================
+  te3nn version : 1.0.0 (/tmp/te3nn_h100_coexist_venv/lib/python3.10/site-packages/te3nn)
+  Namespace     : te3nn isolated (e3nn in sys.modules: False)
+  PyTorch       : 2.11.0+cu128
+  Device        : NVIDIA H100 80GB HBM3
+  Backend mode  : native-triton (asserted)
+  IEEE / Det    : allow_tf32=False, deterministic_algorithms=True
+
+[Test 1] Unified Symmetry Equivariance (O(3), G_SOC, G_noSOC) & Orthogonal Couple
+  O(3)     inversion+rotation rel_l2 : 6.566e-16  [PASS]
+  G_SOC    O(3)xZ2^T          rel_l2 : 6.514e-16  [PASS]
+  G_noSOC  O(3)lat x O(3)spin rel_l2 : 2.671e-16  [PASS]
+  Couple   norm / intertwine  rel_l2 : 2.106e-16 / 2.246e-15  [PASS]
+
+[Test 2] Smooth BipolarSphericalHarmonics at Collinear Spin Singularity
+  Collinear (theta=0, 1e-8 rad) finite values & grads : YES
+  Analytical vs central FD gradient rel_l2            : 6.151e-12  [PASS]
+
+[Test 3] S-Form Graph Convolution Parity (O(3)/G_SOC o0-o2; G_noSOC o0-o1) & Bitwise Determinism
+  O(3)    (backend=triton) rel_l2 o0=1.45e-16, o1=3.23e-16, o2=4.27e-16 | diff_bytes=0  [PASS]
+  G_SOC   (backend=triton) rel_l2 o0=1.47e-16, o1=2.57e-16, o2=2.73e-16 | diff_bytes=0  [PASS]
+  G_noSOC (backend=triton, factorized-dual) rel_l2 o0=2.03e-16, o1=5.59e-16 | diff_bytes=0  [PASS]
+
+[Test 4] Conservative Energy, Forces, Virial Stress & Spin Torques (16-Atom BCC)
+  Total energy E                                      : +1.48443585
+  Force  autograd vs central FD rel_l2                : 2.085e-10  [PASS]
+  Stress autograd vs central FD rel_l2                : 3.648e-11  [PASS]
+  Torque autograd vs central FD rel_l2                : 7.206e-11  [PASS]
+  Conservation ||sum F_i|| / ||sum tau_i||            : 1.57e-16 / 5.78e-16  [PASS]
+
+==============================================================================
+ALL CPC TEST RUN CHECKS PASSED (wall time: 144.50 s)
+==============================================================================
+
+>>> WARM RUN (reusing CACHE_DIR=/tmp/tmp.TObeUTYdv9)
+==============================================================================
+T-e3nn Official CPC Program Library Verification & Test Run
+==============================================================================
+  te3nn version : 1.0.0 (/tmp/te3nn_h100_coexist_venv/lib/python3.10/site-packages/te3nn)
+  Namespace     : te3nn isolated (e3nn in sys.modules: False)
+  PyTorch       : 2.11.0+cu128
+  Device        : NVIDIA H100 80GB HBM3
+  Backend mode  : native-triton (asserted)
+  IEEE / Det    : allow_tf32=False, deterministic_algorithms=True
+
+[Test 1] Unified Symmetry Equivariance (O(3), G_SOC, G_noSOC) & Orthogonal Couple
+  O(3)     inversion+rotation rel_l2 : 8.058e-16  [PASS]
+  G_SOC    O(3)xZ2^T          rel_l2 : 6.514e-16  [PASS]
+  G_noSOC  O(3)lat x O(3)spin rel_l2 : 2.671e-16  [PASS]
+  Couple   norm / intertwine  rel_l2 : 2.106e-16 / 2.246e-15  [PASS]
+
+[Test 2] Smooth BipolarSphericalHarmonics at Collinear Spin Singularity
+  Collinear (theta=0, 1e-8 rad) finite values & grads : YES
+  Analytical vs central FD gradient rel_l2            : 6.151e-12  [PASS]
+
+[Test 3] S-Form Graph Convolution Parity (O(3)/G_SOC o0-o2; G_noSOC o0-o1) & Bitwise Determinism
+  O(3)    (backend=triton) rel_l2 o0=1.45e-16, o1=3.23e-16, o2=4.27e-16 | diff_bytes=0  [PASS]
+  G_SOC   (backend=triton) rel_l2 o0=1.47e-16, o1=2.57e-16, o2=2.73e-16 | diff_bytes=0  [PASS]
+  G_noSOC (backend=triton, factorized-dual) rel_l2 o0=2.03e-16, o1=5.59e-16 | diff_bytes=0  [PASS]
+
+[Test 4] Conservative Energy, Forces, Virial Stress & Spin Torques (16-Atom BCC)
+  Total energy E                                      : +1.48443585
+  Force  autograd vs central FD rel_l2                : 2.085e-10  [PASS]
+  Stress autograd vs central FD rel_l2                : 3.648e-11  [PASS]
+  Torque autograd vs central FD rel_l2                : 7.206e-11  [PASS]
+  Conservation ||sum F_i|| / ||sum tau_i||            : 1.57e-16 / 5.78e-16  [PASS]
+
+==============================================================================
+ALL CPC TEST RUN CHECKS PASSED (wall time: 10.80 s)
+==============================================================================

@@ -7,7 +7,7 @@ import pickle
 import numpy as np
 from torchvision import datasets
 
-from e3nn.o3 import s2_grid
+from te3nn.o3 import s2_grid
 
 NORTHPOLE_EPSILON = 1e-3
 

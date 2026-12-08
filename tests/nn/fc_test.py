@@ -1,8 +1,8 @@
 import torch
 
 import pytest
-from e3nn.nn import FullyConnectedNet
-from e3nn.util.test import assert_auto_jitable
+from te3nn.nn import FullyConnectedNet
+from te3nn.util.test import assert_auto_jitable
 
 
 @pytest.mark.parametrize("act", [None, torch.tanh])

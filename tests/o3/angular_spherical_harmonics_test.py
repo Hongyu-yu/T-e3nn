@@ -1,9 +1,9 @@
 import math
 
 import torch
-from e3nn import o3
+from te3nn import o3
 
-from e3nn.util.test import assert_auto_jitable
+from te3nn.util.test import assert_auto_jitable
 
 
 def test_jit(float_tolerance):

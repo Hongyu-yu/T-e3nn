@@ -1,7 +1,7 @@
 import pytest
 
-from e3nn import o3
-from e3nn.o3 import irrep
+from te3nn import o3
+from te3nn.o3 import irrep
 
 
 def test_creation():
@@ -20,7 +20,7 @@ def test_creation():
     o3.Irreps([(16, "3e"), "1e", (256, (1, -1))])
 
     assert irrep.l0e == o3.Irrep("0e")
-    from e3nn.o3.irrep import l1o
+    from te3nn.o3.irrep import l1o
 
     assert l1o == o3.Irrep("1o")
 
@@ -41,7 +41,7 @@ def test_time_reversal_creation():
     o3.Irreps([(16, "3eo"), "1eo", (256, (1, -1, -1))])
 
     assert irrep.l0eo == o3.Irrep("0eo")
-    from e3nn.o3.irrep import l1oo
+    from te3nn.o3.irrep import l1oo
 
     assert l1oo == o3.Irrep("1oo")
 

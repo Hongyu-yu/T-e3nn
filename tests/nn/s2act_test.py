@@ -2,9 +2,9 @@ import itertools
 
 import pytest
 import torch
-from e3nn import io
-from e3nn.nn import S2Activation
-from e3nn.util.test import assert_equivariant
+from te3nn import io
+from te3nn.nn import S2Activation
+from te3nn.util.test import assert_equivariant
 
 
 @pytest.mark.parametrize(

@@ -76,20 +76,20 @@ jobs:
     - name: Verify the CPU runtime and graph extensions
       run: |
         uv run --no-project --no-python-downloads --python .venv/bin/python python - <<'PY'
-        import e3nn
+        import te3nn
         import torch
         import torch_cluster
         import torch_geometric
         import torch_scatter
         assert torch.__version__ == "2.11.0+cpu" and torch.version.cuda is None
         assert not torch.cuda.is_available()
-        assert e3nn.__version__ == "0.5.0+spin"
+        assert te3nn.__version__ == "2.0.0"
         assert torch_geometric.__version__ == "2.7.0"
         values = torch.tensor([1.0, 2.0, 3.0])
         index = torch.tensor([0, 1, 0])
         assert torch.equal(torch_scatter.scatter(values, index, dim_size=2), torch.tensor([4.0, 2.0]))
         assert torch_cluster.radius_graph(torch.tensor([[0., 0., 0.], [1., 0., 0.]]), r=2.).shape == (2, 2)
-        print("CPU_RUNTIME_VERIFIED", torch.__version__, e3nn.__version__)
+        print("CPU_RUNTIME_VERIFIED", torch.__version__, te3nn.__version__)
         PY
     - name: Check formatting and lint
       run: |
@@ -98,33 +98,57 @@ jobs:
     - name: Run the complete tests, package doctests, and benchmark contracts
       run: |
         uv run --no-project --no-python-downloads --python .venv/bin/python python - <<'PY'
-        import random
-        import coverage
-        import numpy as np
-        import pytest
-        import torch
-        random.seed(0)
-        np.random.seed(0)
-        torch.manual_seed(0)
-        cov = coverage.Coverage(source=["e3nn"])
-        cov.start()
-        try:
-            status = pytest.main([
-                "tests", "e3nn", "benchmarks/test_tensor_product.py", "--doctest-modules",
-                "--confcutdir=.", "--rootdir=.", "-c", "pyproject.toml", "-q", "-ra",
-                "-p", "no:cacheprovider", "--junitxml=test-results.xml",
-            ])
-        finally:
-            cov.stop()
-            cov.save()
-        raise SystemExit(status)
+        import glob
+        import json
+        import subprocess
+        import sys
+
+        tp_files = sorted(glob.glob("tests/o3/tensor_product*.py"))
+        assert tp_files, "Missing tests/o3/tensor_product*.py"
+        # Run in separate processes so C++ TorchScript compilation units are
+        # released between shards and peak RSS stays well below the runner cap.
+        shards = [
+            ("core", ["tests", "--ignore=tests/kernels", "--ignore=tests/o3", "te3nn"]),
+            ("kernels", ["tests/kernels"]),
+            ("o3-general", ["tests/o3", "--ignore-glob=tests/o3/tensor_product*"]),
+            ("o3-tp-f32", tp_files + ["-k", "not float64"]),
+            ("o3-tp-f64", tp_files + ["-k", "float64"]),
+            ("benchmarks", ["benchmarks/test_tensor_product.py", "benchmarks/test_cluster.py"]),
+        ]
+        runner = "\n".join([
+            "import json, random, sys, coverage, numpy as np, pytest, torch",
+            "random.seed(0)",
+            "np.random.seed(0)",
+            "torch.manual_seed(0)",
+            "cov = coverage.Coverage(source=['te3nn'], data_suffix=True)",
+            "cov.start()",
+            "try:",
+            "    status = pytest.main(json.loads(sys.argv[1]))",
+            "finally:",
+            "    cov.stop()",
+            "    cov.save()",
+            "raise SystemExit(status)",
+        ])
+        common = ["--doctest-modules", "--confcutdir=.", "--rootdir=.", "-c", "pyproject.toml", "-q", "-ra", "-p", "no:cacheprovider"]
+        failed = []
+        for name, targets in shards:
+            print(f"::group::pytest shard [{name}]", flush=True)
+            args = targets + common + [f"--junitxml=test-results-{name}.xml"]
+            proc = subprocess.run([sys.executable, "-c", runner, json.dumps(args)])
+            print("::endgroup::", flush=True)
+            if proc.returncode != 0:
+                failed.append((name, proc.returncode))
+        subprocess.run([sys.executable, "-m", "coverage", "combine"], check=not failed)
+        if failed:
+            print("Failed shards:", failed, flush=True)
+            raise SystemExit(1)
         PY
     - name: Preserve the four example doctests in an isolated process
       # Importing the whole examples tree also executes data-generator CLIs and
       # makes its conftest collide with tests/conftest under doctest collection.
       if: always()
       run: |
-        uv run --no-project --no-python-downloads --python .venv/bin/python coverage run --append --source=e3nn -m pytest \
+        uv run --no-project --no-python-downloads --python .venv/bin/python coverage run --append --source=te3nn -m pytest \
           examples/atom_types.py examples/tetris.py examples/tetris_gate.py examples/tetris_polynomial.py \
           --doctest-modules --confcutdir=examples --rootdir=examples -c pyproject.toml \
           -q -ra -p no:cacheprovider --junitxml=example-test-results.xml
@@ -140,7 +164,17 @@ jobs:
             "| Report | Tests | Failures | Errors | Skipped (including xfail) |",
             "| --- | ---: | ---: | ---: | ---: |",
         ]
-        for name in ["test-results.xml", "example-test-results.xml"]:
+        reports = [
+            "test-results-core.xml",
+            "test-results-kernels.xml",
+            "test-results-o3-general.xml",
+            "test-results-o3-tp-f32.xml",
+            "test-results-o3-tp-f64.xml",
+            "test-results-benchmarks.xml",
+            "example-test-results.xml",
+        ]
+        grand = [0, 0, 0, 0]
+        for name in reports:
             path = Path(name)
             if not path.is_file():
                 lines.append("| " + name + " | Not generated | — | — | — |")
@@ -151,7 +185,10 @@ jobs:
                 raise ValueError("No test suites in " + name)
             totals = [sum(int(suite.get(key, "0")) for suite in suites)
                       for key in ["tests", "failures", "errors", "skipped"]]
+            for i, val in enumerate(totals):
+                grand[i] += val
             lines.append("| " + name + " | " + " | ".join(map(str, totals)) + " |")
+        lines.append("| **Total** | " + " | ".join(f"**{v}**" for v in grand) + " |")
         lines.extend(["", "Full pytest output remains in this workflow's logs; no third-party artifact upload is used."])
         text = "\n".join(lines) + "\n"
         print(text, end="")

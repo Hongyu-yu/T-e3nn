@@ -2,9 +2,9 @@ import pytest
 
 import torch
 
-from e3nn import o3
-from e3nn.util.jit import compile_mode
-from e3nn.util.test import assert_equivariant, assert_auto_jitable, assert_normalized, random_irreps
+from te3nn import o3
+from te3nn.util.jit import compile_mode
+from te3nn.util.test import assert_equivariant, assert_auto_jitable, assert_normalized, random_irreps
 
 
 def test_assert_equivariant():

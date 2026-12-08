@@ -82,10 +82,10 @@ It imply that the two first moments of :math:`x \cdot w` (and therefore mean and
 Testing
 -------
 
-You can use ``e3nn.util.test.assert_normalized`` to check whether a function or module is normalized at initialization:
+You can use ``te3nn.util.test.assert_normalized`` to check whether a function or module is normalized at initialization:
 
 .. code::
 
-    from e3nn.util.test import assert_normalized
-    from e3nn import o3
+    from te3nn.util.test import assert_normalized
+    from te3nn import o3
     assert_normalized(o3.Linear("10x0e", "10x0e"))

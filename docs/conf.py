@@ -11,19 +11,19 @@
 # documentation root, use os.path.abspath to make it absolute, like shown here.
 import os
 import sys
-from e3nn import __version__, __file__
+from te3nn import __version__, __file__
 
 sys.path.insert(0, os.path.abspath("../"))
 
 
 # -- Project information -----------------------------------------------------
 
-project = "e3nn"
-copyright = "2020, e3nn Developers"
-author = "e3nn Developers"
+project = "T-e3nn"
+copyright = "2024--2026, T-e3nn Developers (based on e3nn)"
+author = "T-e3nn Developers"
 
 # The full version, including alpha/beta/rc tags
-release = "0.5.0"
+release = __version__
 
 # -- General configuration ---------------------------------------------------
 
@@ -104,11 +104,11 @@ def linkcode_resolve(domain, info):
 
     try:
         rel_path, line_start, line_end = find_source()
-        # __file__ is imported from e3nn
-        filename = f"e3nn/{rel_path}#L{line_start}-L{line_end}"
+        # __file__ is imported from te3nn
+        filename = f"te3nn/{rel_path}#L{line_start}-L{line_end}"
     except Exception:
         # no need to be relative to core here as module includes full path.
         filename = info["module"].replace(".", "/") + ".py"
 
     tag = __version__
-    return f"https://github.com/e3nn/e3nn/blob/{tag}/{filename}"
+    return f"https://github.com/Hongyu-yu/T-e3nn/blob/v{tag}/{filename}"

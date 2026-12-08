@@ -1,5 +1,5 @@
 import torch
-from e3nn.math import normalize2mom
+from te3nn.math import normalize2mom
 
 
 def test_device():

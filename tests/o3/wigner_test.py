@@ -1,7 +1,7 @@
 import pytest
 import torch
 
-from e3nn import o3
+from te3nn import o3
 
 
 def test_wigner_3j_symmetry():
@@ -30,6 +30,26 @@ def test_cartesian(float_tolerance):
     R = o3.angles_to_matrix(*abc)
     D = o3.wigner_D(1, *abc)
     assert (R - D).abs().max() < float_tolerance
+
+
+@pytest.mark.parametrize(
+    "device", ["cpu", pytest.param("cuda", marks=pytest.mark.skipif(not torch.cuda.is_available(), reason="CUDA"))]
+)
+def test_fp64_rotation_with_float32_default(device):
+    previous = torch.get_default_dtype()
+    try:
+        torch.set_default_dtype(torch.float32)
+        angles = torch.tensor([0.37, 1.12, 2.43], device=device, dtype=torch.float64)
+        rotation = o3.angles_to_matrix(*angles)
+        torch.testing.assert_close(o3.Irreps("1o").D_from_matrix(rotation), rotation, atol=1e-12, rtol=1e-12)
+
+        # A higher degree exercises nontrivial ladder roots as well as the real-to-complex basis.
+        actual = o3.Irreps("3o").D_from_matrix(rotation)
+        torch.set_default_dtype(torch.float64)
+        expected = o3.wigner_D(3, *angles.cpu())
+        torch.testing.assert_close(actual, expected.to(device), atol=1e-12, rtol=1e-12)
+    finally:
+        torch.set_default_dtype(previous)
 
 
 def commutator(A, B):

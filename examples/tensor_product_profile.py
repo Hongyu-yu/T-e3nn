@@ -3,8 +3,8 @@ import logging
 
 import torch
 
-from e3nn.o3 import Irreps, FullyConnectedTensorProduct
-from e3nn.util.jit import compile
+from te3nn.o3 import Irreps, FullyConnectedTensorProduct
+from te3nn.util.jit import compile
 
 
 logging.basicConfig(level=logging.DEBUG)

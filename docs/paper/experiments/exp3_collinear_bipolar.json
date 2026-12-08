@@ -1,0 +1,3255 @@
+{
+  "experiment": "P0-3",
+  "source_commit": "11d64d25c3d74c65171ad5683a50e1b6bc112325",
+  "job_id": "2398649",
+  "hostname": "e2",
+  "dtype": "fp64",
+  "torch_version": "2.11.0+cu128",
+  "device": "cpu",
+  "angles_per_variant": 161,
+  "legacy_zero_mapping": {
+    "feature_norm": 0.0,
+    "energy": 0.0
+  },
+  "verification": {
+    "rtol": 1e-09,
+    "atol": 1e-10,
+    "analytical_feature_and_jacobian_norms": "pass",
+    "hessian_symmetry": "pass",
+    "energy_symmetry_max_absolute_errors": {
+      "bipolar": {
+        "joint_rotation": 1.942890293094024e-16,
+        "lattice_inversion": 0.0,
+        "time_reversal": 0.0
+      },
+      "legacy_cross": {
+        "joint_rotation": 1.7763568394002505e-15,
+        "lattice_inversion": 0.0,
+        "time_reversal": 0.0
+      }
+    }
+  },
+  "rows": [
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0,
+      "feature_norm": 0.0,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0,
+      "field_norm": 2.1213203435596424,
+      "torque_norm": 2.1213203435596424,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1e-08,
+      "feature_norm": 2.1213203435596422e-08,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.5000000028125e-08,
+      "field_norm": 2.1213203515145937,
+      "torque_norm": 2.1213203515145937,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.106687888863989e-08,
+      "feature_norm": 2.3476395326182526e-08,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.6600318367406158e-08,
+      "field_norm": 2.121320352363291,
+      "torque_norm": 2.1213203523632904,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.2247580833582329e-08,
+      "feature_norm": 2.5981042381669353e-08,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.83713712925619e-08,
+      "field_norm": 2.1213203533025333,
+      "torque_norm": 2.121320353302533,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.3554249376408255e-08,
+      "feature_norm": 2.8752904943855426e-08,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 2.0331374116282978e-08,
+      "field_norm": 2.1213203543419814,
+      "torque_norm": 2.121320354341981,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.500032362751329e-08,
+      "feature_norm": 3.182049167102232e-08,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 2.2500485504553918e-08,
+      "field_norm": 2.1213203554923266,
+      "torque_norm": 2.1213203554923266,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.6600676487609296e-08,
+      "feature_norm": 3.5215352750017825e-08,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 2.4901014808921507e-08,
+      "field_norm": 2.1213203567653993,
+      "torque_norm": 2.1213203567653993,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.8371767615786394e-08,
+      "feature_norm": 3.8972404390517906e-08,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 2.7557651518607607e-08,
+      "field_norm": 2.1213203581742937,
+      "torque_norm": 2.121320358174293,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 2.0331812717414403e-08,
+      "feature_norm": 4.313028793889582e-08,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 3.049771919238546e-08,
+      "field_norm": 2.1213203597335,
+      "torque_norm": 2.1213203597334997,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 2.2500970893013348e-08,
+      "feature_norm": 4.7731767305192584e-08,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 3.3751456481915116e-08,
+      "field_norm": 2.121320361459055,
+      "torque_norm": 2.1213203614590546,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 2.4901551974979007e-08,
+      "feature_norm": 5.2824168790730744e-08,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 3.7352328136868045e-08,
+      "field_norm": 2.1213203633687057,
+      "torque_norm": 2.121320363368705,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 2.7558245984626415e-08,
+      "feature_norm": 5.845986784000882e-08,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 4.133736919053687e-08,
+      "field_norm": 2.1213203654820925,
+      "torque_norm": 2.1213203654820925,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 3.0498377069520643e-08,
+      "feature_norm": 6.469682772312703e-08,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 4.574756586588592e-08,
+      "field_norm": 2.1213203678209527,
+      "torque_norm": 2.1213203678209522,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 3.37521845328457e-08,
+      "feature_norm": 7.159919568910466e-08,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 5.0628277119671324e-08,
+      "field_norm": 2.1213203704093404,
+      "torque_norm": 2.12132037040934,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 3.7353133845202783e-08,
+      "feature_norm": 7.923796272153486e-08,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 5.602970116022008e-08,
+      "field_norm": 2.121320373273878,
+      "torque_norm": 2.1213203732738775,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 4.1338260837601486e-08,
+      "feature_norm": 8.769169368217886e-08,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 6.200739173701676e-08,
+      "field_norm": 2.121320376444027,
+      "torque_norm": 2.1213203764440256,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 4.574855261567401e-08,
+      "feature_norm": 9.704733535203792e-08,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 6.862282951214757e-08,
+      "field_norm": 2.121320379952393,
+      "torque_norm": 2.1213203799523916,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 5.062936911282339e-08,
+      "feature_norm": 1.0740111068062242e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 7.594405439017247e-08,
+      "field_norm": 2.1213203838350587,
+      "torque_norm": 2.121320383835057,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 5.6030909617986174e-08,
+      "feature_norm": 1.1885950844078562e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 8.404636530995311e-08,
+      "field_norm": 2.121320388131958,
+      "torque_norm": 2.1213203881319562,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 6.200872907625809e-08,
+      "feature_norm": 1.3154037846774448e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 9.30130946958165e-08,
+      "field_norm": 2.121320392887284,
+      "torque_norm": 2.121320392887282,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 6.862430947254298e-08,
+      "feature_norm": 1.4557414374683797e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.0293646553330384e-07,
+      "field_norm": 2.121320398149946,
+      "torque_norm": 2.1213203981499436,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 7.594569217491763e-08,
+      "feature_norm": 1.6110514181637093e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.1391853988455549e-07,
+      "field_norm": 2.1213204039740705,
+      "torque_norm": 2.1213204039740674,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 8.404817774137397e-08,
+      "feature_norm": 1.7829310928189314e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.2607226859883788e-07,
+      "field_norm": 2.121320410419558,
+      "torque_norm": 2.1213204104195547,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 9.301510038746647e-08,
+      "feature_norm": 1.973148247101747e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.3952265301452075e-07,
+      "field_norm": 2.1213204175527016,
+      "torque_norm": 2.121320417552697,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.0293868508027706e-07,
+      "feature_norm": 2.1836592680007075e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.5440803060064516e-07,
+      "field_norm": 2.1213204254468647,
+      "torque_norm": 2.1213204254468594,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.1392099607392682e-07,
+      "feature_norm": 2.416629265301985e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.7088149776095043e-07,
+      "field_norm": 2.1213204341832395,
+      "torque_norm": 2.121320434183233,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.2607498664233685e-07,
+      "feature_norm": 2.674454339783986e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.8911248443394598e-07,
+      "field_norm": 2.1213204438516797,
+      "torque_norm": 2.121320443851671,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.395256608057634e-07,
+      "feature_norm": 2.9597862271586715e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 2.0928849668385344e-07,
+      "field_norm": 2.121320454551626,
+      "torque_norm": 2.1213204545516153,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.544113589994833e-07,
+      "feature_norm": 3.275559571222939e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 2.3161704520503058e-07,
+      "field_norm": 2.121320466393126,
+      "torque_norm": 2.121320466393114,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.7088518090775732e-07,
+      "feature_norm": 3.625022106724936e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 2.563277795746255e-07,
+      "field_norm": 2.1213204794979714,
+      "torque_norm": 2.1213204794979554,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.891165600969468e-07,
+      "feature_norm": 4.0117680623767046e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 2.836748502043453e-07,
+      "field_norm": 2.1213204940009445,
+      "torque_norm": 2.1213204940009254,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 2.0929300664290975e-07,
+      "feature_norm": 4.4397751275636454e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 3.1393952228411426e-07,
+      "field_norm": 2.1213205100512096,
+      "torque_norm": 2.1213205100511865,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 2.3162203567563816e-07,
+      "feature_norm": 4.913445362954241e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 3.4743306860216996e-07,
+      "field_norm": 2.1213205278138436,
+      "torque_norm": 2.121320527813815,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 2.5633330167625155e-07,
+      "feature_norm": 5.437650475776373e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 3.8449997099439967e-07,
+      "field_norm": 2.121320547471535,
+      "torque_norm": 2.1213205474715,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 2.8368096047762684e-07,
+      "feature_norm": 6.017781925417206e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 4.2552146334999664e-07,
+      "field_norm": 2.121320569226464,
+      "torque_norm": 2.1213205692264214,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 3.1394628326189353e-07,
+      "feature_norm": 6.659806374683818e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 4.709194526134706e-07,
+      "field_norm": 2.1213205933023818,
+      "torque_norm": 2.1213205933023294,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 3.4744054943980087e-07,
+      "feature_norm": 7.370327057041744e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 5.211608581107664e-07,
+      "field_norm": 2.1213206199469066,
+      "torque_norm": 2.1213206199468426,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 3.845082481652768e-07,
+      "feature_norm": 8.15665169099461e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 5.767624138297551e-07,
+      "field_norm": 2.12132064943408,
+      "torque_norm": 2.121320649434002,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 4.25530621412821e-07,
+      "feature_norm": 9.026867640105661e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 6.382959830469243e-07,
+      "field_norm": 2.121320682067179,
+      "torque_norm": 2.1213206820670836,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 4.709295850583362e-07,
+      "feature_norm": 9.989925091683126e-07,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 7.063944399616051e-07,
+      "field_norm": 2.1213207181818334,
+      "torque_norm": 2.1213207181817157,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 5.211720682918034e-07,
+      "feature_norm": 1.1055729109624076e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 7.817581788308859e-07,
+      "field_norm": 2.121320758149484,
+      "torque_norm": 2.12132075814934,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 5.767748159927345e-07,
+      "feature_norm": 1.223524150818189e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 8.651623175522629e-07,
+      "field_norm": 2.1213208023811987,
+      "torque_norm": 2.1213208023810224,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 6.383097034609151e-07,
+      "feature_norm": 1.35405935944307e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 9.574646697836046e-07,
+      "field_norm": 2.121320851331902,
+      "torque_norm": 2.121320851331686,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 7.06409618164559e-07,
+      "feature_norm": 1.4985210938985532e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.059614567594592e-06,
+      "field_norm": 2.1213209055050526,
+      "torque_norm": 2.1213209055047884,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 7.817749689997524e-07,
+      "feature_norm": 1.6583951458247144e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.1726626253916626e-06,
+      "field_norm": 2.121320965457821,
+      "torque_norm": 2.1213209654574974,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 8.651808900090446e-07,
+      "feature_norm": 1.8353258228349946e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.2977715455397096e-06,
+      "field_norm": 2.121321031806825,
+      "torque_norm": 2.121321031806428,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 9.574852126495767e-07,
+      "feature_norm": 2.0311328602507668e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.4362280768179387e-06,
+      "field_norm": 2.121321105234465,
+      "torque_norm": 2.1213211052339784,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.0596372886056478e-06,
+      "feature_norm": 2.24783013711312e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.5894562487044444e-06,
+      "field_norm": 2.121321186495944,
+      "torque_norm": 2.121321186495348,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.1726877538885432e-06,
+      "feature_norm": 2.4876463889664593e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.7590320176064462e-06,
+      "field_norm": 2.121321276427038,
+      "torque_norm": 2.121321276426309,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.297799334647565e-06,
+      "feature_norm": 2.7530481304452743e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.9466994756754256e-06,
+      "field_norm": 2.1213213759526908,
+      "torque_norm": 2.1213213759517977,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.4362588058302033e-06,
+      "feature_norm": 3.046765023423241e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 2.1543887889181334e-06,
+      "field_norm": 2.121321486096526,
+      "torque_norm": 2.121321486095432,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.5894902256865416e-06,
+      "feature_norm": 3.371817951636648e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 2.384236049101077e-06,
+      "field_norm": 2.1213216079913746,
+      "torque_norm": 2.1213216079900348,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.759069582234984e-06,
+      "feature_norm": 3.7315500905301084e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 2.6386052436302447e-06,
+      "field_norm": 2.121321742890926,
+      "torque_norm": 2.121321742889285,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.9467410023284936e-06,
+      "feature_norm": 4.1296612918785145e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 2.920112569372295e-06,
+      "field_norm": 2.121321892182627,
+      "torque_norm": 2.121321892180617,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 2.1544346900318822e-06,
+      "feature_norm": 4.570246136831709e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 3.2316533404921825e-06,
+      "field_norm": 2.121322057401944,
+      "torque_norm": 2.121322057399482,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 2.3842867788067263e-06,
+      "feature_norm": 5.057836048758205e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 3.5764317670632936e-06,
+      "field_norm": 2.1213222402481606,
+      "torque_norm": 2.1213222402451457,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 2.638661301683931e-06,
+      "feature_norm": 5.597445899019194e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 3.957993910733841e-06,
+      "field_norm": 2.1213224426018544,
+      "torque_norm": 2.1213224425981623,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 2.920174505387695e-06,
+      "feature_norm": 6.19462558501433e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 4.3802641564119505e-06,
+      "field_norm": 2.1213226665442364,
+      "torque_norm": 2.1213226665397142,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 3.2317217584819514e-06,
+      "feature_norm": 6.85551711098017e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 4.847585575096667e-06,
+      "field_norm": 2.121322914378559,
+      "torque_norm": 2.12132291437302,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 3.5765073302902093e-06,
+      "feature_norm": 7.586917758618631e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 5.364764593006443e-06,
+      "field_norm": 2.1213231886538018,
+      "torque_norm": 2.1213231886470183,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 3.958077346865453e-06,
+      "feature_norm": 8.396349997266336e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 5.9371204264510066e-06,
+      "field_norm": 2.121323492190891,
+      "torque_norm": 2.121323492182583,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 4.380356262962907e-06,
+      "feature_norm": 9.292138852632387e-06,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 6.570539790913625e-06,
+      "field_norm": 2.1213238281117124,
+      "torque_norm": 2.1213238281015365,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 4.8476872251305616e-06,
+      "feature_norm": 1.0283497529843373e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 7.2715374470624515e-06,
+      "field_norm": 2.1213241998712165,
+      "torque_norm": 2.1213241998587535,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 5.3648767410526705e-06,
+      "feature_norm": 1.1380622171430391e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 8.047323206450464e-06,
+      "field_norm": 2.121324611292956,
+      "torque_norm": 2.121324611277692,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 5.937244114571085e-06,
+      "feature_norm": 1.2594796724845401e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 8.905876086110836e-06,
+      "field_norm": 2.121325066608414,
+      "torque_norm": 2.1213250665897196,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 6.570676154824818e-06,
+      "feature_norm": 1.3938508998071835e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 9.856026374793373e-06,
+      "field_norm": 2.1213255705005163,
+      "torque_norm": 2.12132557047762,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 7.27168772219203e-06,
+      "feature_norm": 1.5425579096962886e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.0907546454972573e-05,
+      "field_norm": 2.121326128151803,
+      "torque_norm": 2.1213261281237608,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 8.047488733750887e-06,
+      "feature_norm": 1.707130156528852e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.2071251314829609e-05,
+      "field_norm": 2.121326745297729,
+      "torque_norm": 2.1213267452633837,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 8.906058317411505e-06,
+      "feature_norm": 1.889260268940383e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.335910978409293e-05,
+      "field_norm": 2.121327428285651,
+      "torque_norm": 2.1213274282435863,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 9.856226877395709e-06,
+      "feature_norm": 2.0908214585420322e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.4784367637944011e-05,
+      "field_norm": 2.1213281841401117,
+      "torque_norm": 2.1213281840885925,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.0907766915109564e-05,
+      "feature_norm": 2.3138867859369876e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.6361683835290258e-05,
+      "field_norm": 2.1213290206350894,
+      "torque_norm": 2.121329020571991,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.2071493539503045e-05,
+      "feature_norm": 2.560750482187468e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 1.810728129283375e-05,
+      "field_norm": 2.12132994637395,
+      "torque_norm": 2.1213299462966697,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.3359375700667907e-05,
+      "feature_norm": 2.833951545024021e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 2.0039113745914284e-05,
+      "field_norm": 2.1213309708779367,
+      "torque_norm": 2.121330970783286,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.4784659290713009e-05,
+      "feature_norm": 3.136299852484499e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 2.217705041261636e-05,
+      "field_norm": 2.121332104684089,
+      "torque_norm": 2.1213321045681655,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.636200337801254e-05,
+      "feature_norm": 3.4709050625620906e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 2.454308036081093e-05,
+      "field_norm": 2.1213333594536268,
+      "torque_norm": 2.1213333593116483,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 1.8107630975998157e-05,
+      "feature_norm": 3.841208596095649e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 2.7161538680534657e-05,
+      "field_norm": 2.121334748091878,
+      "torque_norm": 2.1213347479179885,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 2.0039495897155573e-05,
+      "feature_norm": 4.2510190318470874e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 3.0059356788489034e-05,
+      "field_norm": 2.121336284881011,
+      "torque_norm": 2.1213362846680384,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 2.217746740832167e-05,
+      "feature_norm": 4.704551277804722e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 3.32663394397726e-05,
+      "field_norm": 2.121337985626934,
+      "torque_norm": 2.121337985366094,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 2.4543534586465432e-05,
+      "feature_norm": 5.2064699215901645e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 3.6815471296808504e-05,
+      "field_norm": 2.1213398678218485,
+      "torque_norm": 2.121339867502383,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 2.716203247675567e-05,
+      "feature_norm": 5.7619372058284455e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 4.0743256209625895e-05,
+      "field_norm": 2.121341950824164,
+      "torque_norm": 2.121341950432895,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 3.005989237895584e-05,
+      "feature_norm": 6.376666121908925e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 4.5090092698335936e-05,
+      "field_norm": 2.1213442560575992,
+      "torque_norm": 2.1213442555783892,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 3.326691883634535e-05,
+      "feature_norm": 7.05697916820704e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 4.990068950128263e-05,
+      "field_norm": 2.1213468072315234,
+      "torque_norm": 2.121346806644606,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 3.68160961760047e-05,
+      "feature_norm": 7.809873377096429e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 5.5224525464795216e-05,
+      "field_norm": 2.121349630584806,
+      "torque_norm": 2.121349629865974,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 4.074392775323614e-05,
+      "feature_norm": 8.64309227955506e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 6.111635850697072e-05,
+      "field_norm": 2.1213527551556908,
+      "torque_norm": 2.1213527542752932,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 4.5090811389255796e-05,
+      "feature_norm": 9.565205547522614e-05,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 6.763678889319654e-05,
+      "field_norm": 2.1213562130804453,
+      "torque_norm": 2.12135621200217,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 4.990145486353981e-05,
+      "feature_norm": 0.00010585697133131686,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 7.485288262039284e-05,
+      "field_norm": 2.1213600399238914,
+      "torque_norm": 2.121360038603262,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 5.5225335734172506e-05,
+      "feature_norm": 0.000117150628113263,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 8.283886132600588e-05,
+      "field_norm": 2.1213642750451847,
+      "torque_norm": 2.1213642734277305,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 6.111721021545639e-05,
+      "feature_norm": 0.00012964918129094544,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 9.167686582299968e-05,
+      "field_norm": 2.121368962002626,
+      "torque_norm": 2.121368960021632,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 6.763767634660005e-05,
+      "feature_norm": 0.00014348117871574456,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.00010145780112058227,
+      "field_norm": 2.1213741490016607,
+      "torque_norm": 2.1213741465754157,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 7.485379724368442e-05,
+      "feature_norm": 0.0001587888827374317,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.00011228227163000353,
+      "field_norm": 2.121379889390669,
+      "torque_norm": 2.121379886419098,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 8.283979084506619e-05,
+      "feature_norm": 0.00017572973337487587,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0001242616161841782,
+      "field_norm": 2.1213862422096583,
+      "torque_norm": 2.1213862385701914,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 9.167779324426052e-05,
+      "feature_norm": 0.00019447796758927926,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.00013751905352874934,
+      "field_norm": 2.121393272797488,
+      "torque_norm": 2.1213932683400074,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.00010145870346120005,
+      "feature_norm": 0.0002152264113141767,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.00015219095008120738,
+      "field_norm": 2.1214010534638845,
+      "torque_norm": 2.121401048004529,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.00011228311834035287,
+      "feature_norm": 0.00023818846267321185,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.00016842822301561138,
+      "field_norm": 2.1214096642331453,
+      "torque_norm": 2.1214096575467276,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.00012426236719115054,
+      "feature_norm": 0.00026360028678308454,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.00018639789312648725,
+      "field_norm": 2.121419193667186,
+      "torque_norm": 2.1214191854779054,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.00013751965681201608,
+      "feature_norm": 0.00029172324471517507,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0002062848034710622,
+      "field_norm": 2.12142973977641,
+      "torque_norm": 2.121429729746473,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.00015219133867459036,
+      "feature_norm": 0.00032284658159767747,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0002282935215003169,
+      "field_norm": 2.121441411027741,
+      "torque_norm": 2.121441398743427,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.00016842831130116676,
+      "feature_norm": 0.00035729040150528666,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0002526504442841904,
+      "field_norm": 2.121454327460207,
+      "torque_norm": 2.121454312414802,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0001863975722588148,
+      "feature_norm": 0.00039540895973306714,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.00027960612853451014,
+      "field_norm": 2.1214686219195427,
+      "torque_norm": 2.121468603492437,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0002062839357324806,
+      "feature_norm": 0.00043759430631536454,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.000309437869452775,
+      "field_norm": 2.121484441424511,
+      "torque_norm": 2.121484418855596,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0002282919333423335,
+      "feature_norm": 0.00048428031826309754,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0003424525550031818,
+      "field_norm": 2.1215019486789912,
+      "torque_norm": 2.1215019210373027,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.00025264791775530556,
+      "feature_norm": 0.0005359471619906417,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0003789898250612957,
+      "field_norm": 2.1215213237453887,
+      "torque_norm": 2.121521289890698,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.00027960239072650155,
+      "feature_norm": 0.0005931262318278522,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0004194255680455287,
+      "field_norm": 2.121542765896578,
+      "torque_norm": 2.1215427244323526,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.00030943257951443617,
+      "feature_norm": 0.0006564056154091321,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0004641757911354725,
+      "field_norm": 2.121566495665421,
+      "torque_norm": 2.1215664448812084,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.00034244528816856944,
+      "feature_norm": 0.000726436142150084,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0005137009040551081,
+      "field_norm": 2.1215927571129485,
+      "torque_norm": 2.121592694913804,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0003789800530146945,
+      "feature_norm": 0.0008039380770189969,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0005685104606911857,
+      "field_norm": 2.1216218203385244,
+      "torque_norm": 2.1216217441585763,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0004194126347923944,
+      "feature_norm": 0.0008897085284467361,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0006291684075732909,
+      "field_norm": 2.12165398425781,
+      "torque_norm": 2.121653890954389,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0004641588833612782,
+      "feature_norm": 0.000984629646562868,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0006962988935132232,
+      "field_norm": 2.121689579677103,
+      "torque_norm": 2.121689465401068,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.000513679014724559,
+      "feature_norm": 0.0010896776960733724,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.000770592700543798,
+      "field_norm": 2.121728972695669,
+      "torque_norm": 2.1217288327325736,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0005684823443592561,
+      "feature_norm": 0.0012059330970897618,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0008528143627741318,
+      "field_norm": 2.121772568471051,
+      "torque_norm": 2.121772397046598,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0006291325255353957,
+      "feature_norm": 0.0013345915371730114,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.000943810046959908,
+      "field_norm": 2.1218208153860822,
+      "torque_norm": 2.121820605427827,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0006962533465004367,
+      "feature_norm": 0.001476976268870867,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.001044516276551371,
+      "field_norm": 2.121874209660469,
+      "torque_norm": 2.1218739525059327,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.000770535146153055,
+      "feature_norm": 0.0016345517192166235,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0011559695898158788,
+      "field_norm": 2.121933300454348,
+      "torque_norm": 2.1219329854934865,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0008527419141916296,
+      "feature_norm": 0.0018089385511467382,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.001279317232433241,
+      "field_norm": 2.1219986955163224,
+      "torque_norm": 2.121998309753584,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0009437191487625705,
+      "feature_norm": 0.00200193033172166,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.001415828995839237,
+      "field_norm": 2.122071067434038,
+      "torque_norm": 2.1220705949519085,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.00104440255242457,
+      "feature_norm": 0.0022155119785523337,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0015669103246673244,
+      "field_norm": 2.1221511605515997,
+      "torque_norm": 2.1221505818534756,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0011558276558669089,
+      "feature_norm": 0.002451880174112768,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0017341168300462541,
+      "field_norm": 2.1222397986249346,
+      "torque_norm": 2.1222390898301624,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0012791404683619612,
+      "feature_norm": 0.0027134659578441763,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0019191703604044916,
+      "field_norm": 2.122337893293834,
+      "torque_norm": 2.122337025151635,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0014156092644919916,
+      "feature_norm": 0.003002959728334811,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0021239767979812823,
+      "field_norm": 2.1224464534577674,
+      "torque_norm": 2.1224453901392866,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0015666376283769465,
+      "feature_norm": 0.0033233389126202653,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.002350645767640425,
+      "field_norm": 2.122566595651875,
+      "torque_norm": 2.1225652932703745,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0017337788895633694,
+      "feature_norm": 0.0036778985870437805,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0026015124650411157,
+      "field_norm": 2.1226995555297834,
+      "torque_norm": 2.122697960327778,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0019187520990478343,
+      "feature_norm": 0.00407028536442324,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0028791618339822707,
+      "field_norm": 2.1228467005713005,
+      "torque_norm": 2.1228447466995917,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.002123459709748593,
+      "feature_norm": 0.0045045348957982725,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0031864553480746133,
+      "field_norm": 2.1230095441455665,
+      "torque_norm": 2.1230071509422412,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0023500071432694097,
+      "feature_norm": 0.004985113372115594,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0035265606801149763,
+      "field_norm": 2.123189761074186,
+      "torque_norm": 2.123186829730874,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0026007244442001164,
+      "feature_norm": 0.0055169634522265025,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0039029845739860305,
+      "field_norm": 2.1233892048542273,
+      "torque_norm": 2.1233856143314918,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0028781902446687953,
+      "feature_norm": 0.006105555088927564,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.004319609268972711,
+      "field_norm": 2.12360992671799,
+      "torque_norm": 2.123605528740526,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0031852582856214335,
+      "feature_norm": 0.0067569417749246,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.004780732865516209,
+      "field_norm": 2.1238541967252393,
+      "torque_norm": 2.1238488096492976,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.003525086767600913,
+      "feature_norm": 0.007477822786036253,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.005291114065118726,
+      "field_norm": 2.1241245271044056,
+      "torque_norm": 2.12411792840294,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.003901170832898638,
+      "feature_norm": 0.008275612060217492,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.005856021765934666,
+      "field_norm": 2.1244236980822233,
+      "torque_norm": 2.124415615135689,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.004317378513158359,
+      "feature_norm": 0.009158514418667347,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.006481290050181761,
+      "field_norm": 2.1247547864666427,
+      "torque_norm": 2.124744885276746,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.004777990512153967,
+      "feature_norm": 0.010135609910031419,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.007173379160610309,
+      "field_norm": 2.1251211972759037,
+      "torque_norm": 2.125109068632921,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.005287744232907843,
+      "feature_norm": 0.011216947141216448,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.007939443131713261,
+      "field_norm": 2.125526698737598,
+      "torque_norm": 2.125511841265481,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.005851882501969514,
+      "feature_norm": 0.012413646549352737,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.008787404818091074,
+      "field_norm": 2.1259754610156496,
+      "torque_norm": 2.1259572603885144,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.006476207491984753,
+      "feature_norm": 0.013738014669775235,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.009726039148480024,
+      "field_norm": 2.1264720990608073,
+      "torque_norm": 2.126449802523984,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.007167140397149748,
+      "feature_norm": 0.01520367056539989,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0107650655306369,
+      "field_norm": 2.1270217200216672,
+      "torque_norm": 2.126994405153449,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.007931787475313467,
+      "feature_norm": 0.016825685704443386,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.011915250440939515,
+      "field_norm": 2.1276299756988086,
+      "torque_norm": 2.1275965121069196,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.00877801313597249,
+      "feature_norm": 0.01862073870699548,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.013188521354793968,
+      "field_norm": 2.1283031205747656,
+      "torque_norm": 2.1282621229240037,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.009714520825869748,
+      "feature_norm": 0.02060728652743431,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.014598093311529468,
+      "field_norm": 2.12904807600743,
+      "torque_norm": 2.128997846409059,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.010750942544107045,
+      "feature_norm": 0.02280575379998166,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.016158609562436994,
+      "field_norm": 2.1298725012346353,
+      "torque_norm": 2.129810958578098,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.011897937907435858,
+      "feature_norm": 0.025238742249662646,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.017886297925252436,
+      "field_norm": 2.130784871903266,
+      "torque_norm": 2.130709465157096,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.013167303784615017,
+      "feature_norm": 0.027931262261259852,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.01979914466525595,
+      "field_norm": 2.131794566907615,
+      "torque_norm": 2.13170216873479,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.01457209562742639,
+      "feature_norm": 0.030910988904995003,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.021917087945096895,
+      "field_norm": 2.1329119643990153,
+      "torque_norm": 2.132798740592634,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.016126761746240677,
+      "feature_norm": 0.03420854493973115,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0242622331355895,
+      "field_norm": 2.1341485479120412,
+      "torque_norm": 2.1340097971228795,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.017847291911159614,
+      "feature_norm": 0.03785781355199676,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.026859092561446495,
+      "field_norm": 2.135517023641641,
+      "torque_norm": 2.1353469805941603,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.01975138180710058,
+      "feature_norm": 0.041896283840819726,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.029734852572839414,
+      "field_norm": 2.137031449999949,
+      "torque_norm": 2.136823043820611,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.021858615034246718,
+      "feature_norm": 0.04636543232176381,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.032919671189514124,
+      "field_norm": 2.138707380680304,
+      "torque_norm": 2.138451938021089,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.024190664525741153,
+      "feature_norm": 0.051311143994568514,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.03644700996262575,
+      "field_norm": 2.140562022557605,
+      "torque_norm": 2.140248902800725,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.026771515454209437,
+      "feature_norm": 0.056784176790931125,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.04035400414382715,
+      "field_norm": 2.1426144098562414,
+      "torque_norm": 2.142230556724191,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.0296277119197087,
+      "feature_norm": 0.0628406734825086,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.04468187574404494,
+      "field_norm": 2.144885596115583,
+      "torque_norm": 2.1444149863485387,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.03278862995629284,
+      "feature_norm": 0.06954272536987616,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.04947639460697506,
+      "field_norm": 2.147398865573346,
+      "torque_norm": 2.1468218308048956,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.03628677966507226,
+      "feature_norm": 0.076958992270451,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.054788393213424214,
+      "field_norm": 2.1501799656610614,
+      "torque_norm": 2.1494723580138153,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.040158139581211526,
+      "feature_norm": 0.08516538344815136,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.0606743415671573,
+      "field_norm": 2.153257362352699,
+      "torque_norm": 2.1523895273265996,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.044442526713836354,
+      "feature_norm": 0.09424580413895786,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.06719698917989872,
+      "field_norm": 2.1566625201117517,
+      "torque_norm": 2.155598031725479,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.04918400606471696,
+      "feature_norm": 0.10429297216763907,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.07442608185255993,
+      "field_norm": 2.160430208122507,
+      "torque_norm": 2.15912431058891,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.054431343837635225,
+      "feature_norm": 0.11540930874289658,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.08243916160818615,
+      "field_norm": 2.164598834338229,
+      "torque_norm": 2.1629965213075955,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.06023850899970239,
+      "feature_norm": 0.12770790675251936,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.09132245871629012,
+      "field_norm": 2.169210808591837,
+      "torque_norm": 2.1672444545616973,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.06666522835319501,
+      "feature_norm": 0.1413135786078959,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.10117188517606705,
+      "field_norm": 2.1743129355376034,
+      "torque_norm": 2.171899373638401,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.07377760082683309,
+      "feature_norm": 0.15636398370482502,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.11209413917352726,
+      "field_norm": 2.1799568374489517,
+      "torque_norm": 2.176993752529089,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.08164877730449796,
+      "feature_norm": 0.17301083259750796,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.12420792971068366,
+      "field_norm": 2.1861994057837073,
+      "torque_norm": 2.182560880383408,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.09035971298344078,
+      "feature_norm": 0.19142116064770812,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.13764532955307612,
+      "field_norm": 2.193103278802533,
+      "torque_norm": 2.188634290828625,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "bipolar",
+      "theta_rad": 0.1,
+      "feature_norm": 0.21177865769998241,
+      "feature_jacobian_frobenius": 2.9999999999999996,
+      "energy": 0.15255326246131762,
+      "field_norm": 2.200737340197136,
+      "torque_norm": 2.195246963221176,
+      "hessian_frobenius": 1.1249999999999998
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0,
+      "feature_norm": null,
+      "feature_jacobian_frobenius": null,
+      "energy": null,
+      "field_norm": null,
+      "torque_norm": null,
+      "hessian_frobenius": null,
+      "status": "singular"
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 173205080.75688773,
+      "energy": 1.4122448713915892,
+      "field_norm": 159974487.1391589,
+      "torque_norm": 159974487.1391589,
+      "hessian_frobenius": 2.572618764428065e+16
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.106687888863989e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 156507613.84466046,
+      "energy": 1.4122448713915892,
+      "field_norm": 144552487.4256753,
+      "torque_norm": 144552487.42567527,
+      "hessian_frobenius": 2.100511765861595e+16
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.2247580833582329e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 141419830.66726694,
+      "energy": 1.4122448713915892,
+      "field_norm": 130617212.74826445,
+      "torque_norm": 130617212.74826443,
+      "hessian_frobenius": 1.7150421739631102e+16
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.3554249376408255e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 127786553.09261058,
+      "energy": 1.4122448713915892,
+      "field_norm": 118025338.54630215,
+      "torque_norm": 118025338.54630215,
+      "hessian_frobenius": 1.4003109652973644e+16
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.500032362751329e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 115467562.60591502,
+      "energy": 1.4122448713915892,
+      "field_norm": 106647357.15817288,
+      "torque_norm": 106647357.15817288,
+      "hessian_frobenius": 1.1433367816261098e+16
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.6600676487609296e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 104336158.15967956,
+      "energy": 1.4122448713915892,
+      "field_norm": 96366245.83254993,
+      "torque_norm": 96366245.83254993,
+      "hessian_frobenius": 9335205026703154.0
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.8371767615786394e-08,
+      "feature_norm": 1.7320508075688774,
+      "feature_jacobian_frobenius": 94277853.05103523,
+      "energy": 1.4122448713915892,
+      "field_norm": 87076263.14720903,
+      "torque_norm": 87076263.14720903,
+      "hessian_frobenius": 7622080763171148.0
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 2.0331812717414403e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 85189197.42386562,
+      "energy": 1.4122448713915892,
+      "field_norm": 78681861.45652382,
+      "torque_norm": 78681861.45652382,
+      "hessian_frobenius": 6223335748290609.0
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 2.2500970893013348e-08,
+      "feature_norm": 1.7320508075688774,
+      "feature_jacobian_frobenius": 76976714.28510167,
+      "energy": 1.4122448713915892,
+      "field_norm": 71096704.18214342,
+      "torque_norm": 71096704.18214343,
+      "hessian_frobenius": 5081277546033008.0
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 2.4901551974979007e-08,
+      "feature_norm": 1.732050807568877,
+      "feature_jacobian_frobenius": 69555938.09210108,
+      "energy": 1.412244871391589,
+      "field_norm": 64242777.83967069,
+      "torque_norm": 64242777.83967069,
+      "hessian_frobenius": 4148800987783944.0
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 2.7558245984626415e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 62850546.02296226,
+      "energy": 1.4122448713915892,
+      "field_norm": 58049589.668515906,
+      "torque_norm": 58049589.668515906,
+      "hessian_frobenius": 3387445279322520.5
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 3.0498377069520643e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 56791572.99487415,
+      "energy": 1.4122448713915892,
+      "field_norm": 52453442.61253615,
+      "torque_norm": 52453442.61253615,
+      "hessian_frobenius": 2765807652425783.0
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 3.37521845328457e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 51316702.35694951,
+      "energy": 1.4122448713915892,
+      "field_norm": 47396780.19462145,
+      "torque_norm": 47396780.19462145,
+      "hessian_frobenius": 2258248130799887.5
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 3.7353133845202783e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 46369624.96230614,
+      "energy": 1.4122448713915892,
+      "field_norm": 42827594.54725223,
+      "torque_norm": 42827594.54725223,
+      "hessian_frobenius": 1843831987299786.2
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 4.1338260837601486e-08,
+      "feature_norm": 1.7320508075688774,
+      "feature_jacobian_frobenius": 41899460.027437724,
+      "energy": 1.4122448713915892,
+      "field_norm": 38698891.51060883,
+      "torque_norm": 38698891.51060882,
+      "hessian_frobenius": 1505466273179500.8
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 4.574855261567401e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 37860231.82240428,
+      "energy": 1.4122448713915892,
+      "field_norm": 34968207.29675932,
+      "torque_norm": 34968207.29675932,
+      "hessian_frobenius": 1229194804782659.0
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 5.062936911282339e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 34210396.8095898,
+      "energy": 1.4122448713915892,
+      "field_norm": 31597171.748806305,
+      "torque_norm": 31597171.748806305,
+      "hessian_frobenius": 1003622528795450.8
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 5.6030909617986174e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 30912416.36764151,
+      "energy": 1.4122448713915892,
+      "field_norm": 28551113.7031062,
+      "torque_norm": 28551113.7031062,
+      "hessian_frobenius": 819445523513967.6
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 6.200872907625809e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 27932370.706047032,
+      "energy": 1.4122448713915892,
+      "field_norm": 25798704.39570258,
+      "torque_norm": 25798704.39570258,
+      "hessian_frobenius": 669067250625596.5
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 6.862430947254298e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 25239609.999454826,
+      "energy": 1.4122448713915892,
+      "field_norm": 23311635.24540321,
+      "torque_norm": 23311635.24540321,
+      "hessian_frobenius": 546285229480622.25
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 7.594569217491763e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 22806439.153647196,
+      "energy": 1.4122448713915892,
+      "field_norm": 21064326.699492957,
+      "torque_norm": 21064326.699492957,
+      "hessian_frobenius": 446035210465998.75
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 8.404817774137397e-08,
+      "feature_norm": 1.7320508075688774,
+      "feature_jacobian_frobenius": 20607832.960978653,
+      "energy": 1.4122448713915892,
+      "field_norm": 19033665.147556107,
+      "torque_norm": 19033665.147556107,
+      "hessian_frobenius": 364182295693031.7
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 9.301510038746647e-08,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 18621178.715647213,
+      "energy": 1.4122448713915892,
+      "field_norm": 17198765.197560895,
+      "torque_norm": 17198765.197560895,
+      "hessian_frobenius": 297350391592811.56
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.0293868508027706e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 16826043.641592417,
+      "energy": 1.4122448713915892,
+      "field_norm": 15540754.869211959,
+      "torque_norm": 15540754.869211959,
+      "hessian_frobenius": 242782959045668.34
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.1392099607392682e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 15203964.741011396,
+      "energy": 1.4122448713915892,
+      "field_norm": 14042581.49528002,
+      "torque_norm": 14042581.49528002,
+      "hessian_frobenius": 198229317564468.16
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.2607498664233685e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 13738258.902081434,
+      "energy": 1.4122448713915892,
+      "field_norm": 12688836.334600795,
+      "torque_norm": 12688836.334600795,
+      "hessian_frobenius": 161851814050438.7
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.395256608057634e-07,
+      "feature_norm": 1.7320508075688774,
+      "feature_jacobian_frobenius": 12413851.312842783,
+      "energy": 1.4122448713915892,
+      "field_norm": 11465596.092883822,
+      "torque_norm": 11465596.092883822,
+      "hessian_frobenius": 132150027217332.77
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.544113589994833e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 11217120.416475836,
+      "energy": 1.4122448713915892,
+      "field_norm": 10360279.721370425,
+      "torque_norm": 10360279.721370425,
+      "hessian_frobenius": 107898881430513.52
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.7088518090775732e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 10135757.813334526,
+      "energy": 1.4122448713915892,
+      "field_norm": 9361519.020511955,
+      "torque_norm": 9361519.020511953,
+      "hessian_frobenius": 88098117413244.73
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.891165600969468e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 9158641.668825759,
+      "energy": 1.4122448713915892,
+      "field_norm": 8459041.717824826,
+      "torque_norm": 8459041.717824826,
+      "hessian_frobenius": 71931035696195.44
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 2.0929300664290975e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 8275722.325132773,
+      "energy": 1.4122448713915892,
+      "field_norm": 7643565.817376037,
+      "torque_norm": 7643565.817376037,
+      "hessian_frobenius": 58730811148405.625
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 2.3162203567563816e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 7477918.940296528,
+      "energy": 1.4122448713915892,
+      "field_norm": 6906704.134281398,
+      "torque_norm": 6906704.134281398,
+      "hessian_frobenius": 47952989203687.266
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 2.5633330167625155e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 6757026.091586309,
+      "energy": 1.4122448713915892,
+      "field_norm": 6240878.032352119,
+      "torque_norm": 6240878.032352119,
+      "hessian_frobenius": 39153029365768.68
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 2.8368096047762684e-07,
+      "feature_norm": 1.7320508075688774,
+      "feature_jacobian_frobenius": 6105629.382573606,
+      "energy": 1.4122448713915892,
+      "field_norm": 5639239.477679991,
+      "torque_norm": 5639239.477679991,
+      "hessian_frobenius": 31967969754821.285
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 3.1394628326189353e-07,
+      "feature_norm": 1.7320508075688774,
+      "feature_jacobian_frobenius": 5517029.185926151,
+      "energy": 1.4122448713915892,
+      "field_norm": 5095600.606480538,
+      "torque_norm": 5095600.606480537,
+      "hessian_frobenius": 26101456433883.42
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 3.4744054943980087e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 4985171.737615545,
+      "energy": 1.4122448713915892,
+      "field_norm": 4604370.082798296,
+      "torque_norm": 4604370.082798295,
+      "hessian_frobenius": 21311520036932.168
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 3.845082481652768e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 4504586.873841042,
+      "energy": 1.4122448713915892,
+      "field_norm": 4160495.5915119797,
+      "torque_norm": 4160495.5915119792,
+      "hessian_frobenius": 17400595535158.414
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 4.25530621412821e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 4070331.770292533,
+      "energy": 1.4122448713915892,
+      "field_norm": 3759411.8751789504,
+      "torque_norm": 3759411.8751789504,
+      "hessian_frobenius": 14207373498158.053
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 4.709295850583362e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 3677940.1051101605,
+      "energy": 1.4122448713915892,
+      "field_norm": 3396993.78027711,
+      "torque_norm": 3396993.78027711,
+      "hessian_frobenius": 11600146748329.477
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 5.211720682918034e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 3323376.1226804336,
+      "energy": 1.4122448713915892,
+      "field_norm": 3069513.8299237615,
+      "torque_norm": 3069513.8299237615,
+      "hessian_frobenius": 9471377985538.68
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 5.767748159927345e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 3002993.1258142716,
+      "energy": 1.4122448713915892,
+      "field_norm": 2773603.8867061585,
+      "torque_norm": 2773603.8867061585,
+      "hessian_frobenius": 7733264319079.872
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 6.383097034609151e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 2713495.969398265,
+      "energy": 1.4122448713915892,
+      "field_norm": 2506220.5113252723,
+      "torque_norm": 2506220.5113252727,
+      "hessian_frobenius": 6314115762253.875
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 7.06409618164559e-07,
+      "feature_norm": 1.732050807568877,
+      "feature_jacobian_frobenius": 2451907.1697655423,
+      "energy": 1.412244871391589,
+      "field_norm": 2264613.6607656716,
+      "torque_norm": 2264613.660765672,
+      "hessian_frobenius": 5155398317471.022
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 7.817749689997524e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 2215536.28122059,
+      "energy": 1.4122448713915892,
+      "field_norm": 2046298.4040516892,
+      "torque_norm": 2046298.4040516892,
+      "hessian_frobenius": 4209319691391.9033
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 8.651808900090446e-07,
+      "feature_norm": 1.732050807568877,
+      "feature_jacobian_frobenius": 2001952.2247549715,
+      "energy": 1.412244871391589,
+      "field_norm": 1849029.364685881,
+      "torque_norm": 1849029.364685881,
+      "hessian_frobenius": 3436858060859.1235
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 9.574852126495767e-07,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 1808958.2843542492,
+      "energy": 1.4122448713915892,
+      "field_norm": 1670777.6269097463,
+      "torque_norm": 1670777.626909746,
+      "hessian_frobenius": 2806152584382.707
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.0596372886056478e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 1634569.513732729,
+      "energy": 1.4122448713915892,
+      "field_norm": 1509709.8682672405,
+      "torque_norm": 1509709.8682672405,
+      "hessian_frobenius": 2291189274447.2046
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.1726877538885432e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 1476992.3211237823,
+      "energy": 1.4122448713915892,
+      "field_norm": 1364169.50384902,
+      "torque_norm": 1364169.50384902,
+      "hessian_frobenius": 1870728028318.1042
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.297799334647565e-06,
+      "feature_norm": 1.732050807568877,
+      "feature_jacobian_frobenius": 1334606.0221549775,
+      "energy": 1.412244871391589,
+      "field_norm": 1232659.6482856655,
+      "torque_norm": 1232659.6482856655,
+      "hessian_frobenius": 1527426561814.4304
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.4362588058302033e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 1205946.1710790293,
+      "energy": 1.4122448713915892,
+      "field_norm": 1113827.7202536876,
+      "torque_norm": 1113827.7202536876,
+      "hessian_frobenius": 1247125111945.7703
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.5894902256865416e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 1089689.4989218884,
+      "energy": 1.4122448713915892,
+      "field_norm": 1006451.531151311,
+      "torque_norm": 1006451.531151311,
+      "hessian_frobenius": 1018262405361.2291
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.759069582234984e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 984640.3036366049,
+      "energy": 1.4122448713915892,
+      "field_norm": 909426.7148658553,
+      "torque_norm": 909426.7148658552,
+      "hessian_frobenius": 831398803728.971
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.9467410023284936e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 889718.1522854186,
+      "energy": 1.4122448713915892,
+      "field_norm": 821755.369347616,
+      "torque_norm": 821755.369347616,
+      "hessian_frobenius": 678826957769.084
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 2.1544346900318822e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 803946.768766792,
+      "energy": 1.4122448713915892,
+      "field_norm": 742535.793168626,
+      "torque_norm": 742535.793168626,
+      "hessian_frobenius": 554253911031.9368
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 2.3842867788067263e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 726443.9927974456,
+      "energy": 1.4122448713915892,
+      "field_norm": 670953.2115066022,
+      "torque_norm": 670953.2115066022,
+      "hessian_frobenius": 452541541520.0933
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 2.638661301683931e-06,
+      "feature_norm": 1.7320508075688774,
+      "feature_jacobian_frobenius": 656412.7068773599,
+      "energy": 1.4122448713915892,
+      "field_norm": 606271.3961706742,
+      "torque_norm": 606271.3961706742,
+      "hessian_frobenius": 369494635446.2417
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 2.920174505387695e-06,
+      "feature_norm": 1.7320508075688774,
+      "feature_jacobian_frobenius": 593132.6379213711,
+      "energy": 1.4122448713915892,
+      "field_norm": 547825.093480663,
+      "torque_norm": 547825.093480663,
+      "hessian_frobenius": 301687852047.7255
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 3.2317217584819514e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 535952.949237033,
+      "energy": 1.4122448713915892,
+      "field_norm": 495013.18212055106,
+      "torque_norm": 495013.182120551,
+      "hessian_frobenius": 246324442473.32782
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 3.5765073302902093e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 484285.5466570582,
+      "energy": 1.4122448713915892,
+      "field_norm": 447292.4905945016,
+      "torque_norm": 447292.4905945016,
+      "hessian_frobenius": 201120895481.75073
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 3.958077346865453e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 437599.02997981437,
+      "energy": 1.4122448713915892,
+      "field_norm": 404172.21069786896,
+      "torque_norm": 404172.21069786896,
+      "hessian_frobenius": 164212752064.86392
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 4.380356262962907e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 395413.22750831314,
+      "energy": 1.4122448713915892,
+      "field_norm": 365208.84954563616,
+      "torque_norm": 365208.84954563616,
+      "hessian_frobenius": 134077704239.18541
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 4.8476872251305616e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 357294.2574753288,
+      "energy": 1.4122448713915892,
+      "field_norm": 330001.66823980055,
+      "torque_norm": 330001.66823980055,
+      "hessian_frobenius": 109472806149.3936
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 5.3648767410526705e-06,
+      "feature_norm": 1.732050807568877,
+      "feature_jacobian_frobenius": 322850.065561307,
+      "energy": 1.412244871391589,
+      "field_norm": 298188.56026231253,
+      "torque_norm": 298188.5602623126,
+      "hessian_frobenius": 89383207702.0604
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 5.937244114571085e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 291726.39260836237,
+      "energy": 1.4122448713915892,
+      "field_norm": 269442.32720277086,
+      "torque_norm": 269442.32720277086,
+      "hessian_frobenius": 72980296204.42975
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 6.570676154824818e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 263603.1310582098,
+      "energy": 1.4122448713915892,
+      "field_norm": 243467.3135166485,
+      "torque_norm": 243467.31351664852,
+      "hessian_frobenius": 59587519524.27514
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 7.27168772219203e-06,
+      "feature_norm": 1.7320508075688774,
+      "feature_jacobian_frobenius": 238191.03263994673,
+      "energy": 1.4122448713915892,
+      "field_norm": 219996.36570249317,
+      "torque_norm": 219996.36570249315,
+      "hessian_frobenius": 48652481117.80697
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 8.047488733750887e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 215228.7334461758,
+      "energy": 1.4122448713915892,
+      "field_norm": 198788.08462316723,
+      "torque_norm": 198788.08462316723,
+      "hessian_frobenius": 39724155961.14845
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 8.906058317411505e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 194480.06580033095,
+      "energy": 1.4122448713915892,
+      "field_norm": 179624.34271120894,
+      "torque_norm": 179624.34271120894,
+      "hessian_frobenius": 32434287636.96688
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 9.856226877395709e-06,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 175731.62926770787,
+      "energy": 1.4122448713915892,
+      "field_norm": 162308.04052272261,
+      "torque_norm": 162308.04052272261,
+      "hessian_frobenius": 26482199283.16475
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.0907766915109564e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 158790.59582800278,
+      "energy": 1.4122448713915892,
+      "field_norm": 146661.0795659125,
+      "torque_norm": 146661.07956591254,
+      "hessian_frobenius": 21622391918.201885
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.2071493539503045e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 143482.7266355185,
+      "energy": 1.4122448713915892,
+      "field_norm": 132522.5305547651,
+      "torque_norm": 132522.5305547651,
+      "hessian_frobenius": 17654418625.35584
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.3359375700667907e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 129650.57996937713,
+      "energy": 1.4122448713915892,
+      "field_norm": 119746.97824833194,
+      "torque_norm": 119746.97824833193,
+      "hessian_frobenius": 14414616947.977955
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.4784659290713009e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 117151.89194247892,
+      "energy": 1.4122448713915892,
+      "field_norm": 108203.02585225957,
+      "torque_norm": 108203.02585225957,
+      "hessian_frobenius": 11769358491.308348
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.636200337801254e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 105858.11331476136,
+      "energy": 1.4122448713915892,
+      "field_norm": 97771.9436003005,
+      "torque_norm": 97771.9436003005,
+      "hessian_frobenius": 9609537304.893732
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 1.8107630975998157e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 95653.08736186309,
+      "energy": 1.4122448713915892,
+      "field_norm": 88346.44761644906,
+      "torque_norm": 88346.44761644906,
+      "hessian_frobenius": 7846069714.222699
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 2.0039495897155573e-05,
+      "feature_norm": 1.732050807568877,
+      "feature_jacobian_frobenius": 86431.85520104092,
+      "energy": 1.412244871391589,
+      "field_norm": 79829.5964982697,
+      "torque_norm": 79829.5964982697,
+      "hessian_frobenius": 6406219988.278714
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 2.217746740832167e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 78099.5762870985,
+      "energy": 1.4122448713915892,
+      "field_norm": 72133.79427276047,
+      "torque_norm": 72133.79427276047,
+      "hessian_frobenius": 5230600292.023285
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 2.4543534586465432e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 70570.55297560575,
+      "energy": 1.4122448713915892,
+      "field_norm": 65179.889470132846,
+      "torque_norm": 65179.889470132846,
+      "hessian_frobenius": 4270721184.279877
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 2.716203247675567e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 63767.349121023406,
+      "energy": 1.4122448713915892,
+      "field_norm": 58896.36104946507,
+      "torque_norm": 58896.36104946507,
+      "hessian_frobenius": 3486991629.206074
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 3.005989237895584e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 57619.993644497794,
+      "energy": 1.4122448713915892,
+      "field_norm": 53218.58280345841,
+      "torque_norm": 53218.58280345841,
+      "hessian_frobenius": 2847086030.1143184
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 3.326691883634535e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 52065.26088000733,
+      "energy": 1.4122448713915892,
+      "field_norm": 48088.15867668748,
+      "torque_norm": 48088.15867668748,
+      "hessian_frobenius": 2324610932.5528784
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 3.68160961760047e-05,
+      "feature_norm": 1.732050807568877,
+      "feature_jacobian_frobenius": 47046.02029720462,
+      "energy": 1.412244871391589,
+      "field_norm": 43452.322161077725,
+      "torque_norm": 43452.322161077725,
+      "hessian_frobenius": 1898016403.6734803
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 4.074392775323614e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 42510.64891284388,
+      "energy": 1.4122448713915892,
+      "field_norm": 39263.39359138347,
+      "torque_norm": 39263.39359138347,
+      "hessian_frobenius": 1549707186.7955744
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 4.5090811389255796e-05,
+      "feature_norm": 1.7320508075688774,
+      "feature_jacobian_frobenius": 38412.5003474326,
+      "energy": 1.4122448713915892,
+      "field_norm": 35478.28975893901,
+      "torque_norm": 35478.28975893902,
+      "hessian_frobenius": 1265316969.9758868
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 4.990145486353981e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 34709.42506634682,
+      "energy": 1.4122448713915892,
+      "field_norm": 32058.080800052354,
+      "torque_norm": 32058.080800052354,
+      "hessian_frobenius": 1033115835.1690007
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 5.5225335734172506e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 31363.336871079006,
+      "energy": 1.4122448713915892,
+      "field_norm": 28967.589801628936,
+      "torque_norm": 28967.589801628936,
+      "hessian_frobenius": 843526447.7120099
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 6.111721021545639e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 28339.821181974337,
+      "energy": 1.4122448713915892,
+      "field_norm": 26175.03100596274,
+      "torque_norm": 26175.031005962737,
+      "hessian_frobenius": 688729030.9542893
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 6.763767634660005e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 25607.781083635487,
+      "energy": 1.4122448713915892,
+      "field_norm": 23651.68289362398,
+      "torque_norm": 23651.682893623984,
+      "hessian_frobenius": 562338832.8726629
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 7.485379724368442e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 23139.11749256631,
+      "energy": 1.4122448713915892,
+      "field_norm": 21371.592782094733,
+      "torque_norm": 21371.592782094736,
+      "hessian_frobenius": 459142781.506284
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 8.283979084506619e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 20908.44015757252,
+      "energy": 1.4122448713915892,
+      "field_norm": 19311.309901943787,
+      "torque_norm": 19311.309901943787,
+      "hessian_frobenius": 374884467.3391121
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 9.167779324426052e-05,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 18892.8065205537,
+      "energy": 1.4122448713915892,
+      "field_norm": 17449.644205224893,
+      "torque_norm": 17449.644205224893,
+      "hessian_frobenius": 306088584.044235
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.00010145870346120005,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 17071.485751863896,
+      "energy": 1.4122448713915892,
+      "field_norm": 15767.448425437047,
+      "torque_norm": 15767.448425437049,
+      "hessian_frobenius": 249917586.4981367
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.00011228311834035287,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 15425.745533341456,
+      "energy": 1.4122448713915892,
+      "field_norm": 14247.421147530853,
+      "torque_norm": 14247.421147530855,
+      "hessian_frobenius": 204054653.80200887
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.00012426236719115054,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 13938.659396066123,
+      "energy": 1.4122448713915892,
+      "field_norm": 12873.928862530924,
+      "torque_norm": 12873.928862530924,
+      "hessian_frobenius": 166608130.01963538
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.00013751965681201608,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 12594.932631309915,
+      "energy": 1.4122448713915892,
+      "field_norm": 11632.845176603962,
+      "torque_norm": 11632.845176603962,
+      "hessian_frobenius": 136033501.20828965
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.00015219133867459036,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 11380.744984171759,
+      "energy": 1.4122448713915892,
+      "field_norm": 10511.405520833907,
+      "torque_norm": 10511.405520833907,
+      "hessian_frobenius": 111069690.61843681
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.00016842831130116676,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 10283.608511997487,
+      "energy": 1.4122448713915892,
+      "field_norm": 9498.075867392054,
+      "torque_norm": 9498.075867392054,
+      "hessian_frobenius": 90687044.50321123
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0001863975722588148,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 9292.239145656107,
+      "energy": 1.4122448713915892,
+      "field_norm": 8582.434101845125,
+      "torque_norm": 8582.434101845125,
+      "hessian_frobenius": 74044863.16782695
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0002062839357324806,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 8396.440632677763,
+      "energy": 1.4122448713915892,
+      "field_norm": 7755.062831513418,
+      "torque_norm": 7755.062831513419,
+      "hessian_frobenius": 60456725.59068823
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0002282919333423335,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 7586.99966860649,
+      "energy": 1.4122448713915892,
+      "field_norm": 7007.452527411072,
+      "torque_norm": 7007.452527411073,
+      "hessian_frobenius": 49362177.4005015
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.00025264791775530556,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 6855.5911379915515,
+      "energy": 1.4122448713915892,
+      "field_norm": 6331.914003581265,
+      "torque_norm": 6331.914003581265,
+      "hessian_frobenius": 40303614.45575566
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.00027960239072650155,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 6194.692490419424,
+      "energy": 1.4122448713915892,
+      "field_norm": 5721.499333674935,
+      "torque_norm": 5721.499333674935,
+      "hessian_frobenius": 32907408.570012413
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.00030943257951443617,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 5597.506370942069,
+      "energy": 1.4122448713915892,
+      "field_norm": 5169.930391398308,
+      "torque_norm": 5169.930391398308,
+      "hessian_frobenius": 26868496.897379693
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.00034244528816856944,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 5057.89070915425,
+      "energy": 1.4122448713915892,
+      "field_norm": 4671.534279866623,
+      "torque_norm": 4671.534279866623,
+      "hessian_frobenius": 21937799.354176514
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0003789800530146945,
+      "feature_norm": 1.732050807568877,
+      "feature_jacobian_frobenius": 4570.295547884522,
+      "energy": 1.412244871391589,
+      "field_norm": 4221.184985753563,
+      "torque_norm": 4221.184985753563,
+      "hessian_frobenius": 17911945.097568166
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0004194126347923944,
+      "feature_norm": 1.7320508075688774,
+      "feature_jacobian_frobenius": 4129.705961781989,
+      "energy": 1.4122448713915892,
+      "field_norm": 3814.250658148371,
+      "torque_norm": 3814.2506581483703,
+      "hessian_frobenius": 14624884.3209864
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0004641588833612782,
+      "feature_norm": 1.7320508075688774,
+      "feature_jacobian_frobenius": 3731.5904787152567,
+      "energy": 1.4122448713915892,
+      "field_norm": 3446.5459698826,
+      "torque_norm": 3446.5459698826,
+      "hessian_frobenius": 11941039.387651617
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.000513679014724559,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 3371.8544734968727,
+      "energy": 1.4122448713915892,
+      "field_norm": 3114.2890713619586,
+      "torque_norm": 3114.289071361959,
+      "hessian_frobenius": 9749712.81483508
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0005684823443592561,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 3046.798054586672,
+      "energy": 1.4122448713915892,
+      "field_norm": 2814.062694172483,
+      "torque_norm": 2814.062694172483,
+      "hessian_frobenius": 7960521.461381806
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0006291325255353957,
+      "feature_norm": 1.732050807568877,
+      "feature_jacobian_frobenius": 2753.078010638136,
+      "energy": 1.412244871391589,
+      "field_norm": 2542.779004411034,
+      "torque_norm": 2542.779004411034,
+      "hessian_frobenius": 6499668.5976494225
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0006962533465004367,
+      "feature_norm": 1.732050807568877,
+      "feature_jacobian_frobenius": 2487.6734255071547,
+      "energy": 1.412244871391589,
+      "field_norm": 2297.64784425584,
+      "torque_norm": 2297.64784425584,
+      "hessian_frobenius": 5306900.096194186
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.000770535146153055,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 2247.854608073021,
+      "energy": 1.4122448713915892,
+      "field_norm": 2076.14803514115,
+      "torque_norm": 2076.14803514115,
+      "hessian_frobenius": 4333019.198682817
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0008527419141916296,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 2031.1550173141936,
+      "energy": 1.4122448713915892,
+      "field_norm": 1876.0014473885242,
+      "torque_norm": 1876.0014473885242,
+      "hessian_frobenius": 3537857.353462712
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0009437191487625705,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 1835.3458938877877,
+      "energy": 1.4122448713915892,
+      "field_norm": 1695.1495696005115,
+      "torque_norm": 1695.1495696005115,
+      "hessian_frobenius": 2888617.4292486287
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.00104440255242457,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 1658.4133372980432,
+      "energy": 1.4122448713915892,
+      "field_norm": 1531.7323368324187,
+      "torque_norm": 1531.732336832419,
+      "hessian_frobenius": 2358520.969355186
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0011558276558669089,
+      "feature_norm": 1.732050807568877,
+      "feature_jacobian_frobenius": 1498.5375928920819,
+      "energy": 1.412244871391589,
+      "field_norm": 1384.0689997895886,
+      "torque_norm": 1384.0689997895886,
+      "hessian_frobenius": 1925703.6913177765
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0012791404683619612,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 1354.0743356492712,
+      "energy": 1.4122448713915892,
+      "field_norm": 1250.6408382894706,
+      "torque_norm": 1250.6408382894706,
+      "hessian_frobenius": 1572313.675837643
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0014156092644919916,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 1223.537758267637,
+      "energy": 1.4122448713915892,
+      "field_norm": 1130.0755411961422,
+      "torque_norm": 1130.0755411961422,
+      "hessian_frobenius": 1283775.049081958
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0015666376283769465,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 1105.5852896079862,
+      "energy": 1.4122448713915892,
+      "field_norm": 1021.1330921746231,
+      "torque_norm": 1021.1330921746231,
+      "hessian_frobenius": 1048186.788284776
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0017337788895633694,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 999.0037863246363,
+      "energy": 1.4122448713915892,
+      "field_norm": 922.6930160996811,
+      "torque_norm": 922.6930160996812,
+      "hessian_frobenius": 855831.8538709767
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0019187520990478343,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 902.6970556634194,
+      "energy": 1.4122448713915892,
+      "field_norm": 833.7428549482185,
+      "torque_norm": 833.7428549482185,
+      "hessian_frobenius": 698776.4018372811
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.002123459709748593,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 815.6745810987074,
+      "energy": 1.4122448713915892,
+      "field_norm": 753.3677546495704,
+      "torque_norm": 753.3677546495703,
+      "hessian_frobenius": 570542.5455617632
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0023500071432694097,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 737.0413348524281,
+      "energy": 1.4122448713915892,
+      "field_norm": 680.7410557942858,
+      "torque_norm": 680.7410557942859,
+      "hessian_frobenius": 465841.1698224526
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0026007244442001164,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 665.9885725166334,
+      "energy": 1.4122448713915892,
+      "field_norm": 615.1157914266452,
+      "torque_norm": 615.1157914266452,
+      "hessian_frobenius": 380353.7767103884
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0028781902446687953,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 601.7855151021402,
+      "energy": 1.4122448713915892,
+      "field_norm": 555.817004475552,
+      "torque_norm": 555.817004475552,
+      "hessian_frobenius": 310554.36548498576
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0031852582856214335,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 543.7718329629629,
+      "energy": 1.4122448713915892,
+      "field_norm": 502.2348058084384,
+      "torque_norm": 502.23480580843847,
+      "hessian_frobenius": 253563.99965381267
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.003525086767600913,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 491.35085429356064,
+      "energy": 1.4122448713915892,
+      "field_norm": 453.8181015101324,
+      "torque_norm": 453.8181015101324,
+      "hessian_frobenius": 207032.06277142916
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.003901170832898638,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 443.9834283481629,
+      "energy": 1.4122448713915892,
+      "field_norm": 410.068924871642,
+      "torque_norm": 410.06892487164197,
+      "hessian_frobenius": 169039.30525102207
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.004317378513158359,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 401.1823802652704,
+      "energy": 1.4122448713915892,
+      "field_norm": 370.5373147932412,
+      "torque_norm": 370.5373147932412,
+      "hessian_frobenius": 138018.68327154286
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.004777990512153967,
+      "feature_norm": 1.7320508075688774,
+      "feature_jacobian_frobenius": 362.507500465098,
+      "energy": 1.4122448713915892,
+      "field_norm": 334.8166879261499,
+      "torque_norm": 334.8166879261499,
+      "hessian_frobenius": 112690.72471328724
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.005287744232907843,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 327.5610170858223,
+      "energy": 1.4122448713915892,
+      "field_norm": 302.5396569551952,
+      "torque_norm": 302.5396569551952,
+      "hessian_frobenius": 92010.75623457474
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.005851882501969514,
+      "feature_norm": 1.7320508075688774,
+      "feature_jacobian_frobenius": 295.98350489255273,
+      "energy": 1.4122448713915892,
+      "field_norm": 273.3742520134123,
+      "torque_norm": 273.3742520134123,
+      "hessian_frobenius": 75125.81482510967
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.006476207491984753,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 267.4501885820799,
+      "energy": 1.4122448713915892,
+      "field_norm": 247.02050636576465,
+      "torque_norm": 247.02050636576465,
+      "hessian_frobenius": 61339.466616140766
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.007167140397149748,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 241.66760246282178,
+      "energy": 1.4122448713915892,
+      "field_norm": 223.20737124567668,
+      "torque_norm": 223.2073712456767,
+      "hessian_frobenius": 50083.08186911603
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.007931787475313467,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 218.37057215471825,
+      "energy": 1.4122448713915892,
+      "field_norm": 201.68992811341977,
+      "torque_norm": 201.68992811341977,
+      "hessian_frobenius": 40892.38135514034
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.00877801313597249,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 197.31948726579904,
+      "energy": 1.4122448713915892,
+      "field_norm": 182.24686966437463,
+      "torque_norm": 182.24686966437463,
+      "hessian_frobenius": 33388.28676056943
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.009714520825869748,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 178.29783699485557,
+      "energy": 1.4122448713915892,
+      "field_norm": 164.67822367929654,
+      "torque_norm": 164.67822367929654,
+      "hessian_frobenius": 27261.285277319574
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.010750942544107045,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 161.1099833138478,
+      "energy": 1.4122448713915892,
+      "field_norm": 148.80329630634313,
+      "torque_norm": 148.8032963063431,
+      "hessian_frobenius": 22258.66348203029
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.011897937907435858,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 145.57914882719155,
+      "energy": 1.4122448713915892,
+      "field_norm": 134.45881362148864,
+      "torque_norm": 134.45881362148864,
+      "hessian_frobenius": 18174.0839544936
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.013167303784615017,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 131.54559861302303,
+      "energy": 1.4122448713915892,
+      "field_norm": 121.49724235323954,
+      "torque_norm": 121.49724235323954,
+      "hessian_frobenius": 14839.074714049177
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.01457209562742639,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 118.86499734665671,
+      "energy": 1.4122448713915892,
+      "field_norm": 109.7852725002856,
+      "torque_norm": 109.7852725002856,
+      "hessian_frobenius": 12116.080448462366
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.016126761746240677,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 107.406924809227,
+      "energy": 1.4122448713915892,
+      "field_norm": 99.20244623578697,
+      "torque_norm": 99.20244623578697,
+      "hessian_frobenius": 9892.788927268011
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.017847291911159614,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 97.05353451351058,
+      "energy": 1.4122448713915892,
+      "field_norm": 89.63991899656845,
+      "torque_norm": 89.63991899656845,
+      "hessian_frobenius": 8077.4985876405635
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.01975138180710058,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 87.69834165088753,
+      "energy": 1.4122448713915892,
+      "field_norm": 80.9993400150161,
+      "torque_norm": 80.9993400150161,
+      "hessian_frobenius": 6595.336224901703
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.021858615034246718,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 79.2451278934822,
+      "energy": 1.4122448713915892,
+      "field_norm": 73.19184077995209,
+      "torque_norm": 73.19184077995209,
+      "hessian_frobenius": 5385.168783071852
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.024190664525741153,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 71.60695178738752,
+      "energy": 1.4122448713915892,
+      "field_norm": 66.13712102282118,
+      "torque_norm": 66.13712102282118,
+      "hessian_frobenius": 4397.081869621695
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.026771515454209437,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 64.70525455889975,
+      "energy": 1.4122448713915892,
+      "field_norm": 59.762622828586316,
+      "torque_norm": 59.762622828586316,
+      "hessian_frobenius": 3590.320993605584
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.0296277119197087,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 58.469052137028285,
+      "energy": 1.4122448713915892,
+      "field_norm": 54.002784377108334,
+      "torque_norm": 54.002784377108334,
+      "hessian_frobenius": 2931.6106117801983
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.03278862995629284,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 52.834205082309516,
+      "energy": 1.4122448713915892,
+      "field_norm": 48.79836563981105,
+      "torque_norm": 48.798365639811045,
+      "hessian_frobenius": 2393.7816503263525
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.03628677966507226,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 47.7427589132494,
+      "energy": 1.4122448713915892,
+      "field_norm": 44.09583909652062,
+      "torque_norm": 44.09583909652062,
+      "hessian_frobenius": 1954.6508931317444
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.040158139581211526,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 43.14234804580711,
+      "energy": 1.4122448713915892,
+      "field_norm": 39.846839206145134,
+      "torque_norm": 39.846839206145134,
+      "hessian_frobenius": 1596.1060160448676
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.044442526713836354,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 38.98565721565071,
+      "energy": 1.4122448713915892,
+      "field_norm": 36.007664969197286,
+      "torque_norm": 36.007664969197286,
+      "hessian_frobenius": 1303.3585285542533
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.04918400606471696,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 35.22993484420842,
+      "energy": 1.4122448713915892,
+      "field_norm": 32.53883046628878,
+      "torque_norm": 32.53883046628877,
+      "hessian_frobenius": 1064.333809832908
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.054431343837635225,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 31.836553343890596,
+      "energy": 1.4122448713915892,
+      "field_norm": 29.40465875025922,
+      "torque_norm": 29.40465875025922,
+      "hessian_frobenius": 869.1730806623027
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.06023850899970239,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 28.77061184077612,
+      "energy": 1.4122448713915892,
+      "field_norm": 26.572914915632143,
+      "torque_norm": 26.572914915632143,
+      "hessian_frobenius": 709.8267696415286
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.06666522835319501,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 26.000577229522293,
+      "energy": 1.4122448713915892,
+      "field_norm": 24.01447457221613,
+      "torque_norm": 24.014474572216127,
+      "hessian_frobenius": 579.7225017228584
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.07377760082683309,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 23.497959869779066,
+      "energy": 1.4122448713915892,
+      "field_norm": 21.703024314054133,
+      "torque_norm": 21.703024314054133,
+      "hessian_frobenius": 473.49401497680947
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.08164877730449796,
+      "feature_norm": 1.732050807568877,
+      "feature_jacobian_frobenius": 21.237020590048818,
+      "energy": 1.412244871391589,
+      "field_norm": 19.614791104340725,
+      "torque_norm": 19.614791104340725,
+      "hessian_frobenius": 386.7598245269458
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.09035971298344078,
+      "feature_norm": 1.7320508075688774,
+      "feature_jacobian_frobenius": 19.19450598743801,
+      "energy": 1.4122448713915892,
+      "field_norm": 17.728297794796667,
+      "torque_norm": 17.728297794796667,
+      "hessian_frobenius": 315.94250445949
+    },
+    {
+      "variant": "legacy_cross",
+      "theta_rad": 0.1,
+      "feature_norm": 1.7320508075688772,
+      "feature_jacobian_frobenius": 17.349409303461986,
+      "energy": 1.4122448713915892,
+      "field_norm": 16.02414226742199,
+      "torque_norm": 16.02414226742199,
+      "hessian_frobenius": 258.1211338362896
+    }
+  ]
+}

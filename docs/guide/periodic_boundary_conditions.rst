@@ -8,7 +8,7 @@ application, this code should be modified with a more tailored network design.
 .. jupyter-execute::
 
     import torch
-    import e3nn
+    import te3nn
     import ase
     import ase.neighborlist
     import torch_geometric
@@ -157,7 +157,7 @@ application.
 
 .. jupyter-execute::
 
-    from e3nn.nn.models.v2103.gate_points_networks import SimpleNetwork
+    from te3nn.nn.models.v2103.gate_points_networks import SimpleNetwork
     from typing import Dict, Union
     import torch_scatter
 

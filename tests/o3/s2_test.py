@@ -1,8 +1,8 @@
 import torch
 
 import pytest
-from e3nn.o3 import ToS2Grid, FromS2Grid, Irreps
-from e3nn.util.test import assert_equivariant
+from te3nn.o3 import ToS2Grid, FromS2Grid, Irreps
+from te3nn.util.test import assert_equivariant
 
 
 @pytest.mark.parametrize("res_a", [11, 12, 13, 14, 15, 16, None])

@@ -14,8 +14,8 @@ Transformer
     import math
     from torch_cluster import radius_graph
     from torch_scatter import scatter
-    from e3nn import o3, nn, io
-    from e3nn.math import soft_unit_step, soft_one_hot_linspace
+    from te3nn import o3, nn, io
+    from te3nn.math import soft_unit_step, soft_one_hot_linspace
     import matplotlib.pyplot as plt
 
 In this document we will see how to implement an equivariant attention mechanism with ``e3nn``.

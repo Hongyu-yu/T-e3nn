@@ -20,7 +20,7 @@ A clear and concise description of what you expected to happen.
  - OS: [e.g. iOS, Ubuntu, Windows]
  - python version (`python --version`)
  - python environment (commands are given for python interpreter):
-   - e3nn version (`import e3nn; e3nn.__version__`)
+   - te3nn version (`import te3nn; te3nn.__version__`)
    - pytorch version (`import torch; torch.__version__`)
    - pytorch_geometric version (`import torch_geometric; torch_geometric.__version__`)
  - (if relevant) GPU support with CUDA

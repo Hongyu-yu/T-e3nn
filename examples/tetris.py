@@ -8,8 +8,8 @@ Exact equivariance to :math:`E(3)`
 import torch
 from torch_geometric.data import Data, DataLoader
 
-from e3nn import o3
-from e3nn.nn.models.v2106.gate_points_networks import SimpleNetwork
+from te3nn import o3
+from te3nn.nn.models.v2106.gate_points_networks import SimpleNetwork
 
 
 def tetris():

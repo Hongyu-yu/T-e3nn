@@ -1,7 +1,7 @@
 import pytest
 import torch
 
-from e3nn.math import soft_one_hot_linspace
+from te3nn.math import soft_one_hot_linspace
 
 
 @pytest.mark.parametrize("basis", ["gaussian", "cosine", "fourier", "bessel", "smooth_finite"])

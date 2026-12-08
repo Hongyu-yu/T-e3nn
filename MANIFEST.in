@@ -1,4 +1,4 @@
 include README.md
 include LICENSE
 
-recursive-include e3nn *.pt
+recursive-include te3nn *.pt

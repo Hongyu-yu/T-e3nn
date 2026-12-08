@@ -17,9 +17,9 @@ from torch_cluster import radius_graph
 from torch_geometric.data import Data, DataLoader
 from torch_scatter import scatter
 
-from e3nn import o3
-from e3nn.o3 import FullyConnectedTensorProduct
-from e3nn.util.test import assert_equivariant
+from te3nn import o3
+from te3nn.o3 import FullyConnectedTensorProduct
+from te3nn.util.test import assert_equivariant
 
 
 def tetris():

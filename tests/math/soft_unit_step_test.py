@@ -1,6 +1,6 @@
 import torch
 
-from e3nn.math import soft_unit_step
+from te3nn.math import soft_unit_step
 
 
 def test_grad():

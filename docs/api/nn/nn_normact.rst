@@ -1,6 +1,6 @@
 Norm-Based Activation
 =====================
 
-.. autoclass:: e3nn.nn.NormActivation
+.. autoclass:: te3nn.nn.NormActivation
     :members:
     :show-inheritance:

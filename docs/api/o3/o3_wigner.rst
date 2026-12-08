@@ -1,6 +1,6 @@
 Wigner Functions
 ================
 
-.. autofunction:: e3nn.o3.wigner_D
+.. autofunction:: te3nn.o3.wigner_D
 
-.. autofunction:: e3nn.o3.wigner_3j
+.. autofunction:: te3nn.o3.wigner_3j

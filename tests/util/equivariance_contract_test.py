@@ -1,8 +1,8 @@
 import pytest
 import torch
 
-from e3nn.util import test as test_utils
-from e3nn.util.test import assert_equivariant, equivariance_error, format_equivariance_error
+from te3nn.util import test as test_utils
+from te3nn.util.test import assert_equivariant, equivariance_error, format_equivariance_error
 
 
 @pytest.mark.parametrize("tolerance", [float("nan"), float("inf"), -float("inf"), -1.0])

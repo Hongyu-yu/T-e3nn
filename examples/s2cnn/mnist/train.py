@@ -4,8 +4,8 @@ import pickle
 
 import numpy as np
 import torch
-from e3nn import o3
-from e3nn.nn import SO3Activation
+from te3nn import o3
+from te3nn.nn import SO3Activation
 
 
 def s2_near_identity_grid(max_beta=math.pi / 8, n_alpha=8, n_beta=3):

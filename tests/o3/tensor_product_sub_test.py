@@ -1,9 +1,9 @@
 import torch
 
-from e3nn import o3
-from e3nn.nn import Identity
-from e3nn.o3 import FullyConnectedTensorProduct, FullTensorProduct, Norm, TensorSquare
-from e3nn.util.test import assert_equivariant, assert_auto_jitable
+from te3nn import o3
+from te3nn.nn import Identity
+from te3nn.o3 import FullyConnectedTensorProduct, FullTensorProduct, Norm, TensorSquare
+from te3nn.util.test import assert_equivariant, assert_auto_jitable
 
 
 def test_fully_connected():

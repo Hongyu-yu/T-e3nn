@@ -40,7 +40,7 @@ As a consequence, the spherical harmonics are equivariant,
 
     import torch
     import math
-    from e3nn import o3
+    from te3nn import o3
     import plotly.graph_objects as go
 
     axis = dict(
@@ -196,12 +196,12 @@ Similarly, the next spherical harmonic function :math:`Y^3` is the :math:`L=3` p
     y3 = tp(y2, r)
     plot(y3)
 
-The functions below are more efficient versions not using `e3nn.o3.ElementwiseTensorProduct`:
+The functions below are more efficient versions not using `te3nn.o3.ElementwiseTensorProduct`:
 
 .. rubric:: Details
 
-.. autofunction:: e3nn.o3.spherical_harmonics
+.. autofunction:: te3nn.o3.spherical_harmonics
 
-.. autofunction:: e3nn.o3.spherical_harmonics_alpha_beta
+.. autofunction:: te3nn.o3.spherical_harmonics_alpha_beta
 
-.. autofunction:: e3nn.o3.Legendre
+.. autofunction:: te3nn.o3.Legendre

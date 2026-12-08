@@ -1,6 +1,6 @@
 Cartesian Tensor
 ================
 
-.. autoclass:: e3nn.io.CartesianTensor
+.. autoclass:: te3nn.io.CartesianTensor
     :members:
     :show-inheritance:

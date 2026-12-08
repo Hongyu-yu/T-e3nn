@@ -1,7 +1,7 @@
 import pytest
 import torch
 
-from e3nn import o3
+from te3nn import o3
 
 
 @pytest.mark.parametrize("internal,shared", [(True, True), (False, True), (False, False)])

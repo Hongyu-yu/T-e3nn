@@ -4,8 +4,8 @@ import tempfile
 
 import pytest
 import torch
-from e3nn.o3 import TensorProduct, FullyConnectedTensorProduct, Irreps
-from e3nn.util.test import assert_equivariant, assert_auto_jitable, assert_normalized
+from te3nn.o3 import TensorProduct, FullyConnectedTensorProduct, Irreps
+from te3nn.util.test import assert_equivariant, assert_auto_jitable, assert_normalized
 
 
 def make_tp(l1, p1, t1, l2, p2, t2, lo, po, t0, mode, weight, mul: int = 25, path_weights: bool = True, **kwargs):

@@ -4,8 +4,8 @@ from typing import Optional
 
 import torch
 
-from e3nn import o3
-from e3nn.util.test import assert_equivariant, assert_auto_jitable, random_irreps, assert_normalized
+from te3nn import o3
+from te3nn.util.test import assert_equivariant, assert_auto_jitable, random_irreps, assert_normalized
 
 
 class SlowLinear(torch.nn.Module):

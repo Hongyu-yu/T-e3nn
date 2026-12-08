@@ -2,7 +2,7 @@ import math
 
 import pytest
 import torch
-from e3nn.math import perm
+from te3nn.math import perm
 
 
 @pytest.mark.parametrize("n", [0, 1, 2, 3, 4, 5])

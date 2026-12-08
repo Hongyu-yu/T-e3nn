@@ -1,7 +1,7 @@
 import torch
-from e3nn import o3
-from e3nn.nn import BatchNorm
-from e3nn.util.test import assert_equivariant
+from te3nn import o3
+from te3nn.nn import BatchNorm
+from te3nn.util.test import assert_equivariant
 import pytest
 
 

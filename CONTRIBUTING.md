@@ -2,7 +2,7 @@
 
 For the docstrings we use the [numpy style](https://numpydoc.readthedocs.io/en/latest/format.html).
 
-You can install some of the commonly used development tools by using e3nn's 'dev' extra:
+You can install some of the commonly used development tools by using T-e3nn's 'dev' extra:
 
 ```
 pip install -e '.[dev]'
@@ -16,7 +16,7 @@ pre-commit install
 
 These checks are automatically run on any commit made to the github repository but the pre-commit hook allows you to see if there are any problems locally.
 
-Additionally, you may want to run the tests locally before pushing to remote.  This can be done with (from the root e3nn directory):
+Additionally, you may want to run the tests locally before pushing to remote.  This can be done with (from the root T-e3nn directory):
 
 ```
 pytest tests
@@ -50,8 +50,8 @@ before extracting pinned CPython 3.10.20 (20260807) and uv 0.9.22 under
 `RUNNER_TEMP`. The job token is scoped only to the checkout step. Do not replace
 this with an unpinned installer or relax the repository action policy.
 
-The complete library test selection is `tests e3nn
-benchmarks/test_tensor_product.py --doctest-modules`. Preserve its test cases,
+The complete library test selection is `tests te3nn
+benchmarks/test_tensor_product.py benchmarks/test_cluster.py --doctest-modules`. Preserve its test cases,
 dtype coverage, existing expected failures and numerical tolerances. Seed
 Python, NumPy and Torch before collection, as the workflow does. The four
 existing example doctests run in a separate process with
@@ -64,7 +64,7 @@ for actual GPU work.
 
 Fork test jobs do not require upstream upload secrets. PyPI publishing and
 Coveralls upload are restricted to `e3nn/e3nn`; GitHub releases of T-e3nn
-retain the `0.5.0+spin` package compatibility version.
+retain the standalone `te3nn` package namespace (`import te3nn`).
 JUnit counts are written to `GITHUB_STEP_SUMMARY` and stdout; complete pytest
 output remains in the workflow logs for archival. No external artifact-upload
 action is required. A platform startup failure with no jobs is not a test pass.

@@ -16,7 +16,7 @@ In this case you have two options (1) apply the change of basis to your inputs o
 .. jupyter-execute::
 
     import torch
-    from e3nn import o3
+    from te3nn import o3
     import matplotlib.pyplot as plt
 
     change_of_coord = torch.tensor([

@@ -4,8 +4,8 @@ import logging
 import torch
 from torch.utils.benchmark import Timer
 
-from e3nn.o3 import Irreps, FullyConnectedTensorProduct, ElementwiseTensorProduct
-from e3nn.util.jit import compile
+from te3nn.o3 import Irreps, FullyConnectedTensorProduct, ElementwiseTensorProduct
+from te3nn.util.jit import compile
 
 
 logging.basicConfig(level=logging.DEBUG)

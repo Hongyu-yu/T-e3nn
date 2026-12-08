@@ -7,9 +7,9 @@ import copy
 import torch
 from torch_geometric.data import Data
 
-from e3nn import o3
-from e3nn.nn.models.gate_points_2101 import Network
-from e3nn.util.test import assert_equivariant, assert_auto_jitable
+from te3nn import o3
+from te3nn.nn.models.gate_points_2101 import Network
+from te3nn.util.test import assert_equivariant, assert_auto_jitable
 
 
 @pytest.fixture

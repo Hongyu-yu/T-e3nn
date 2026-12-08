@@ -2,9 +2,9 @@ import pytest
 
 import torch
 
-from e3nn import o3
-from e3nn.nn import Activation
-from e3nn.util.test import assert_equivariant, assert_auto_jitable, assert_normalized
+from te3nn import o3
+from te3nn.nn import Activation
+from te3nn.util.test import assert_equivariant, assert_auto_jitable, assert_normalized
 
 
 @pytest.mark.parametrize(

@@ -14,8 +14,8 @@ from torch_cluster import radius_graph
 from torch_geometric.data import Data, DataLoader
 from torch_scatter import scatter
 
-from e3nn import o3
-from e3nn.o3 import FullyConnectedTensorProduct, TensorProduct
+from te3nn import o3
+from te3nn.o3 import FullyConnectedTensorProduct, TensorProduct
 
 
 class InvariantPolynomial(torch.nn.Module):

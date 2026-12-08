@@ -1,3 +1,7 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
 [tool.black]
 line-length = 127
 target-version = ['py37']
@@ -13,5 +17,8 @@ exclude = '''
   | buck-out
   | build
   | dist
+  | docs/paper
+  | docs/plans
+  | benchmarks/h100_suite
 )/
 '''

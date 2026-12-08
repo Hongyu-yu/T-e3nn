@@ -1,8 +1,8 @@
 import tempfile
 
 import torch
-from e3nn import o3
-from e3nn.util.test import assert_auto_jitable, assert_equivariant
+from te3nn import o3
+from te3nn.util.test import assert_auto_jitable, assert_equivariant
 
 
 def test_save_load(load_trusted_module):

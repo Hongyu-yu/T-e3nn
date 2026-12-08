@@ -6,6 +6,47 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-08
+
+This is the **T-e3nn v2.0.0** open-source release, shipping as the standalone Python distribution **`te3nn==2.0.0`** (`import te3nn`) so that it coexists cleanly side-by-side with upstream `e3nn` without namespace shadowing.
+
+### Added
+- **Standalone `te3nn` Namespace & Upstream Coexistence**:
+  - Dedicated `te3nn` package (`import te3nn`) verified side-by-side with official PyPI `e3nn==0.5.0` (12/12 `tests/namespace_coexistence_test.py` checks pass, strict `state_dict` parity on tested operators).
+- **Pure-Triton S-Form Graph Convolution (`o3.TensorProductConv`)**:
+  - Fused gather -> tensor product -> scatter via four multilinear S-form partials (`te3nn::sform_a/b/c/d`) supporting arbitrary-order `torch.autograd` derivatives without materializing `[E, dim_out]` edge tensors, bitwise deterministic (zero atomics), with TF32 disabled (`input_precision="ieee"`).
+  - Static single-launch A/B/CD kernels with zero register spills across audited `sm_89`, `sm_90`, and `sm_120` cubins, compiled eager launcher cache, Hopper (`sm_90`) split-pack + 4-stream LPT scheduling and exact-fit channel tiling (`1.0574×` median paired speedup at 0.00% VRAM delta), `torch.compile(fullgraph=True)`, `torch.export`, AOTInductor (`.pt2`), and CUDA Graph replay support.
+  - Persistent reusable graph CSR container (`te3nn.kernels.Graph`) with automatic version-counter cache invalidation on in-place edge mutation and optional degree scheduling.
+  - On-device autotuner (`python -m te3nn.kernels.backends.triton.tune`) with strict numerical verification, fail-closed cubin spill guards, and persistent JSON cache (`TE3NN_TUNE_DIR`).
+  - Opt-in external comparison backends (`backend="luna"`, `backend="oeq"`, and `backend="fastest"` with `TE3NN_ALLOW_EXTERNAL=1`) using label-erased explicit path tables with automatic FP64 first-use verification.
+- **Native Triton Standalone `o3.TensorProduct`**:
+  - `o3.TensorProduct(..., backend="auto" | "codegen" | "triton")` supporting weighted `uvu` (`mul2 >= 1`) and `uvw` (`shared_weights=True/False`) through 3rd-order derivatives in native e3nn weight layout (zero weight-reorder copy, 100% strict `state_dict` and TorchScript compatibility).
+- **Decoupled Non-SOC Symmetry (`O(3)_lat x O(3)_spin`) & Hybrid Architectures**:
+  - `o3.DIrrep`, `o3.DIrreps`, `o3.decoupled_clebsch_gordan`, `o3.DecoupledTensorProduct`, `o3.FullyConnectedDecoupledTensorProduct`, `o3.DecoupledLinear`, `nn.DecoupledGate`, and parameter-free orthogonal `o3.Couple` (with `.inverse()` when untruncated) for zero-initialized perturbative SOC readouts.
+  - Two-stage factorized "lattice-then-spin" non-SOC Triton kernels (`TE3NN_TRITON_NOSOC=auto|kron|factorized`) and unexpanded dual-factor edge inputs `conv(x, (y_lat, y_spin), w, graph=graph)`, cutting 225-path `lambda<=2` cold compilation 46–733x and edge input footprint 4.5x.
+- **Smooth Collinear-Safe `o3.BipolarSphericalHarmonics`**:
+  - Polynomial bipolar harmonics (`BipolarSphericalHarmonics`, `bipolar_spherical_harmonics`, `bond_spin`, `spin_spin`, with `scale_a`/`scale_b`/`spin_scale`) eliminating the `1/theta` derivative divergence of normalized cross-product SOC edge attributes at collinear spin alignment.
+- **Opt-In Memory Fusions & 10M+ Atom Streaming MD**:
+  - **M3** `o3.TensorProductConvRadial`: fuses radial last-layer projection into bounded edge tiles (3.16–12.00x lower peak GPU memory vs external libraries, explicit memory-for-latency tradeoff).
+  - **M4** `o3.TensorProductConvLinear` and `o3.fused_conv_linear`: fuses channel-only equivariant `Linear`/`DecoupledLinear` tail to avoid materializing wide intermediate tensors (e.g., 41,616-dim non-SOC `lambda<=2`).
+  - **M5** `o3.StreamingConvolution`: destination-CSR paged streaming inference and `energy_and_forces` scaling to 24M atoms on H100 (80 GB) and 32M atoms on H200 (141 GB) for single-layer frozen-feature FP32 forces.
+- **Full-Model Hot Operators**:
+  - `o3.IndexedLinear` (species-indexed self-connection with reusable `.prepare(species)` plan and `weight_from_fctp()` converter), grouped-GEMM `o3.Linear` (strict R2 `(l, p, t)` isolation), fused `nn.Gate`, and compiler-visible `o3.spherical_harmonics_batched`.
+- **Documentation & Agent Skill**:
+  - Rewritten `README.md`, `INSTALL.md`, `CITATION.bib`, user guides in `docs/guide/` (`quickstart.md`, `magnetic_symmetry.md`, `performance_and_deployment.md`), and reusable skill package in `skills/te3nn/`.
+
+### Changed
+- **Default `backend="auto"` policy**: Both `o3.TensorProductConv` (`AUTO_CANDIDATES = ("triton", "folded", "codegen")`) and `o3.TensorProduct` now resolve `backend="auto"` to native Triton by default on CUDA `sm>=80` (with ROCm / XPU dispatch paths implemented in code, unbenchmarked on real hardware), while falling back transparently to `folded` / `codegen` on CPU, V100 (`sm_70`), installations without Triton, unsupported modes, or TorchScript.
+- **Backward stream policy (`TE3NN_TRITON_BACKWARD_STREAMS`)**: The generic Triton backward path defaults to serial execution to prevent PyTorch `CUDACachingAllocator` `record_stream` residency growth (up to 19.1–21.9x NVML VRAM bloat in un-synced training loops), while eligible static single-launch paths may use event-synchronized fork-join when the variable is unset; set `TE3NN_TRITON_BACKWARD_STREAMS=0` to force serial execution across all paths (or `=1` / `=auto` to opt in).
+- **Time-reversal activation guard (R3)**: `te3nn.nn.Activation` and `te3nn.nn.DecoupledGate` explicitly reject non-even/non-odd activations applied to T-odd (`t=-1`) scalars with a `ValueError`.
+
+### Fixed
+- Guarded NVIDIA `sm<80` GPUs (e.g., V100) to fall back cleanly to `folded` unless `TE3NN_TRITON_ALLOW_SM70=1` is set.
+- Fixed Blackwell (`sm_120`) Triton 3.6 NVPTX abort on merged `lambda=1` FP32 `BE=16` Kronecker schedules by selecting `BE=8`.
+- Fixed OpenEquivariance adapter non-reciprocal directed-graph handling and FMA bitwise consistency.
+- Fixed M4 `TensorProductConvLinear` compatibility with Phase 4 deferred decoupled CG buffers and CPU-only strict-CI Triton skip guards.
+- Enforced strict `0700` owner-checked Triton/tuning cache directories, safe `decode_problem` payload bounds, and process-wide kernel lifecycle reference counting.
+
 ## [v1.0] - 2026-10-24
 
 This is a T-e3nn GitHub release/tag. The Python distribution and import version

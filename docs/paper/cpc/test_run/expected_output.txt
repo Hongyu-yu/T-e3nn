@@ -1,0 +1,33 @@
+==============================================================================
+T-e3nn Official CPC Program Library Verification & Test Run
+==============================================================================
+  e3nn version  : 0.5.0+spin
+  PyTorch       : 2.11.0+cu128
+  Device        : NVIDIA GeForce RTX 4090
+  IEEE / Det    : allow_tf32=False, deterministic_algorithms=True
+
+[Test 1] Unified Symmetry Equivariance (O(3), G_SOC, G_noSOC) & Orthogonal Couple
+  O(3)     inversion+rotation rel_l2 : 7.175e-16  [PASS]
+  G_SOC    O(3)xZ2^T          rel_l2 : 6.529e-16  [PASS]
+  G_noSOC  O(3)lat x O(3)spin rel_l2 : 2.694e-16  [PASS]
+  Couple   norm / intertwine  rel_l2 : 2.106e-16 / 2.246e-15  [PASS]
+
+[Test 2] Smooth BipolarSphericalHarmonics at Collinear Spin Singularity
+  Collinear (theta=0, 1e-8 rad) finite values & grads : YES
+  Analytical vs central FD gradient rel_l2            : 6.151e-12  [PASS]
+
+[Test 3] S-Form Graph Convolution Parity (o0/o1/o2) & Bitwise Determinism
+  O(3)    (backend=triton) rel_l2 o0=1.45e-16, o1=3.01e-16, o2=4.26e-16 | diff_bytes=0  [PASS]
+  G_SOC   (backend=triton) rel_l2 o0=1.55e-16, o1=2.39e-16, o2=2.44e-16 | diff_bytes=0  [PASS]
+  G_noSOC (backend=triton, factorized-dual) rel_l2 o0=2.03e-16, o1=5.53e-16 | diff_bytes=0  [PASS]
+
+[Test 4] Conservative Energy, Forces, Virial Stress & Spin Torques (16-Atom BCC)
+  Total energy E                                      : +1.48443585
+  Force  autograd vs central FD rel_l2                : 2.099e-10  [PASS]
+  Stress autograd vs central FD rel_l2                : 3.150e-11  [PASS]
+  Torque autograd vs central FD rel_l2                : 8.505e-11  [PASS]
+  Conservation ||sum F_i|| / ||sum tau_i||            : 1.57e-16 / 5.78e-16  [PASS]
+
+==============================================================================
+ALL CPC TEST RUN CHECKS PASSED (wall time: 116.05 s)
+==============================================================================

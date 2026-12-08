@@ -1,5 +1,5 @@
 [run]
-source=e3nn
+source=te3nn
 [report]
 exclude_lines =
     pragma: no cover

@@ -7,7 +7,7 @@ The representation of the coefficients are affected by this choice:
 .. jupyter-execute::
 
     import torch
-    from e3nn.io import SphericalTensor
+    from te3nn.io import SphericalTensor
 
     print(SphericalTensor(lmax=2, p_val=1, p_arg=1))
     print(SphericalTensor(lmax=2, p_val=1, p_arg=-1))
@@ -105,6 +105,6 @@ In the following graph we show the four possible behavior under parity for a fun
     plot(st.plotly_surface(x, centers=centers, radius=False))
 
 
-.. autoclass:: e3nn.io.SphericalTensor
+.. autoclass:: te3nn.io.SphericalTensor
     :members:
     :show-inheritance:

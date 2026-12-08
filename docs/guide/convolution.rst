@@ -27,8 +27,8 @@ Boilerplate imports
     import torch
     from torch_cluster import radius_graph
     from torch_scatter import scatter
-    from e3nn import o3, nn
-    from e3nn.math import soft_one_hot_linspace
+    from te3nn import o3, nn
+    from te3nn.math import soft_one_hot_linspace
     import matplotlib.pyplot as plt
 
 Let's first define the irreps of the input and output features.

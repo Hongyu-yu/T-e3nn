@@ -3,7 +3,7 @@ import io
 import pytest
 import torch
 
-from e3nn import o3
+from te3nn import o3
 
 
 def _value_and_derivatives(function, value):

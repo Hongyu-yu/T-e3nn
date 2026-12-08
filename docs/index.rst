@@ -1,16 +1,24 @@
-Euclidean neural networks
-=========================
+T-e3nn v2.0: Time-Reversal & Spin-Lattice Equivariant Neural Networks
+=====================================================================
 
-What is ``e3nn``?
------------------
+What is ``T-e3nn``?
+-------------------
 
-``e3nn`` is a python library based on pytorch_ to create equivariant neural networks for the group :math:`O(3)`.
+``T-e3nn`` is a PyTorch and pure-Triton drop-in replacement for ``e3nn`` that provides:
+
+1. **High-performance non-magnetic** :math:`O(3)` **equivariant primitives** (``o3.TensorProductConv``, standalone ``o3.TensorProduct``, opt-in memory fusions ``TensorProductConvRadial`` / ``TensorProductConvLinear``, 10M+ atom ``StreamingConvolution``, and full-model hot operators) with automatic native Triton dispatch on CUDA ``sm>=80`` and graceful V100/CPU fallback.
+2. **Complete magnetic symmetry** covering both spin-orbit-coupled :math:`O(3) \times \mathbb{Z}_2^T` (``Irreps`` with ``(l, p, t)`` and collinear-safe ``BipolarSphericalHarmonics``) and decoupled non-SOC :math:`O(3)_\mathrm{lat} \times O(3)_\mathrm{spin}` (``DIrreps``, ``DecoupledTensorProduct``, ``DecoupledLinear``, ``DecoupledGate``, and orthogonal ``Couple`` for hybrid potentials).
+
+The Python package import name is ``te3nn`` (distribution ``te3nn==2.0.0``), coexisting cleanly alongside upstream ``e3nn``.
 
 Where to start?
 ---------------
 
-- Guide to the `e3nn.o3.Irreps`: :ref:`irreps guide`
-- Guide to implement a :ref:`conv guide`
+- **T-e3nn v2.0 Quickstart & Migration**: :doc:`guide/quickstart`
+- **Magnetic Symmetry Guide** (:math:`T`, SOC, Non-SOC, Bipolar SH, Hybrid): :doc:`guide/magnetic_symmetry`
+- **Performance, Memory Fusions & Deployment Guide**: :doc:`guide/performance_and_deployment`
+- Classic guide to `te3nn.o3.Irreps`: :ref:`irreps guide`
+- Classic guide to implement a :ref:`conv guide`
 - The simplest example to start with is :ref:`tetris_poly`.
 - Guide to implement a :ref:`transformer guide`
 
@@ -25,15 +33,15 @@ Demonstration
 -------------
 
 All the functions to manipulate rotations (rotation matrices, Euler angles, quaternions, convertions, ...) can be found here :ref:`Rotation functions`.
-The irreducible representations of :math:`O(3)` (more info at :ref:`Irreducible representations`) are represented by the class `e3nn.o3.Irrep`.
-The direct sum of multiple irrep is described by an object `e3nn.o3.Irreps`.
+The irreducible representations of :math:`O(3)` (more info at :ref:`Irreducible representations`) are represented by the class `te3nn.o3.Irrep`.
+The direct sum of multiple irrep is described by an object `te3nn.o3.Irreps`.
 
 If two tensors :math:`x` and :math:`y` transforms as :math:`D_x = 2 \times 1_o` (two vectors) and :math:`D_y = 0_e + 1_e` (a scalar and a pseudovector) respectively, where the indices :math:`e` and :math:`o` stand for even and odd -- the representation of parity,
 
 .. jupyter-execute::
 
     import torch
-    from e3nn import o3
+    from te3nn import o3
 
     irreps_x = o3.Irreps('2x1o')
     irreps_y = o3.Irreps('0e + 1e')

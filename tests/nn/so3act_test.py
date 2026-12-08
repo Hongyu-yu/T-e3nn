@@ -1,9 +1,9 @@
 import pytest
 import torch
-from e3nn import o3
-from e3nn.nn import SO3Activation
-from e3nn.util.test import assert_equivariant
-from e3nn.util.jit import compile
+from te3nn import o3
+from te3nn.nn import SO3Activation
+from te3nn.util.test import assert_equivariant
+from te3nn.util.jit import compile
 
 
 def so3_irreps(lmax):

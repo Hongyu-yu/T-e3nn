@@ -1,0 +1,3280 @@
+{
+  "allocation_id": "inspire-p4-h100-si-20261129234035",
+  "cells": {
+    "C1|omat-768|float32|o0": {
+      "accuracy_status": "PASS",
+      "accuracy_tensors": [
+        {
+          "max_abs_error": 2.4057943565081175e-07,
+          "nonfinite_count": 0,
+          "numel": 2408448,
+          "passed": true,
+          "tensor": "o0_0"
+        }
+      ],
+      "allocation_id": "inspire-p4-h100-si-20261129234035",
+      "backend_version": "0.5.0",
+      "compile": {
+        "backend": "inductor",
+        "boundary": "gather -> upstream TensorProduct -> index_add",
+        "enabled": true,
+        "gradient_status": {
+          "o0": "PASS",
+          "o1": "PASS",
+          "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+          "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+        },
+        "graph_breaks": 1,
+        "graphs": 2
+      },
+      "cuda": "12.8",
+      "determinism_status": "PASS",
+      "device": "cuda:0",
+      "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+      "exclusive_device_probe": {
+        "after_bytes": 1117782016,
+        "allocator": "cudaMalloc",
+        "attempted": true,
+        "before_bytes": 1117782016,
+        "during_bytes": 1184890880,
+        "host_pid": 1172,
+        "probe_bytes": 67108864,
+        "source": "usedGpuMemory",
+        "verified": true
+      },
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "first_step_cum_gpu_ms": 4808.66845703125,
+      "first_step_stage_gpu_ms": 4808.6328125,
+      "first_step_wall_ms": 4808.991315308958,
+      "fixture_sha256": "34bee4df35bc44fef28eb28b3bc8246e287558687e649cbdab64da7d8b77337b",
+      "gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "gradient_status": {
+        "o0": "PASS",
+        "o1": "PASS",
+        "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+        "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+      },
+      "graph_sha256": "3bf5fe3bca752b7a424bcddc69dca1fb1671bb3a8ca62aef6a0aa46df7ed3ee6",
+      "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+      "numerical_env": {
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "NVIDIA_TF32_OVERRIDE": "0"
+      },
+      "numerical_environment": {
+        "allow_tf32_cudnn": false,
+        "allow_tf32_matmul": false,
+        "deterministic_algorithms": true,
+        "float32_matmul_precision": "highest"
+      },
+      "nvml_scope": "process_pid",
+      "nvml_scope_counts": {
+        "process_pid": 443
+      },
+      "operator_sha256": "8639f29cb6f650807fe0f0408cb8f296eea4511c5bc58a79ebc7fd4ae5d5f1dc",
+      "order": 0,
+      "output_sha256": [
+        "0e51efdd23df123eb282fd5a12788bddfb6548e47f6a858e8f4c7fa1e8558bee"
+      ],
+      "peak_alloc_mib": 1432.94482421875,
+      "pre_cell_mem_allocated": 0,
+      "pre_cell_mem_reserved": 0,
+      "problem_identity_sha256": "54cad43b92437e4d547cd747ce08cf3afad68e5046ea9bedc5e7e571b2639737",
+      "process_nvml_peak_bytes": 2428502016,
+      "ref_sha256": "3f19844207201bb2cf8395d035dbd4e57daca445c2c4ecedad3df13e442ac834",
+      "repeat_output_sha256": [
+        [
+          "0e51efdd23df123eb282fd5a12788bddfb6548e47f6a858e8f4c7fa1e8558bee"
+        ],
+        [
+          "0e51efdd23df123eb282fd5a12788bddfb6548e47f6a858e8f4c7fa1e8558bee"
+        ],
+        [
+          "0e51efdd23df123eb282fd5a12788bddfb6548e47f6a858e8f4c7fa1e8558bee"
+        ],
+        [
+          "0e51efdd23df123eb282fd5a12788bddfb6548e47f6a858e8f4c7fa1e8558bee"
+        ],
+        [
+          "0e51efdd23df123eb282fd5a12788bddfb6548e47f6a858e8f4c7fa1e8558bee"
+        ],
+        [
+          "0e51efdd23df123eb282fd5a12788bddfb6548e47f6a858e8f4c7fa1e8558bee"
+        ],
+        [
+          "0e51efdd23df123eb282fd5a12788bddfb6548e47f6a858e8f4c7fa1e8558bee"
+        ],
+        [
+          "0e51efdd23df123eb282fd5a12788bddfb6548e47f6a858e8f4c7fa1e8558bee"
+        ],
+        [
+          "0e51efdd23df123eb282fd5a12788bddfb6548e47f6a858e8f4c7fa1e8558bee"
+        ],
+        [
+          "0e51efdd23df123eb282fd5a12788bddfb6548e47f6a858e8f4c7fa1e8558bee"
+        ],
+        [
+          "0e51efdd23df123eb282fd5a12788bddfb6548e47f6a858e8f4c7fa1e8558bee"
+        ],
+        [
+          "0e51efdd23df123eb282fd5a12788bddfb6548e47f6a858e8f4c7fa1e8558bee"
+        ],
+        [
+          "0e51efdd23df123eb282fd5a12788bddfb6548e47f6a858e8f4c7fa1e8558bee"
+        ],
+        [
+          "0e51efdd23df123eb282fd5a12788bddfb6548e47f6a858e8f4c7fa1e8558bee"
+        ],
+        [
+          "0e51efdd23df123eb282fd5a12788bddfb6548e47f6a858e8f4c7fa1e8558bee"
+        ]
+      ],
+      "repeats": 15,
+      "resolved_variant": "upstream_e3nn_0.5.0",
+      "runtime_provenance": {
+        "cuda": "12.8",
+        "distribution_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+        "package_python_files": 62,
+        "sys_executable": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/bin/python",
+        "sys_prefix": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128",
+        "torch": "2.11.0+cu128",
+        "triton": "3.6.0",
+        "version": "0.5.0",
+        "wheel_path": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/wheelhouse/e3nn-0.5.0-py3-none-any.whl",
+        "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+      },
+      "soabi": "cpython-310-x86_64-linux-gnu",
+      "status": "PASS",
+      "steady": {
+        "cpu_stage_wall_ms": null,
+        "cum_gpu_ms": [
+          3.0275518894195557,
+          3.1212799549102783,
+          3.1144959926605225,
+          3.114975929260254,
+          3.119136095046997,
+          3.46342396736145,
+          3.123744010925293,
+          3.1323840618133545,
+          3.1052799224853516,
+          3.0978240966796875,
+          3.092895984649658,
+          3.098304033279419,
+          3.105600118637085,
+          3.1071999073028564,
+          3.0957119464874268
+        ],
+        "raw_cum_gpu_ms": [
+          3.0275518894195557,
+          3.1212799549102783,
+          3.1144959926605225,
+          3.114975929260254,
+          3.119136095046997,
+          3.46342396736145,
+          3.123744010925293,
+          3.1323840618133545,
+          3.1052799224853516,
+          3.0978240966796875,
+          3.092895984649658,
+          3.098304033279419,
+          3.105600118637085,
+          3.1071999073028564,
+          3.0957119464874268
+        ],
+        "raw_stage_gpu_ms": [
+          3.011552095413208,
+          3.1058239936828613,
+          3.0992000102996826,
+          3.0999999046325684,
+          3.103872060775757,
+          3.4482879638671875,
+          3.108128070831299,
+          3.116096019744873,
+          3.0901761054992676,
+          3.0826239585876465,
+          3.077888011932373,
+          3.08240008354187,
+          3.0899839401245117,
+          3.0924160480499268,
+          3.0808000564575195
+        ],
+        "stage_gpu_ms": [
+          3.011552095413208,
+          3.1058239936828613,
+          3.0992000102996826,
+          3.0999999046325684,
+          3.103872060775757,
+          3.4482879638671875,
+          3.108128070831299,
+          3.116096019744873,
+          3.0901761054992676,
+          3.0826239585876465,
+          3.077888011932373,
+          3.08240008354187,
+          3.0899839401245117,
+          3.0924160480499268,
+          3.0808000564575195
+        ],
+        "stage_gpu_ms_iqr": 0.02233600616455078,
+        "stage_gpu_ms_median": 3.0924160480499268,
+        "wall_ms": [
+          3.1173480674624443,
+          3.2338458113372326,
+          3.2227421179413795,
+          3.203717991709709,
+          3.2096300274133682,
+          3.69220320135355,
+          3.2185399904847145,
+          3.228550311177969,
+          3.1929132528603077,
+          3.1875083222985268,
+          3.182375803589821,
+          3.185878973454237,
+          3.1949160620570183,
+          3.1958171166479588,
+          3.1865444034337997
+        ]
+      },
+      "strict_equivalence_pass": true,
+      "timing_status": "RECORDED",
+      "torch": "2.11.0+cu128",
+      "triton": "3.6.0",
+      "version": "0.5.0",
+      "warmup": 5,
+      "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+    },
+    "C1|omat-768|float32|o1": {
+      "accuracy_status": "PASS",
+      "accuracy_tensors": [
+        {
+          "max_abs_error": 4.502213786228282e-07,
+          "nonfinite_count": 0,
+          "numel": 368640,
+          "passed": true,
+          "tensor": "o1_0"
+        },
+        {
+          "max_abs_error": 2.714884927979e-07,
+          "nonfinite_count": 0,
+          "numel": 335736,
+          "passed": true,
+          "tensor": "o1_1"
+        },
+        {
+          "max_abs_error": 7.501787852026709e-08,
+          "nonfinite_count": 0,
+          "numel": 35811840,
+          "passed": true,
+          "tensor": "o1_2"
+        }
+      ],
+      "allocation_id": "inspire-p4-h100-si-20261129234035",
+      "backend_version": "0.5.0",
+      "compile": {
+        "backend": "inductor",
+        "boundary": "gather -> upstream TensorProduct -> index_add",
+        "enabled": true,
+        "gradient_status": {
+          "o0": "PASS",
+          "o1": "PASS",
+          "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+          "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+        },
+        "graph_breaks": 1,
+        "graphs": 2
+      },
+      "cuda": "12.8",
+      "determinism_status": "PASS",
+      "device": "cuda:0",
+      "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+      "exclusive_device_probe": {
+        "after_bytes": 1117782016,
+        "allocator": "cudaMalloc",
+        "attempted": true,
+        "before_bytes": 1117782016,
+        "during_bytes": 1184890880,
+        "host_pid": 2104,
+        "probe_bytes": 67108864,
+        "source": "usedGpuMemory",
+        "verified": true
+      },
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "first_step_cum_gpu_ms": 3224.552001953125,
+      "first_step_stage_gpu_ms": 493.5189208984375,
+      "first_step_wall_ms": 3225.0933656468987,
+      "fixture_sha256": "34bee4df35bc44fef28eb28b3bc8246e287558687e649cbdab64da7d8b77337b",
+      "gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "gradient_status": {
+        "o0": "PASS",
+        "o1": "PASS",
+        "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+        "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+      },
+      "graph_sha256": "3bf5fe3bca752b7a424bcddc69dca1fb1671bb3a8ca62aef6a0aa46df7ed3ee6",
+      "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+      "numerical_env": {
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "NVIDIA_TF32_OVERRIDE": "0"
+      },
+      "numerical_environment": {
+        "allow_tf32_cudnn": false,
+        "allow_tf32_matmul": false,
+        "deterministic_algorithms": true,
+        "float32_matmul_precision": "highest"
+      },
+      "nvml_scope": "process_pid",
+      "nvml_scope_counts": {
+        "process_pid": 574
+      },
+      "operator_sha256": "8639f29cb6f650807fe0f0408cb8f296eea4511c5bc58a79ebc7fd4ae5d5f1dc",
+      "order": 1,
+      "output_sha256": [
+        "39707471543838ee3606243fd70df37f87e730140fef151c16207032f4af3975",
+        "7f497d8246159fcab48043497ce55c8e27351ba102ec20bbe3c4ca30e9674bf8",
+        "c021bb7593337512e5eed08e4afef82e26501b75e757763efc66177799281334"
+      ],
+      "peak_alloc_mib": 1794.7548828125,
+      "pre_cell_mem_allocated": 0,
+      "pre_cell_mem_reserved": 0,
+      "problem_identity_sha256": "54cad43b92437e4d547cd747ce08cf3afad68e5046ea9bedc5e7e571b2639737",
+      "process_nvml_peak_bytes": 3500146688,
+      "ref_sha256": "1bf342ba63d4825b09201c563121bba5bde9133ef3c725cb8c3f87906038f710",
+      "repeat_output_sha256": [
+        [
+          "39707471543838ee3606243fd70df37f87e730140fef151c16207032f4af3975",
+          "7f497d8246159fcab48043497ce55c8e27351ba102ec20bbe3c4ca30e9674bf8",
+          "c021bb7593337512e5eed08e4afef82e26501b75e757763efc66177799281334"
+        ],
+        [
+          "39707471543838ee3606243fd70df37f87e730140fef151c16207032f4af3975",
+          "7f497d8246159fcab48043497ce55c8e27351ba102ec20bbe3c4ca30e9674bf8",
+          "c021bb7593337512e5eed08e4afef82e26501b75e757763efc66177799281334"
+        ],
+        [
+          "39707471543838ee3606243fd70df37f87e730140fef151c16207032f4af3975",
+          "7f497d8246159fcab48043497ce55c8e27351ba102ec20bbe3c4ca30e9674bf8",
+          "c021bb7593337512e5eed08e4afef82e26501b75e757763efc66177799281334"
+        ],
+        [
+          "39707471543838ee3606243fd70df37f87e730140fef151c16207032f4af3975",
+          "7f497d8246159fcab48043497ce55c8e27351ba102ec20bbe3c4ca30e9674bf8",
+          "c021bb7593337512e5eed08e4afef82e26501b75e757763efc66177799281334"
+        ],
+        [
+          "39707471543838ee3606243fd70df37f87e730140fef151c16207032f4af3975",
+          "7f497d8246159fcab48043497ce55c8e27351ba102ec20bbe3c4ca30e9674bf8",
+          "c021bb7593337512e5eed08e4afef82e26501b75e757763efc66177799281334"
+        ],
+        [
+          "39707471543838ee3606243fd70df37f87e730140fef151c16207032f4af3975",
+          "7f497d8246159fcab48043497ce55c8e27351ba102ec20bbe3c4ca30e9674bf8",
+          "c021bb7593337512e5eed08e4afef82e26501b75e757763efc66177799281334"
+        ],
+        [
+          "39707471543838ee3606243fd70df37f87e730140fef151c16207032f4af3975",
+          "7f497d8246159fcab48043497ce55c8e27351ba102ec20bbe3c4ca30e9674bf8",
+          "c021bb7593337512e5eed08e4afef82e26501b75e757763efc66177799281334"
+        ],
+        [
+          "39707471543838ee3606243fd70df37f87e730140fef151c16207032f4af3975",
+          "7f497d8246159fcab48043497ce55c8e27351ba102ec20bbe3c4ca30e9674bf8",
+          "c021bb7593337512e5eed08e4afef82e26501b75e757763efc66177799281334"
+        ],
+        [
+          "39707471543838ee3606243fd70df37f87e730140fef151c16207032f4af3975",
+          "7f497d8246159fcab48043497ce55c8e27351ba102ec20bbe3c4ca30e9674bf8",
+          "c021bb7593337512e5eed08e4afef82e26501b75e757763efc66177799281334"
+        ],
+        [
+          "39707471543838ee3606243fd70df37f87e730140fef151c16207032f4af3975",
+          "7f497d8246159fcab48043497ce55c8e27351ba102ec20bbe3c4ca30e9674bf8",
+          "c021bb7593337512e5eed08e4afef82e26501b75e757763efc66177799281334"
+        ],
+        [
+          "39707471543838ee3606243fd70df37f87e730140fef151c16207032f4af3975",
+          "7f497d8246159fcab48043497ce55c8e27351ba102ec20bbe3c4ca30e9674bf8",
+          "c021bb7593337512e5eed08e4afef82e26501b75e757763efc66177799281334"
+        ],
+        [
+          "39707471543838ee3606243fd70df37f87e730140fef151c16207032f4af3975",
+          "7f497d8246159fcab48043497ce55c8e27351ba102ec20bbe3c4ca30e9674bf8",
+          "c021bb7593337512e5eed08e4afef82e26501b75e757763efc66177799281334"
+        ],
+        [
+          "39707471543838ee3606243fd70df37f87e730140fef151c16207032f4af3975",
+          "7f497d8246159fcab48043497ce55c8e27351ba102ec20bbe3c4ca30e9674bf8",
+          "c021bb7593337512e5eed08e4afef82e26501b75e757763efc66177799281334"
+        ],
+        [
+          "39707471543838ee3606243fd70df37f87e730140fef151c16207032f4af3975",
+          "7f497d8246159fcab48043497ce55c8e27351ba102ec20bbe3c4ca30e9674bf8",
+          "c021bb7593337512e5eed08e4afef82e26501b75e757763efc66177799281334"
+        ],
+        [
+          "39707471543838ee3606243fd70df37f87e730140fef151c16207032f4af3975",
+          "7f497d8246159fcab48043497ce55c8e27351ba102ec20bbe3c4ca30e9674bf8",
+          "c021bb7593337512e5eed08e4afef82e26501b75e757763efc66177799281334"
+        ]
+      ],
+      "repeats": 15,
+      "resolved_variant": "upstream_e3nn_0.5.0",
+      "runtime_provenance": {
+        "cuda": "12.8",
+        "distribution_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+        "package_python_files": 62,
+        "sys_executable": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/bin/python",
+        "sys_prefix": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128",
+        "torch": "2.11.0+cu128",
+        "triton": "3.6.0",
+        "version": "0.5.0",
+        "wheel_path": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/wheelhouse/e3nn-0.5.0-py3-none-any.whl",
+        "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+      },
+      "soabi": "cpython-310-x86_64-linux-gnu",
+      "status": "PASS",
+      "steady": {
+        "cpu_stage_wall_ms": null,
+        "cum_gpu_ms": [
+          13.169695854187012,
+          13.909024238586426,
+          14.05020809173584,
+          13.639616012573242,
+          13.86518383026123,
+          13.821663856506348,
+          13.683967590332031,
+          13.640704154968262,
+          13.815808296203613,
+          13.817279815673828,
+          13.814240455627441,
+          13.545760154724121,
+          13.915264129638672,
+          14.075584411621094,
+          14.058624267578125
+        ],
+        "raw_cum_gpu_ms": [
+          13.169695854187012,
+          13.909024238586426,
+          14.05020809173584,
+          13.639616012573242,
+          13.86518383026123,
+          13.821663856506348,
+          13.683967590332031,
+          13.640704154968262,
+          13.815808296203613,
+          13.817279815673828,
+          13.814240455627441,
+          13.545760154724121,
+          13.915264129638672,
+          14.075584411621094,
+          14.058624267578125
+        ],
+        "raw_stage_gpu_ms": [
+          10.004960060119629,
+          10.121888160705566,
+          10.17743968963623,
+          10.00102424621582,
+          10.057920455932617,
+          10.005951881408691,
+          9.994879722595215,
+          10.002559661865234,
+          9.995072364807129,
+          10.03331184387207,
+          9.994367599487305,
+          10.00870418548584,
+          10.094271659851074,
+          10.202367782592773,
+          10.195296287536621
+        ],
+        "stage_gpu_ms": [
+          10.004960060119629,
+          10.121888160705566,
+          10.17743968963623,
+          10.00102424621582,
+          10.057920455932617,
+          10.005951881408691,
+          9.994879722595215,
+          10.002559661865234,
+          9.995072364807129,
+          10.03331184387207,
+          9.994367599487305,
+          10.00870418548584,
+          10.094271659851074,
+          10.202367782592773,
+          10.195296287536621
+        ],
+        "stage_gpu_ms_iqr": 0.10628795623779297,
+        "stage_gpu_ms_median": 10.00870418548584,
+        "wall_ms": [
+          13.357976917177439,
+          14.14260407909751,
+          14.293583109974861,
+          13.860533013939857,
+          14.097802340984344,
+          14.063881244510412,
+          13.905175030231476,
+          13.868106063455343,
+          14.065661001950502,
+          14.07103706151247,
+          14.142504893243313,
+          13.762089889496565,
+          14.157542027533054,
+          14.332714024931192,
+          14.331764075905085
+        ]
+      },
+      "strict_equivalence_pass": true,
+      "timing_status": "RECORDED",
+      "torch": "2.11.0+cu128",
+      "triton": "3.6.0",
+      "version": "0.5.0",
+      "warmup": 5,
+      "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+    },
+    "C1|omat-768|float32|o2": {
+      "accuracy_status": "HOLD",
+      "determinism_status": "HOLD",
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "returncode": 1,
+      "status": "ERROR",
+      "stderr_tail": "timing, repeats, repeated_hashes, peak_alloc = _measure_convolution(\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 157, in _measure_convolution\n    out, first_timing = run(record_events=True)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 268, in run\n    return _run_chain(apply, tensors, args.order, graph_apply, record_events=record_events)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 131, in _run_chain\n    g2 = torch.autograd.grad(g1, (g, x, y, w), grad_outputs=(rx, ry, rw), create_graph=order >= 3)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/__init__.py\", line 532, in grad\n    result = _engine_run_backward(\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/graph.py\", line 869, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/function.py\", line 317, in apply\n    return user_fn(self, *args)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py\", line 2768, in backward\n    raise RuntimeError(\nRuntimeError: torch.compile with aot_autograd does not currently support double backward\n\n",
+      "stdout_tail": "",
+      "timing_status": "HOLD"
+    },
+    "C1|omat-768|float64|o0": {
+      "accuracy_status": "PASS",
+      "accuracy_tensors": [
+        {
+          "max_abs_error": 3.3306690738754696e-16,
+          "nonfinite_count": 0,
+          "numel": 2408448,
+          "passed": true,
+          "tensor": "o0_0"
+        }
+      ],
+      "allocation_id": "inspire-p4-h100-si-20261129234035",
+      "backend_version": "0.5.0",
+      "compile": {
+        "backend": "inductor",
+        "boundary": "gather -> upstream TensorProduct -> index_add",
+        "enabled": true,
+        "gradient_status": {
+          "o0": "PASS",
+          "o1": "PASS",
+          "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+          "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+        },
+        "graph_breaks": 1,
+        "graphs": 2
+      },
+      "cuda": "12.8",
+      "determinism_status": "PASS",
+      "device": "cuda:0",
+      "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+      "exclusive_device_probe": {
+        "after_bytes": 1566572544,
+        "allocator": "cudaMalloc",
+        "attempted": true,
+        "before_bytes": 1566572544,
+        "during_bytes": 1633681408,
+        "host_pid": 4670,
+        "probe_bytes": 67108864,
+        "source": "usedGpuMemory",
+        "verified": true
+      },
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "first_step_cum_gpu_ms": 2849.0576171875,
+      "first_step_stage_gpu_ms": 2849.021728515625,
+      "first_step_wall_ms": 2849.350912962109,
+      "fixture_sha256": "9a7949ff2692e98265696045042e822fd35d0c0736808f88b72f2b7d0798b51d",
+      "gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "gradient_status": {
+        "o0": "PASS",
+        "o1": "PASS",
+        "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+        "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+      },
+      "graph_sha256": "3bf5fe3bca752b7a424bcddc69dca1fb1671bb3a8ca62aef6a0aa46df7ed3ee6",
+      "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+      "numerical_env": {
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "NVIDIA_TF32_OVERRIDE": "0"
+      },
+      "numerical_environment": {
+        "allow_tf32_cudnn": false,
+        "allow_tf32_matmul": false,
+        "deterministic_algorithms": true,
+        "float32_matmul_precision": "highest"
+      },
+      "nvml_scope": "process_pid",
+      "nvml_scope_counts": {
+        "process_pid": 279
+      },
+      "operator_sha256": "8639f29cb6f650807fe0f0408cb8f296eea4511c5bc58a79ebc7fd4ae5d5f1dc",
+      "order": 0,
+      "output_sha256": [
+        "a2d0845c6eda2ea0457797d173fc63db6d17daa3dfa8fa7c496070e087a1884b"
+      ],
+      "peak_alloc_mib": 2829.84814453125,
+      "pre_cell_mem_allocated": 0,
+      "pre_cell_mem_reserved": 0,
+      "problem_identity_sha256": "4a1ed32fb3bbed1da5cd3ef8e68925313bd9c7d607e9323e120bbbe70b1b1225",
+      "process_nvml_peak_bytes": 4093640704,
+      "ref_sha256": "3898f92068b2f395aed81bfb78c8d3f0b46b1a3feb1abc9164ade5876df6964c",
+      "repeat_output_sha256": [
+        [
+          "a2d0845c6eda2ea0457797d173fc63db6d17daa3dfa8fa7c496070e087a1884b"
+        ],
+        [
+          "a2d0845c6eda2ea0457797d173fc63db6d17daa3dfa8fa7c496070e087a1884b"
+        ],
+        [
+          "a2d0845c6eda2ea0457797d173fc63db6d17daa3dfa8fa7c496070e087a1884b"
+        ],
+        [
+          "a2d0845c6eda2ea0457797d173fc63db6d17daa3dfa8fa7c496070e087a1884b"
+        ],
+        [
+          "a2d0845c6eda2ea0457797d173fc63db6d17daa3dfa8fa7c496070e087a1884b"
+        ],
+        [
+          "a2d0845c6eda2ea0457797d173fc63db6d17daa3dfa8fa7c496070e087a1884b"
+        ],
+        [
+          "a2d0845c6eda2ea0457797d173fc63db6d17daa3dfa8fa7c496070e087a1884b"
+        ],
+        [
+          "a2d0845c6eda2ea0457797d173fc63db6d17daa3dfa8fa7c496070e087a1884b"
+        ],
+        [
+          "a2d0845c6eda2ea0457797d173fc63db6d17daa3dfa8fa7c496070e087a1884b"
+        ],
+        [
+          "a2d0845c6eda2ea0457797d173fc63db6d17daa3dfa8fa7c496070e087a1884b"
+        ],
+        [
+          "a2d0845c6eda2ea0457797d173fc63db6d17daa3dfa8fa7c496070e087a1884b"
+        ],
+        [
+          "a2d0845c6eda2ea0457797d173fc63db6d17daa3dfa8fa7c496070e087a1884b"
+        ],
+        [
+          "a2d0845c6eda2ea0457797d173fc63db6d17daa3dfa8fa7c496070e087a1884b"
+        ],
+        [
+          "a2d0845c6eda2ea0457797d173fc63db6d17daa3dfa8fa7c496070e087a1884b"
+        ],
+        [
+          "a2d0845c6eda2ea0457797d173fc63db6d17daa3dfa8fa7c496070e087a1884b"
+        ]
+      ],
+      "repeats": 15,
+      "resolved_variant": "upstream_e3nn_0.5.0",
+      "runtime_provenance": {
+        "cuda": "12.8",
+        "distribution_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+        "package_python_files": 62,
+        "sys_executable": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/bin/python",
+        "sys_prefix": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128",
+        "torch": "2.11.0+cu128",
+        "triton": "3.6.0",
+        "version": "0.5.0",
+        "wheel_path": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/wheelhouse/e3nn-0.5.0-py3-none-any.whl",
+        "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+      },
+      "soabi": "cpython-310-x86_64-linux-gnu",
+      "status": "PASS",
+      "steady": {
+        "cpu_stage_wall_ms": null,
+        "cum_gpu_ms": [
+          4.662464141845703,
+          4.72870397567749,
+          4.785791873931885,
+          4.741759777069092,
+          4.764575958251953,
+          4.808640003204346,
+          4.765439987182617,
+          4.743807792663574,
+          4.740575790405273,
+          4.742015838623047,
+          4.7373762130737305,
+          4.74832010269165,
+          4.742464065551758,
+          4.838560104370117,
+          4.7674560546875
+        ],
+        "raw_cum_gpu_ms": [
+          4.662464141845703,
+          4.72870397567749,
+          4.785791873931885,
+          4.741759777069092,
+          4.764575958251953,
+          4.808640003204346,
+          4.765439987182617,
+          4.743807792663574,
+          4.740575790405273,
+          4.742015838623047,
+          4.7373762130737305,
+          4.74832010269165,
+          4.742464065551758,
+          4.838560104370117,
+          4.7674560546875
+        ],
+        "raw_stage_gpu_ms": [
+          4.645631790161133,
+          4.713376045227051,
+          4.769311904907227,
+          4.7257280349731445,
+          4.7481279373168945,
+          4.7927680015563965,
+          4.749631881713867,
+          4.728127956390381,
+          4.725056171417236,
+          4.726367950439453,
+          4.721759796142578,
+          4.731904029846191,
+          4.727071762084961,
+          4.822144031524658,
+          4.751840114593506
+        ],
+        "stage_gpu_ms": [
+          4.645631790161133,
+          4.713376045227051,
+          4.769311904907227,
+          4.7257280349731445,
+          4.7481279373168945,
+          4.7927680015563965,
+          4.749631881713867,
+          4.728127956390381,
+          4.725056171417236,
+          4.726367950439453,
+          4.721759796142578,
+          4.731904029846191,
+          4.727071762084961,
+          4.822144031524658,
+          4.751840114593506
+        ],
+        "stage_gpu_ms_iqr": 0.025343894958496094,
+        "stage_gpu_ms_median": 4.728127956390381,
+        "wall_ms": [
+          4.7560459934175014,
+          4.825736861675978,
+          4.885883070528507,
+          4.839268047362566,
+          4.860683809965849,
+          4.908769391477108,
+          4.862484056502581,
+          4.847005009651184,
+          4.838752094656229,
+          4.83667803928256,
+          4.8356251791119576,
+          4.8436373472213745,
+          4.839480854570866,
+          4.942755214869976,
+          4.86587081104517
+        ]
+      },
+      "strict_equivalence_pass": true,
+      "timing_status": "RECORDED",
+      "torch": "2.11.0+cu128",
+      "triton": "3.6.0",
+      "version": "0.5.0",
+      "warmup": 5,
+      "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+    },
+    "C1|omat-768|float64|o1": {
+      "accuracy_status": "PASS",
+      "accuracy_tensors": [
+        {
+          "max_abs_error": 7.771561172376096e-16,
+          "nonfinite_count": 0,
+          "numel": 368640,
+          "passed": true,
+          "tensor": "o1_0"
+        },
+        {
+          "max_abs_error": 2.220446049250313e-16,
+          "nonfinite_count": 0,
+          "numel": 335736,
+          "passed": true,
+          "tensor": "o1_1"
+        },
+        {
+          "max_abs_error": 5.551115123125783e-17,
+          "nonfinite_count": 0,
+          "numel": 35811840,
+          "passed": true,
+          "tensor": "o1_2"
+        }
+      ],
+      "allocation_id": "inspire-p4-h100-si-20261129234035",
+      "backend_version": "0.5.0",
+      "compile": {
+        "backend": "inductor",
+        "boundary": "gather -> upstream TensorProduct -> index_add",
+        "enabled": true,
+        "gradient_status": {
+          "o0": "PASS",
+          "o1": "PASS",
+          "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+          "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+        },
+        "graph_breaks": 1,
+        "graphs": 2
+      },
+      "cuda": "12.8",
+      "determinism_status": "PASS",
+      "device": "cuda:0",
+      "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+      "exclusive_device_probe": {
+        "after_bytes": 1566572544,
+        "allocator": "cudaMalloc",
+        "attempted": true,
+        "before_bytes": 1566572544,
+        "during_bytes": 1633681408,
+        "host_pid": 5581,
+        "probe_bytes": 67108864,
+        "source": "usedGpuMemory",
+        "verified": true
+      },
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "first_step_cum_gpu_ms": 2997.346435546875,
+      "first_step_stage_gpu_ms": 503.6729736328125,
+      "first_step_wall_ms": 2997.8669760748744,
+      "fixture_sha256": "9a7949ff2692e98265696045042e822fd35d0c0736808f88b72f2b7d0798b51d",
+      "gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "gradient_status": {
+        "o0": "PASS",
+        "o1": "PASS",
+        "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+        "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+      },
+      "graph_sha256": "3bf5fe3bca752b7a424bcddc69dca1fb1671bb3a8ca62aef6a0aa46df7ed3ee6",
+      "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+      "numerical_env": {
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "NVIDIA_TF32_OVERRIDE": "0"
+      },
+      "numerical_environment": {
+        "allow_tf32_cudnn": false,
+        "allow_tf32_matmul": false,
+        "deterministic_algorithms": true,
+        "float32_matmul_precision": "highest"
+      },
+      "nvml_scope": "process_pid",
+      "nvml_scope_counts": {
+        "process_pid": 848
+      },
+      "operator_sha256": "8639f29cb6f650807fe0f0408cb8f296eea4511c5bc58a79ebc7fd4ae5d5f1dc",
+      "order": 1,
+      "output_sha256": [
+        "2cf8b06e791b7c7273b475b1ebedea74b4147cf4f474c23567415fbf11e6cf80",
+        "330d6c517b723a02982553bfff206c350bca02ad70d29690e2d2c1fefc93ed71",
+        "d820906c409eb9f0c78b1342d7327c3b7122ccee1bfe7aeabf675aec513b4d62"
+      ],
+      "peak_alloc_mib": 3525.7939453125,
+      "pre_cell_mem_allocated": 0,
+      "pre_cell_mem_reserved": 0,
+      "problem_identity_sha256": "4a1ed32fb3bbed1da5cd3ef8e68925313bd9c7d607e9323e120bbbe70b1b1225",
+      "process_nvml_peak_bytes": 5708447744,
+      "ref_sha256": "a86a2bfa6a3e3d5e5247e831f0284d7a19bcca3c7be4ffdbdcb91c168868c091",
+      "repeat_output_sha256": [
+        [
+          "2cf8b06e791b7c7273b475b1ebedea74b4147cf4f474c23567415fbf11e6cf80",
+          "330d6c517b723a02982553bfff206c350bca02ad70d29690e2d2c1fefc93ed71",
+          "d820906c409eb9f0c78b1342d7327c3b7122ccee1bfe7aeabf675aec513b4d62"
+        ],
+        [
+          "2cf8b06e791b7c7273b475b1ebedea74b4147cf4f474c23567415fbf11e6cf80",
+          "330d6c517b723a02982553bfff206c350bca02ad70d29690e2d2c1fefc93ed71",
+          "d820906c409eb9f0c78b1342d7327c3b7122ccee1bfe7aeabf675aec513b4d62"
+        ],
+        [
+          "2cf8b06e791b7c7273b475b1ebedea74b4147cf4f474c23567415fbf11e6cf80",
+          "330d6c517b723a02982553bfff206c350bca02ad70d29690e2d2c1fefc93ed71",
+          "d820906c409eb9f0c78b1342d7327c3b7122ccee1bfe7aeabf675aec513b4d62"
+        ],
+        [
+          "2cf8b06e791b7c7273b475b1ebedea74b4147cf4f474c23567415fbf11e6cf80",
+          "330d6c517b723a02982553bfff206c350bca02ad70d29690e2d2c1fefc93ed71",
+          "d820906c409eb9f0c78b1342d7327c3b7122ccee1bfe7aeabf675aec513b4d62"
+        ],
+        [
+          "2cf8b06e791b7c7273b475b1ebedea74b4147cf4f474c23567415fbf11e6cf80",
+          "330d6c517b723a02982553bfff206c350bca02ad70d29690e2d2c1fefc93ed71",
+          "d820906c409eb9f0c78b1342d7327c3b7122ccee1bfe7aeabf675aec513b4d62"
+        ],
+        [
+          "2cf8b06e791b7c7273b475b1ebedea74b4147cf4f474c23567415fbf11e6cf80",
+          "330d6c517b723a02982553bfff206c350bca02ad70d29690e2d2c1fefc93ed71",
+          "d820906c409eb9f0c78b1342d7327c3b7122ccee1bfe7aeabf675aec513b4d62"
+        ],
+        [
+          "2cf8b06e791b7c7273b475b1ebedea74b4147cf4f474c23567415fbf11e6cf80",
+          "330d6c517b723a02982553bfff206c350bca02ad70d29690e2d2c1fefc93ed71",
+          "d820906c409eb9f0c78b1342d7327c3b7122ccee1bfe7aeabf675aec513b4d62"
+        ],
+        [
+          "2cf8b06e791b7c7273b475b1ebedea74b4147cf4f474c23567415fbf11e6cf80",
+          "330d6c517b723a02982553bfff206c350bca02ad70d29690e2d2c1fefc93ed71",
+          "d820906c409eb9f0c78b1342d7327c3b7122ccee1bfe7aeabf675aec513b4d62"
+        ],
+        [
+          "2cf8b06e791b7c7273b475b1ebedea74b4147cf4f474c23567415fbf11e6cf80",
+          "330d6c517b723a02982553bfff206c350bca02ad70d29690e2d2c1fefc93ed71",
+          "d820906c409eb9f0c78b1342d7327c3b7122ccee1bfe7aeabf675aec513b4d62"
+        ],
+        [
+          "2cf8b06e791b7c7273b475b1ebedea74b4147cf4f474c23567415fbf11e6cf80",
+          "330d6c517b723a02982553bfff206c350bca02ad70d29690e2d2c1fefc93ed71",
+          "d820906c409eb9f0c78b1342d7327c3b7122ccee1bfe7aeabf675aec513b4d62"
+        ],
+        [
+          "2cf8b06e791b7c7273b475b1ebedea74b4147cf4f474c23567415fbf11e6cf80",
+          "330d6c517b723a02982553bfff206c350bca02ad70d29690e2d2c1fefc93ed71",
+          "d820906c409eb9f0c78b1342d7327c3b7122ccee1bfe7aeabf675aec513b4d62"
+        ],
+        [
+          "2cf8b06e791b7c7273b475b1ebedea74b4147cf4f474c23567415fbf11e6cf80",
+          "330d6c517b723a02982553bfff206c350bca02ad70d29690e2d2c1fefc93ed71",
+          "d820906c409eb9f0c78b1342d7327c3b7122ccee1bfe7aeabf675aec513b4d62"
+        ],
+        [
+          "2cf8b06e791b7c7273b475b1ebedea74b4147cf4f474c23567415fbf11e6cf80",
+          "330d6c517b723a02982553bfff206c350bca02ad70d29690e2d2c1fefc93ed71",
+          "d820906c409eb9f0c78b1342d7327c3b7122ccee1bfe7aeabf675aec513b4d62"
+        ],
+        [
+          "2cf8b06e791b7c7273b475b1ebedea74b4147cf4f474c23567415fbf11e6cf80",
+          "330d6c517b723a02982553bfff206c350bca02ad70d29690e2d2c1fefc93ed71",
+          "d820906c409eb9f0c78b1342d7327c3b7122ccee1bfe7aeabf675aec513b4d62"
+        ],
+        [
+          "2cf8b06e791b7c7273b475b1ebedea74b4147cf4f474c23567415fbf11e6cf80",
+          "330d6c517b723a02982553bfff206c350bca02ad70d29690e2d2c1fefc93ed71",
+          "d820906c409eb9f0c78b1342d7327c3b7122ccee1bfe7aeabf675aec513b4d62"
+        ]
+      ],
+      "repeats": 15,
+      "resolved_variant": "upstream_e3nn_0.5.0",
+      "runtime_provenance": {
+        "cuda": "12.8",
+        "distribution_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+        "package_python_files": 62,
+        "sys_executable": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/bin/python",
+        "sys_prefix": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128",
+        "torch": "2.11.0+cu128",
+        "triton": "3.6.0",
+        "version": "0.5.0",
+        "wheel_path": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/wheelhouse/e3nn-0.5.0-py3-none-any.whl",
+        "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+      },
+      "soabi": "cpython-310-x86_64-linux-gnu",
+      "status": "PASS",
+      "steady": {
+        "cpu_stage_wall_ms": null,
+        "cum_gpu_ms": [
+          22.311424255371094,
+          22.63145637512207,
+          22.611648559570312,
+          22.612672805786133,
+          22.579008102416992,
+          22.58527946472168,
+          22.588415145874023,
+          22.552288055419922,
+          22.593791961669922,
+          22.583520889282227,
+          22.5861759185791,
+          22.579904556274414,
+          22.531583786010742,
+          22.56844711303711,
+          22.599327087402344
+        ],
+        "raw_cum_gpu_ms": [
+          22.311424255371094,
+          22.63145637512207,
+          22.611648559570312,
+          22.612672805786133,
+          22.579008102416992,
+          22.58527946472168,
+          22.588415145874023,
+          22.552288055419922,
+          22.593791961669922,
+          22.583520889282227,
+          22.5861759185791,
+          22.579904556274414,
+          22.531583786010742,
+          22.56844711303711,
+          22.599327087402344
+        ],
+        "raw_stage_gpu_ms": [
+          17.325632095336914,
+          17.329439163208008,
+          17.31564712524414,
+          17.314943313598633,
+          17.325632095336914,
+          17.324031829833984,
+          17.315872192382812,
+          17.318592071533203,
+          17.318464279174805,
+          17.323135375976562,
+          17.323680877685547,
+          17.330175399780273,
+          17.334592819213867,
+          17.32022476196289,
+          17.327775955200195
+        ],
+        "stage_gpu_ms": [
+          17.325632095336914,
+          17.329439163208008,
+          17.31564712524414,
+          17.314943313598633,
+          17.325632095336914,
+          17.324031829833984,
+          17.315872192382812,
+          17.318592071533203,
+          17.318464279174805,
+          17.323135375976562,
+          17.323680877685547,
+          17.330175399780273,
+          17.334592819213867,
+          17.32022476196289,
+          17.327775955200195
+        ],
+        "stage_gpu_ms_iqr": 0.008175849914550781,
+        "stage_gpu_ms_median": 17.323680877685547,
+        "wall_ms": [
+          22.524876054376364,
+          22.88834610953927,
+          22.88268320262432,
+          22.85086363554001,
+          22.82882621511817,
+          22.80815178528428,
+          22.830558940768242,
+          22.807867266237736,
+          22.836051415652037,
+          22.844656836241484,
+          22.844405844807625,
+          22.821711376309395,
+          22.765066009014845,
+          22.81298628076911,
+          22.839719895273447
+        ]
+      },
+      "strict_equivalence_pass": true,
+      "timing_status": "RECORDED",
+      "torch": "2.11.0+cu128",
+      "triton": "3.6.0",
+      "version": "0.5.0",
+      "warmup": 5,
+      "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+    },
+    "C1|omat-768|float64|o2": {
+      "accuracy_status": "HOLD",
+      "determinism_status": "HOLD",
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "returncode": 1,
+      "status": "ERROR",
+      "stderr_tail": "timing, repeats, repeated_hashes, peak_alloc = _measure_convolution(\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 157, in _measure_convolution\n    out, first_timing = run(record_events=True)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 268, in run\n    return _run_chain(apply, tensors, args.order, graph_apply, record_events=record_events)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 131, in _run_chain\n    g2 = torch.autograd.grad(g1, (g, x, y, w), grad_outputs=(rx, ry, rw), create_graph=order >= 3)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/__init__.py\", line 532, in grad\n    result = _engine_run_backward(\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/graph.py\", line 869, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/function.py\", line 317, in apply\n    return user_fn(self, *args)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py\", line 2768, in backward\n    raise RuntimeError(\nRuntimeError: torch.compile with aot_autograd does not currently support double backward\n\n",
+      "stdout_tail": "",
+      "timing_status": "HOLD"
+    },
+    "C2|omat-768|float32|o0": {
+      "accuracy_status": "PASS",
+      "accuracy_tensors": [
+        {
+          "max_abs_error": 2.667504349629368e-07,
+          "nonfinite_count": 0,
+          "numel": 6979584,
+          "passed": true,
+          "tensor": "o0_0"
+        }
+      ],
+      "allocation_id": "inspire-p4-h100-si-20261129234035",
+      "backend_version": "0.5.0",
+      "compile": {
+        "backend": "inductor",
+        "boundary": "gather -> upstream TensorProduct -> index_add",
+        "enabled": true,
+        "gradient_status": {
+          "o0": "PASS",
+          "o1": "PASS",
+          "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+          "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+        },
+        "graph_breaks": 1,
+        "graphs": 2
+      },
+      "cuda": "12.8",
+      "determinism_status": "PASS",
+      "device": "cuda:0",
+      "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+      "exclusive_device_probe": {
+        "after_bytes": 1696595968,
+        "allocator": "cudaMalloc",
+        "attempted": true,
+        "before_bytes": 1696595968,
+        "during_bytes": 1763704832,
+        "host_pid": 8033,
+        "probe_bytes": 67108864,
+        "source": "usedGpuMemory",
+        "verified": true
+      },
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "first_step_cum_gpu_ms": 2476.896728515625,
+      "first_step_stage_gpu_ms": 2476.859375,
+      "first_step_wall_ms": 2477.17303596437,
+      "fixture_sha256": "f3b7bd55ac7ba701521f4fd3c075bb2cc8d1835d10e47bb999a05f825ac6be08",
+      "gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "gradient_status": {
+        "o0": "PASS",
+        "o1": "PASS",
+        "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+        "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+      },
+      "graph_sha256": "3bf5fe3bca752b7a424bcddc69dca1fb1671bb3a8ca62aef6a0aa46df7ed3ee6",
+      "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+      "numerical_env": {
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "NVIDIA_TF32_OVERRIDE": "0"
+      },
+      "numerical_environment": {
+        "allow_tf32_cudnn": false,
+        "allow_tf32_matmul": false,
+        "deterministic_algorithms": true,
+        "float32_matmul_precision": "highest"
+      },
+      "nvml_scope": "process_pid",
+      "nvml_scope_counts": {
+        "process_pid": 270
+      },
+      "operator_sha256": "d58c9f743cbbde5ae9c301cc6f4a0fcee913f9b999ea55a393c47a095ba32002",
+      "order": 0,
+      "output_sha256": [
+        "ffc1aad09b51830d2417cc15eb705d345de08c0f3b1805138e9c47d105b314b7"
+      ],
+      "peak_alloc_mib": 3786.416015625,
+      "pre_cell_mem_allocated": 0,
+      "pre_cell_mem_reserved": 0,
+      "problem_identity_sha256": "c058426247b0d223c2fd3c3e40d0af814e3dd3c53e5c33c088dbe7dd5ef6a796",
+      "process_nvml_peak_bytes": 5618270208,
+      "ref_sha256": "652fa7991595b0b626de303f57f3158e2e5abce8494ba9773fad7e775a6bd25f",
+      "repeat_output_sha256": [
+        [
+          "ffc1aad09b51830d2417cc15eb705d345de08c0f3b1805138e9c47d105b314b7"
+        ],
+        [
+          "ffc1aad09b51830d2417cc15eb705d345de08c0f3b1805138e9c47d105b314b7"
+        ],
+        [
+          "ffc1aad09b51830d2417cc15eb705d345de08c0f3b1805138e9c47d105b314b7"
+        ],
+        [
+          "ffc1aad09b51830d2417cc15eb705d345de08c0f3b1805138e9c47d105b314b7"
+        ],
+        [
+          "ffc1aad09b51830d2417cc15eb705d345de08c0f3b1805138e9c47d105b314b7"
+        ],
+        [
+          "ffc1aad09b51830d2417cc15eb705d345de08c0f3b1805138e9c47d105b314b7"
+        ],
+        [
+          "ffc1aad09b51830d2417cc15eb705d345de08c0f3b1805138e9c47d105b314b7"
+        ],
+        [
+          "ffc1aad09b51830d2417cc15eb705d345de08c0f3b1805138e9c47d105b314b7"
+        ],
+        [
+          "ffc1aad09b51830d2417cc15eb705d345de08c0f3b1805138e9c47d105b314b7"
+        ],
+        [
+          "ffc1aad09b51830d2417cc15eb705d345de08c0f3b1805138e9c47d105b314b7"
+        ],
+        [
+          "ffc1aad09b51830d2417cc15eb705d345de08c0f3b1805138e9c47d105b314b7"
+        ],
+        [
+          "ffc1aad09b51830d2417cc15eb705d345de08c0f3b1805138e9c47d105b314b7"
+        ],
+        [
+          "ffc1aad09b51830d2417cc15eb705d345de08c0f3b1805138e9c47d105b314b7"
+        ],
+        [
+          "ffc1aad09b51830d2417cc15eb705d345de08c0f3b1805138e9c47d105b314b7"
+        ],
+        [
+          "ffc1aad09b51830d2417cc15eb705d345de08c0f3b1805138e9c47d105b314b7"
+        ]
+      ],
+      "repeats": 15,
+      "resolved_variant": "upstream_e3nn_0.5.0",
+      "runtime_provenance": {
+        "cuda": "12.8",
+        "distribution_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+        "package_python_files": 62,
+        "sys_executable": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/bin/python",
+        "sys_prefix": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128",
+        "torch": "2.11.0+cu128",
+        "triton": "3.6.0",
+        "version": "0.5.0",
+        "wheel_path": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/wheelhouse/e3nn-0.5.0-py3-none-any.whl",
+        "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+      },
+      "soabi": "cpython-310-x86_64-linux-gnu",
+      "status": "PASS",
+      "steady": {
+        "cpu_stage_wall_ms": null,
+        "cum_gpu_ms": [
+          8.248000144958496,
+          8.364768028259277,
+          8.343711853027344,
+          8.3602876663208,
+          8.485471725463867,
+          8.497344017028809,
+          8.464256286621094,
+          8.523903846740723,
+          8.642975807189941,
+          8.552384376525879,
+          8.542559623718262,
+          8.47987174987793,
+          8.560735702514648,
+          8.627584457397461,
+          8.648896217346191
+        ],
+        "raw_cum_gpu_ms": [
+          8.248000144958496,
+          8.364768028259277,
+          8.343711853027344,
+          8.3602876663208,
+          8.485471725463867,
+          8.497344017028809,
+          8.464256286621094,
+          8.523903846740723,
+          8.642975807189941,
+          8.552384376525879,
+          8.542559623718262,
+          8.47987174987793,
+          8.560735702514648,
+          8.627584457397461,
+          8.648896217346191
+        ],
+        "raw_stage_gpu_ms": [
+          8.230143547058105,
+          8.348352432250977,
+          8.327648162841797,
+          8.344351768493652,
+          8.458784103393555,
+          8.480992317199707,
+          8.446975708007812,
+          8.507967948913574,
+          8.626367568969727,
+          8.536352157592773,
+          8.525407791137695,
+          8.463680267333984,
+          8.544320106506348,
+          8.609408378601074,
+          8.631872177124023
+        ],
+        "stage_gpu_ms": [
+          8.230143547058105,
+          8.348352432250977,
+          8.327648162841797,
+          8.344351768493652,
+          8.458784103393555,
+          8.480992317199707,
+          8.446975708007812,
+          8.507967948913574,
+          8.626367568969727,
+          8.536352157592773,
+          8.525407791137695,
+          8.463680267333984,
+          8.544320106506348,
+          8.609408378601074,
+          8.631872177124023
+        ],
+        "stage_gpu_ms_iqr": 0.14267206192016602,
+        "stage_gpu_ms_median": 8.480992317199707,
+        "wall_ms": [
+          8.348707575351,
+          8.465731050819159,
+          8.441911078989506,
+          8.461845573037863,
+          8.597393985837698,
+          8.617673069238663,
+          8.589732926338911,
+          8.680016733705997,
+          8.77103814855218,
+          8.681017905473709,
+          8.662283420562744,
+          8.593596052378416,
+          8.68264026939869,
+          8.772053755819798,
+          8.77593969926238
+        ]
+      },
+      "strict_equivalence_pass": true,
+      "timing_status": "RECORDED",
+      "torch": "2.11.0+cu128",
+      "triton": "3.6.0",
+      "version": "0.5.0",
+      "warmup": 5,
+      "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+    },
+    "C2|omat-768|float32|o1": {
+      "accuracy_status": "PASS",
+      "accuracy_tensors": [
+        {
+          "max_abs_error": 4.968908855484955e-07,
+          "nonfinite_count": 0,
+          "numel": 884736,
+          "passed": true,
+          "tensor": "o1_0"
+        },
+        {
+          "max_abs_error": 3.998677233774117e-07,
+          "nonfinite_count": 0,
+          "numel": 596864,
+          "passed": true,
+          "tensor": "o1_1"
+        },
+        {
+          "max_abs_error": 7.418318270779878e-08,
+          "nonfinite_count": 0,
+          "numel": 81173504,
+          "passed": true,
+          "tensor": "o1_2"
+        }
+      ],
+      "allocation_id": "inspire-p4-h100-si-20261129234035",
+      "backend_version": "0.5.0",
+      "compile": {
+        "backend": "inductor",
+        "boundary": "gather -> upstream TensorProduct -> index_add",
+        "enabled": true,
+        "gradient_status": {
+          "o0": "PASS",
+          "o1": "PASS",
+          "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+          "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+        },
+        "graph_breaks": 1,
+        "graphs": 2
+      },
+      "cuda": "12.8",
+      "determinism_status": "PASS",
+      "device": "cuda:0",
+      "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+      "exclusive_device_probe": {
+        "after_bytes": 1696595968,
+        "allocator": "cudaMalloc",
+        "attempted": true,
+        "before_bytes": 1696595968,
+        "during_bytes": 1763704832,
+        "host_pid": 8986,
+        "probe_bytes": 67108864,
+        "source": "usedGpuMemory",
+        "verified": true
+      },
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "first_step_cum_gpu_ms": 3087.68310546875,
+      "first_step_stage_gpu_ms": 488.0190124511719,
+      "first_step_wall_ms": 3088.2475869730115,
+      "fixture_sha256": "f3b7bd55ac7ba701521f4fd3c075bb2cc8d1835d10e47bb999a05f825ac6be08",
+      "gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "gradient_status": {
+        "o0": "PASS",
+        "o1": "PASS",
+        "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+        "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+      },
+      "graph_sha256": "3bf5fe3bca752b7a424bcddc69dca1fb1671bb3a8ca62aef6a0aa46df7ed3ee6",
+      "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+      "numerical_env": {
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "NVIDIA_TF32_OVERRIDE": "0"
+      },
+      "numerical_environment": {
+        "allow_tf32_cudnn": false,
+        "allow_tf32_matmul": false,
+        "deterministic_algorithms": true,
+        "float32_matmul_precision": "highest"
+      },
+      "nvml_scope": "process_pid",
+      "nvml_scope_counts": {
+        "process_pid": 954
+      },
+      "operator_sha256": "d58c9f743cbbde5ae9c301cc6f4a0fcee913f9b999ea55a393c47a095ba32002",
+      "order": 1,
+      "output_sha256": [
+        "d2e07961733d08e20f4a4a747f4a0dfe5411263a3445dcefe8a95b670fc67bcc",
+        "b35fbc77e93699e5a795c106f7890f5b11c3671ba8662f219e2143d1ac7bede2",
+        "8630e194227487eb1613649957f114c0f85b29d1ba6c4d22e6b247170b9dd601"
+      ],
+      "peak_alloc_mib": 5514.8271484375,
+      "pre_cell_mem_allocated": 0,
+      "pre_cell_mem_reserved": 0,
+      "problem_identity_sha256": "c058426247b0d223c2fd3c3e40d0af814e3dd3c53e5c33c088dbe7dd5ef6a796",
+      "process_nvml_peak_bytes": 7971274752,
+      "ref_sha256": "64ec3a02a903a80524be054fbff8dd3bbf463dbfd72b367c51195c60ae243744",
+      "repeat_output_sha256": [
+        [
+          "d2e07961733d08e20f4a4a747f4a0dfe5411263a3445dcefe8a95b670fc67bcc",
+          "b35fbc77e93699e5a795c106f7890f5b11c3671ba8662f219e2143d1ac7bede2",
+          "8630e194227487eb1613649957f114c0f85b29d1ba6c4d22e6b247170b9dd601"
+        ],
+        [
+          "d2e07961733d08e20f4a4a747f4a0dfe5411263a3445dcefe8a95b670fc67bcc",
+          "b35fbc77e93699e5a795c106f7890f5b11c3671ba8662f219e2143d1ac7bede2",
+          "8630e194227487eb1613649957f114c0f85b29d1ba6c4d22e6b247170b9dd601"
+        ],
+        [
+          "d2e07961733d08e20f4a4a747f4a0dfe5411263a3445dcefe8a95b670fc67bcc",
+          "b35fbc77e93699e5a795c106f7890f5b11c3671ba8662f219e2143d1ac7bede2",
+          "8630e194227487eb1613649957f114c0f85b29d1ba6c4d22e6b247170b9dd601"
+        ],
+        [
+          "d2e07961733d08e20f4a4a747f4a0dfe5411263a3445dcefe8a95b670fc67bcc",
+          "b35fbc77e93699e5a795c106f7890f5b11c3671ba8662f219e2143d1ac7bede2",
+          "8630e194227487eb1613649957f114c0f85b29d1ba6c4d22e6b247170b9dd601"
+        ],
+        [
+          "d2e07961733d08e20f4a4a747f4a0dfe5411263a3445dcefe8a95b670fc67bcc",
+          "b35fbc77e93699e5a795c106f7890f5b11c3671ba8662f219e2143d1ac7bede2",
+          "8630e194227487eb1613649957f114c0f85b29d1ba6c4d22e6b247170b9dd601"
+        ],
+        [
+          "d2e07961733d08e20f4a4a747f4a0dfe5411263a3445dcefe8a95b670fc67bcc",
+          "b35fbc77e93699e5a795c106f7890f5b11c3671ba8662f219e2143d1ac7bede2",
+          "8630e194227487eb1613649957f114c0f85b29d1ba6c4d22e6b247170b9dd601"
+        ],
+        [
+          "d2e07961733d08e20f4a4a747f4a0dfe5411263a3445dcefe8a95b670fc67bcc",
+          "b35fbc77e93699e5a795c106f7890f5b11c3671ba8662f219e2143d1ac7bede2",
+          "8630e194227487eb1613649957f114c0f85b29d1ba6c4d22e6b247170b9dd601"
+        ],
+        [
+          "d2e07961733d08e20f4a4a747f4a0dfe5411263a3445dcefe8a95b670fc67bcc",
+          "b35fbc77e93699e5a795c106f7890f5b11c3671ba8662f219e2143d1ac7bede2",
+          "8630e194227487eb1613649957f114c0f85b29d1ba6c4d22e6b247170b9dd601"
+        ],
+        [
+          "d2e07961733d08e20f4a4a747f4a0dfe5411263a3445dcefe8a95b670fc67bcc",
+          "b35fbc77e93699e5a795c106f7890f5b11c3671ba8662f219e2143d1ac7bede2",
+          "8630e194227487eb1613649957f114c0f85b29d1ba6c4d22e6b247170b9dd601"
+        ],
+        [
+          "d2e07961733d08e20f4a4a747f4a0dfe5411263a3445dcefe8a95b670fc67bcc",
+          "b35fbc77e93699e5a795c106f7890f5b11c3671ba8662f219e2143d1ac7bede2",
+          "8630e194227487eb1613649957f114c0f85b29d1ba6c4d22e6b247170b9dd601"
+        ],
+        [
+          "d2e07961733d08e20f4a4a747f4a0dfe5411263a3445dcefe8a95b670fc67bcc",
+          "b35fbc77e93699e5a795c106f7890f5b11c3671ba8662f219e2143d1ac7bede2",
+          "8630e194227487eb1613649957f114c0f85b29d1ba6c4d22e6b247170b9dd601"
+        ],
+        [
+          "d2e07961733d08e20f4a4a747f4a0dfe5411263a3445dcefe8a95b670fc67bcc",
+          "b35fbc77e93699e5a795c106f7890f5b11c3671ba8662f219e2143d1ac7bede2",
+          "8630e194227487eb1613649957f114c0f85b29d1ba6c4d22e6b247170b9dd601"
+        ],
+        [
+          "d2e07961733d08e20f4a4a747f4a0dfe5411263a3445dcefe8a95b670fc67bcc",
+          "b35fbc77e93699e5a795c106f7890f5b11c3671ba8662f219e2143d1ac7bede2",
+          "8630e194227487eb1613649957f114c0f85b29d1ba6c4d22e6b247170b9dd601"
+        ],
+        [
+          "d2e07961733d08e20f4a4a747f4a0dfe5411263a3445dcefe8a95b670fc67bcc",
+          "b35fbc77e93699e5a795c106f7890f5b11c3671ba8662f219e2143d1ac7bede2",
+          "8630e194227487eb1613649957f114c0f85b29d1ba6c4d22e6b247170b9dd601"
+        ],
+        [
+          "d2e07961733d08e20f4a4a747f4a0dfe5411263a3445dcefe8a95b670fc67bcc",
+          "b35fbc77e93699e5a795c106f7890f5b11c3671ba8662f219e2143d1ac7bede2",
+          "8630e194227487eb1613649957f114c0f85b29d1ba6c4d22e6b247170b9dd601"
+        ]
+      ],
+      "repeats": 15,
+      "resolved_variant": "upstream_e3nn_0.5.0",
+      "runtime_provenance": {
+        "cuda": "12.8",
+        "distribution_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+        "package_python_files": 62,
+        "sys_executable": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/bin/python",
+        "sys_prefix": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128",
+        "torch": "2.11.0+cu128",
+        "triton": "3.6.0",
+        "version": "0.5.0",
+        "wheel_path": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/wheelhouse/e3nn-0.5.0-py3-none-any.whl",
+        "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+      },
+      "soabi": "cpython-310-x86_64-linux-gnu",
+      "status": "PASS",
+      "steady": {
+        "cpu_stage_wall_ms": null,
+        "cum_gpu_ms": [
+          34.5524787902832,
+          34.80742263793945,
+          34.811649322509766,
+          34.83891296386719,
+          34.844703674316406,
+          34.85472106933594,
+          34.814144134521484,
+          34.82815933227539,
+          34.82227325439453,
+          34.82102584838867,
+          34.84143829345703,
+          34.84880065917969,
+          34.82966232299805,
+          34.83420944213867,
+          34.8263053894043
+        ],
+        "raw_cum_gpu_ms": [
+          34.5524787902832,
+          34.80742263793945,
+          34.811649322509766,
+          34.83891296386719,
+          34.844703674316406,
+          34.85472106933594,
+          34.814144134521484,
+          34.82815933227539,
+          34.82227325439453,
+          34.82102584838867,
+          34.84143829345703,
+          34.84880065917969,
+          34.82966232299805,
+          34.83420944213867,
+          34.8263053894043
+        ],
+        "raw_stage_gpu_ms": [
+          25.887104034423828,
+          25.882976531982422,
+          25.874271392822266,
+          25.879680633544922,
+          25.892704010009766,
+          25.867584228515625,
+          25.871807098388672,
+          25.874656677246094,
+          25.873056411743164,
+          25.87071990966797,
+          25.872831344604492,
+          25.869728088378906,
+          25.878175735473633,
+          25.873279571533203,
+          25.868255615234375
+        ],
+        "stage_gpu_ms": [
+          25.887104034423828,
+          25.882976531982422,
+          25.874271392822266,
+          25.879680633544922,
+          25.892704010009766,
+          25.867584228515625,
+          25.871807098388672,
+          25.874656677246094,
+          25.873056411743164,
+          25.87071990966797,
+          25.872831344604492,
+          25.869728088378906,
+          25.878175735473633,
+          25.873279571533203,
+          25.868255615234375
+        ],
+        "stage_gpu_ms_iqr": 0.007664680480957031,
+        "stage_gpu_ms_median": 25.873279571533203,
+        "wall_ms": [
+          34.81350792571902,
+          35.08030576631427,
+          35.09304719045758,
+          35.1098389364779,
+          35.110022872686386,
+          35.19744286313653,
+          35.10277718305588,
+          35.092917270958424,
+          35.07575811818242,
+          35.07466381415725,
+          35.096495412290096,
+          35.09620809927583,
+          35.08333023637533,
+          35.09950917214155,
+          35.08789511397481
+        ]
+      },
+      "strict_equivalence_pass": true,
+      "timing_status": "RECORDED",
+      "torch": "2.11.0+cu128",
+      "triton": "3.6.0",
+      "version": "0.5.0",
+      "warmup": 5,
+      "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+    },
+    "C2|omat-768|float32|o2": {
+      "accuracy_status": "HOLD",
+      "determinism_status": "HOLD",
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "returncode": 1,
+      "status": "ERROR",
+      "stderr_tail": "timing, repeats, repeated_hashes, peak_alloc = _measure_convolution(\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 157, in _measure_convolution\n    out, first_timing = run(record_events=True)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 268, in run\n    return _run_chain(apply, tensors, args.order, graph_apply, record_events=record_events)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 131, in _run_chain\n    g2 = torch.autograd.grad(g1, (g, x, y, w), grad_outputs=(rx, ry, rw), create_graph=order >= 3)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/__init__.py\", line 532, in grad\n    result = _engine_run_backward(\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/graph.py\", line 869, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/function.py\", line 317, in apply\n    return user_fn(self, *args)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py\", line 2768, in backward\n    raise RuntimeError(\nRuntimeError: torch.compile with aot_autograd does not currently support double backward\n\n",
+      "stdout_tail": "",
+      "timing_status": "HOLD"
+    },
+    "C2|omat-768|float64|o0": {
+      "accuracy_status": "PASS",
+      "accuracy_tensors": [
+        {
+          "max_abs_error": 3.3306690738754696e-16,
+          "nonfinite_count": 0,
+          "numel": 6979584,
+          "passed": true,
+          "tensor": "o0_0"
+        }
+      ],
+      "allocation_id": "inspire-p4-h100-si-20261129234035",
+      "backend_version": "0.5.0",
+      "compile": {
+        "backend": "inductor",
+        "boundary": "gather -> upstream TensorProduct -> index_add",
+        "enabled": true,
+        "gradient_status": {
+          "o0": "PASS",
+          "o1": "PASS",
+          "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+          "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+        },
+        "graph_breaks": 1,
+        "graphs": 2
+      },
+      "cuda": "12.8",
+      "determinism_status": "PASS",
+      "device": "cuda:0",
+      "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+      "exclusive_device_probe": {
+        "after_bytes": 2747269120,
+        "allocator": "cudaMalloc",
+        "attempted": true,
+        "before_bytes": 2747269120,
+        "during_bytes": 2814377984,
+        "host_pid": 12173,
+        "probe_bytes": 67108864,
+        "source": "usedGpuMemory",
+        "verified": true
+      },
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "first_step_cum_gpu_ms": 2516.46826171875,
+      "first_step_stage_gpu_ms": 2516.4306640625,
+      "first_step_wall_ms": 2516.75374712795,
+      "fixture_sha256": "b1ca21ee6ba22c916a10a854be9653b76676a47d75dc0984dd5cec58073057bc",
+      "gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "gradient_status": {
+        "o0": "PASS",
+        "o1": "PASS",
+        "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+        "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+      },
+      "graph_sha256": "3bf5fe3bca752b7a424bcddc69dca1fb1671bb3a8ca62aef6a0aa46df7ed3ee6",
+      "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+      "numerical_env": {
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "NVIDIA_TF32_OVERRIDE": "0"
+      },
+      "numerical_environment": {
+        "allow_tf32_cudnn": false,
+        "allow_tf32_matmul": false,
+        "deterministic_algorithms": true,
+        "float32_matmul_precision": "highest"
+      },
+      "nvml_scope": "process_pid",
+      "nvml_scope_counts": {
+        "process_pid": 349
+      },
+      "operator_sha256": "d58c9f743cbbde5ae9c301cc6f4a0fcee913f9b999ea55a393c47a095ba32002",
+      "order": 0,
+      "output_sha256": [
+        "4c0fa30b29c86fecfbc26a13c6d35a3313207a2fc1196e001f2d331f3c4568b9"
+      ],
+      "peak_alloc_mib": 7537.98779296875,
+      "pre_cell_mem_allocated": 0,
+      "pre_cell_mem_reserved": 0,
+      "problem_identity_sha256": "f6fe0adde5ace09de2a48eb6baff53a4411fd1d0c7fd6266ec914e4749e65163",
+      "process_nvml_peak_bytes": 10496245760,
+      "ref_sha256": "d4abe4b9b9b9f897ae165c29c9f68797811f5f731c199561dbd2826cfb325626",
+      "repeat_output_sha256": [
+        [
+          "4c0fa30b29c86fecfbc26a13c6d35a3313207a2fc1196e001f2d331f3c4568b9"
+        ],
+        [
+          "4c0fa30b29c86fecfbc26a13c6d35a3313207a2fc1196e001f2d331f3c4568b9"
+        ],
+        [
+          "4c0fa30b29c86fecfbc26a13c6d35a3313207a2fc1196e001f2d331f3c4568b9"
+        ],
+        [
+          "4c0fa30b29c86fecfbc26a13c6d35a3313207a2fc1196e001f2d331f3c4568b9"
+        ],
+        [
+          "4c0fa30b29c86fecfbc26a13c6d35a3313207a2fc1196e001f2d331f3c4568b9"
+        ],
+        [
+          "4c0fa30b29c86fecfbc26a13c6d35a3313207a2fc1196e001f2d331f3c4568b9"
+        ],
+        [
+          "4c0fa30b29c86fecfbc26a13c6d35a3313207a2fc1196e001f2d331f3c4568b9"
+        ],
+        [
+          "4c0fa30b29c86fecfbc26a13c6d35a3313207a2fc1196e001f2d331f3c4568b9"
+        ],
+        [
+          "4c0fa30b29c86fecfbc26a13c6d35a3313207a2fc1196e001f2d331f3c4568b9"
+        ],
+        [
+          "4c0fa30b29c86fecfbc26a13c6d35a3313207a2fc1196e001f2d331f3c4568b9"
+        ],
+        [
+          "4c0fa30b29c86fecfbc26a13c6d35a3313207a2fc1196e001f2d331f3c4568b9"
+        ],
+        [
+          "4c0fa30b29c86fecfbc26a13c6d35a3313207a2fc1196e001f2d331f3c4568b9"
+        ],
+        [
+          "4c0fa30b29c86fecfbc26a13c6d35a3313207a2fc1196e001f2d331f3c4568b9"
+        ],
+        [
+          "4c0fa30b29c86fecfbc26a13c6d35a3313207a2fc1196e001f2d331f3c4568b9"
+        ],
+        [
+          "4c0fa30b29c86fecfbc26a13c6d35a3313207a2fc1196e001f2d331f3c4568b9"
+        ]
+      ],
+      "repeats": 15,
+      "resolved_variant": "upstream_e3nn_0.5.0",
+      "runtime_provenance": {
+        "cuda": "12.8",
+        "distribution_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+        "package_python_files": 62,
+        "sys_executable": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/bin/python",
+        "sys_prefix": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128",
+        "torch": "2.11.0+cu128",
+        "triton": "3.6.0",
+        "version": "0.5.0",
+        "wheel_path": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/wheelhouse/e3nn-0.5.0-py3-none-any.whl",
+        "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+      },
+      "soabi": "cpython-310-x86_64-linux-gnu",
+      "status": "PASS",
+      "steady": {
+        "cpu_stage_wall_ms": null,
+        "cum_gpu_ms": [
+          13.197983741760254,
+          13.57583999633789,
+          13.441887855529785,
+          13.538687705993652,
+          13.510848045349121,
+          13.587039947509766,
+          13.537983894348145,
+          13.610879898071289,
+          13.48031997680664,
+          13.543807983398438,
+          13.572319984436035,
+          13.499103546142578,
+          13.392095565795898,
+          13.399231910705566,
+          13.593695640563965
+        ],
+        "raw_cum_gpu_ms": [
+          13.197983741760254,
+          13.57583999633789,
+          13.441887855529785,
+          13.538687705993652,
+          13.510848045349121,
+          13.587039947509766,
+          13.537983894348145,
+          13.610879898071289,
+          13.48031997680664,
+          13.543807983398438,
+          13.572319984436035,
+          13.499103546142578,
+          13.392095565795898,
+          13.399231910705566,
+          13.593695640563965
+        ],
+        "raw_stage_gpu_ms": [
+          13.181440353393555,
+          13.55907154083252,
+          13.425567626953125,
+          13.522815704345703,
+          13.494879722595215,
+          13.570272445678711,
+          13.52131175994873,
+          13.592608451843262,
+          13.463583946228027,
+          13.527039527893066,
+          13.55622386932373,
+          13.463232040405273,
+          13.375616073608398,
+          13.382944107055664,
+          13.578240394592285
+        ],
+        "stage_gpu_ms": [
+          13.181440353393555,
+          13.55907154083252,
+          13.425567626953125,
+          13.522815704345703,
+          13.494879722595215,
+          13.570272445678711,
+          13.52131175994873,
+          13.592608451843262,
+          13.463583946228027,
+          13.527039527893066,
+          13.55622386932373,
+          13.463232040405273,
+          13.375616073608398,
+          13.382944107055664,
+          13.578240394592285
+        ],
+        "stage_gpu_ms_iqr": 0.11324787139892578,
+        "stage_gpu_ms_median": 13.52131175994873,
+        "wall_ms": [
+          13.299384154379368,
+          13.698466122150421,
+          13.551981188356876,
+          13.664553873240948,
+          13.627863023430109,
+          13.735548127442598,
+          13.657765928655863,
+          13.740649912506342,
+          13.599521946161985,
+          13.666482176631689,
+          13.695000670850277,
+          13.617584016174078,
+          13.497588224709034,
+          13.509287964552641,
+          13.71806301176548
+        ]
+      },
+      "strict_equivalence_pass": true,
+      "timing_status": "RECORDED",
+      "torch": "2.11.0+cu128",
+      "triton": "3.6.0",
+      "version": "0.5.0",
+      "warmup": 5,
+      "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+    },
+    "C2|omat-768|float64|o1": {
+      "accuracy_status": "PASS",
+      "accuracy_tensors": [
+        {
+          "max_abs_error": 1.3322676295501878e-15,
+          "nonfinite_count": 0,
+          "numel": 884736,
+          "passed": true,
+          "tensor": "o1_0"
+        },
+        {
+          "max_abs_error": 4.440892098500626e-16,
+          "nonfinite_count": 0,
+          "numel": 596864,
+          "passed": true,
+          "tensor": "o1_1"
+        },
+        {
+          "max_abs_error": 5.551115123125783e-17,
+          "nonfinite_count": 0,
+          "numel": 81173504,
+          "passed": true,
+          "tensor": "o1_2"
+        }
+      ],
+      "allocation_id": "inspire-p4-h100-si-20261129234035",
+      "backend_version": "0.5.0",
+      "compile": {
+        "backend": "inductor",
+        "boundary": "gather -> upstream TensorProduct -> index_add",
+        "enabled": true,
+        "gradient_status": {
+          "o0": "PASS",
+          "o1": "PASS",
+          "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+          "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+        },
+        "graph_breaks": 1,
+        "graphs": 2
+      },
+      "cuda": "12.8",
+      "determinism_status": "PASS",
+      "device": "cuda:0",
+      "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+      "exclusive_device_probe": {
+        "after_bytes": 2747269120,
+        "allocator": "cudaMalloc",
+        "attempted": true,
+        "before_bytes": 2747269120,
+        "during_bytes": 2814377984,
+        "host_pid": 14012,
+        "probe_bytes": 67108864,
+        "source": "usedGpuMemory",
+        "verified": true
+      },
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "first_step_cum_gpu_ms": 3106.8837890625,
+      "first_step_stage_gpu_ms": 496.7445373535156,
+      "first_step_wall_ms": 3107.488490175456,
+      "fixture_sha256": "b1ca21ee6ba22c916a10a854be9653b76676a47d75dc0984dd5cec58073057bc",
+      "gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "gradient_status": {
+        "o0": "PASS",
+        "o1": "PASS",
+        "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+        "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+      },
+      "graph_sha256": "3bf5fe3bca752b7a424bcddc69dca1fb1671bb3a8ca62aef6a0aa46df7ed3ee6",
+      "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+      "numerical_env": {
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "NVIDIA_TF32_OVERRIDE": "0"
+      },
+      "numerical_environment": {
+        "allow_tf32_cudnn": false,
+        "allow_tf32_matmul": false,
+        "deterministic_algorithms": true,
+        "float32_matmul_precision": "highest"
+      },
+      "nvml_scope": "process_pid",
+      "nvml_scope_counts": {
+        "process_pid": 1717
+      },
+      "operator_sha256": "d58c9f743cbbde5ae9c301cc6f4a0fcee913f9b999ea55a393c47a095ba32002",
+      "order": 1,
+      "output_sha256": [
+        "036adedb119d479ccb47fe647ced8e8491a0d5a60825194ce058cc7d5b4c9aa4",
+        "f50a64b8c26291639c4f375a7d27df00abc030878768759a185c69d6985b46d0",
+        "94dbae964e3dc81486e6072da4cea47e59346e4f857c943e4d827a801fcab03d"
+      ],
+      "peak_alloc_mib": 10962.970703125,
+      "pre_cell_mem_allocated": 0,
+      "pre_cell_mem_reserved": 0,
+      "problem_identity_sha256": "f6fe0adde5ace09de2a48eb6baff53a4411fd1d0c7fd6266ec914e4749e65163",
+      "process_nvml_peak_bytes": 15124660224,
+      "ref_sha256": "65316c4a4131208f602e0fb88fa948911ec4afd1872804e12c8a409fa2b940d3",
+      "repeat_output_sha256": [
+        [
+          "036adedb119d479ccb47fe647ced8e8491a0d5a60825194ce058cc7d5b4c9aa4",
+          "f50a64b8c26291639c4f375a7d27df00abc030878768759a185c69d6985b46d0",
+          "94dbae964e3dc81486e6072da4cea47e59346e4f857c943e4d827a801fcab03d"
+        ],
+        [
+          "036adedb119d479ccb47fe647ced8e8491a0d5a60825194ce058cc7d5b4c9aa4",
+          "f50a64b8c26291639c4f375a7d27df00abc030878768759a185c69d6985b46d0",
+          "94dbae964e3dc81486e6072da4cea47e59346e4f857c943e4d827a801fcab03d"
+        ],
+        [
+          "036adedb119d479ccb47fe647ced8e8491a0d5a60825194ce058cc7d5b4c9aa4",
+          "f50a64b8c26291639c4f375a7d27df00abc030878768759a185c69d6985b46d0",
+          "94dbae964e3dc81486e6072da4cea47e59346e4f857c943e4d827a801fcab03d"
+        ],
+        [
+          "036adedb119d479ccb47fe647ced8e8491a0d5a60825194ce058cc7d5b4c9aa4",
+          "f50a64b8c26291639c4f375a7d27df00abc030878768759a185c69d6985b46d0",
+          "94dbae964e3dc81486e6072da4cea47e59346e4f857c943e4d827a801fcab03d"
+        ],
+        [
+          "036adedb119d479ccb47fe647ced8e8491a0d5a60825194ce058cc7d5b4c9aa4",
+          "f50a64b8c26291639c4f375a7d27df00abc030878768759a185c69d6985b46d0",
+          "94dbae964e3dc81486e6072da4cea47e59346e4f857c943e4d827a801fcab03d"
+        ],
+        [
+          "036adedb119d479ccb47fe647ced8e8491a0d5a60825194ce058cc7d5b4c9aa4",
+          "f50a64b8c26291639c4f375a7d27df00abc030878768759a185c69d6985b46d0",
+          "94dbae964e3dc81486e6072da4cea47e59346e4f857c943e4d827a801fcab03d"
+        ],
+        [
+          "036adedb119d479ccb47fe647ced8e8491a0d5a60825194ce058cc7d5b4c9aa4",
+          "f50a64b8c26291639c4f375a7d27df00abc030878768759a185c69d6985b46d0",
+          "94dbae964e3dc81486e6072da4cea47e59346e4f857c943e4d827a801fcab03d"
+        ],
+        [
+          "036adedb119d479ccb47fe647ced8e8491a0d5a60825194ce058cc7d5b4c9aa4",
+          "f50a64b8c26291639c4f375a7d27df00abc030878768759a185c69d6985b46d0",
+          "94dbae964e3dc81486e6072da4cea47e59346e4f857c943e4d827a801fcab03d"
+        ],
+        [
+          "036adedb119d479ccb47fe647ced8e8491a0d5a60825194ce058cc7d5b4c9aa4",
+          "f50a64b8c26291639c4f375a7d27df00abc030878768759a185c69d6985b46d0",
+          "94dbae964e3dc81486e6072da4cea47e59346e4f857c943e4d827a801fcab03d"
+        ],
+        [
+          "036adedb119d479ccb47fe647ced8e8491a0d5a60825194ce058cc7d5b4c9aa4",
+          "f50a64b8c26291639c4f375a7d27df00abc030878768759a185c69d6985b46d0",
+          "94dbae964e3dc81486e6072da4cea47e59346e4f857c943e4d827a801fcab03d"
+        ],
+        [
+          "036adedb119d479ccb47fe647ced8e8491a0d5a60825194ce058cc7d5b4c9aa4",
+          "f50a64b8c26291639c4f375a7d27df00abc030878768759a185c69d6985b46d0",
+          "94dbae964e3dc81486e6072da4cea47e59346e4f857c943e4d827a801fcab03d"
+        ],
+        [
+          "036adedb119d479ccb47fe647ced8e8491a0d5a60825194ce058cc7d5b4c9aa4",
+          "f50a64b8c26291639c4f375a7d27df00abc030878768759a185c69d6985b46d0",
+          "94dbae964e3dc81486e6072da4cea47e59346e4f857c943e4d827a801fcab03d"
+        ],
+        [
+          "036adedb119d479ccb47fe647ced8e8491a0d5a60825194ce058cc7d5b4c9aa4",
+          "f50a64b8c26291639c4f375a7d27df00abc030878768759a185c69d6985b46d0",
+          "94dbae964e3dc81486e6072da4cea47e59346e4f857c943e4d827a801fcab03d"
+        ],
+        [
+          "036adedb119d479ccb47fe647ced8e8491a0d5a60825194ce058cc7d5b4c9aa4",
+          "f50a64b8c26291639c4f375a7d27df00abc030878768759a185c69d6985b46d0",
+          "94dbae964e3dc81486e6072da4cea47e59346e4f857c943e4d827a801fcab03d"
+        ],
+        [
+          "036adedb119d479ccb47fe647ced8e8491a0d5a60825194ce058cc7d5b4c9aa4",
+          "f50a64b8c26291639c4f375a7d27df00abc030878768759a185c69d6985b46d0",
+          "94dbae964e3dc81486e6072da4cea47e59346e4f857c943e4d827a801fcab03d"
+        ]
+      ],
+      "repeats": 15,
+      "resolved_variant": "upstream_e3nn_0.5.0",
+      "runtime_provenance": {
+        "cuda": "12.8",
+        "distribution_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+        "package_python_files": 62,
+        "sys_executable": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/bin/python",
+        "sys_prefix": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128",
+        "torch": "2.11.0+cu128",
+        "triton": "3.6.0",
+        "version": "0.5.0",
+        "wheel_path": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/wheelhouse/e3nn-0.5.0-py3-none-any.whl",
+        "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+      },
+      "soabi": "cpython-310-x86_64-linux-gnu",
+      "status": "PASS",
+      "steady": {
+        "cpu_stage_wall_ms": null,
+        "cum_gpu_ms": [
+          59.83244705200195,
+          60.039390563964844,
+          60.414302825927734,
+          60.37321472167969,
+          60.730751037597656,
+          60.691104888916016,
+          61.04198455810547,
+          60.88662338256836,
+          60.305694580078125,
+          60.83967971801758,
+          60.30352020263672,
+          60.79622268676758,
+          60.05891036987305,
+          60.28688049316406,
+          60.72419357299805
+        ],
+        "raw_cum_gpu_ms": [
+          59.83244705200195,
+          60.039390563964844,
+          60.414302825927734,
+          60.37321472167969,
+          60.730751037597656,
+          60.691104888916016,
+          61.04198455810547,
+          60.88662338256836,
+          60.305694580078125,
+          60.83967971801758,
+          60.30352020263672,
+          60.79622268676758,
+          60.05891036987305,
+          60.28688049316406,
+          60.72419357299805
+        ],
+        "raw_stage_gpu_ms": [
+          46.19385528564453,
+          46.18239974975586,
+          46.18083190917969,
+          46.169857025146484,
+          46.17987060546875,
+          46.185791015625,
+          46.17612838745117,
+          46.1901741027832,
+          46.169151306152344,
+          46.172672271728516,
+          46.17625427246094,
+          46.17027282714844,
+          46.16476821899414,
+          46.19184112548828,
+          46.175262451171875
+        ],
+        "stage_gpu_ms": [
+          46.19385528564453,
+          46.18239974975586,
+          46.18083190917969,
+          46.169857025146484,
+          46.17987060546875,
+          46.185791015625,
+          46.17612838745117,
+          46.1901741027832,
+          46.169151306152344,
+          46.172672271728516,
+          46.17625427246094,
+          46.17027282714844,
+          46.16476821899414,
+          46.19184112548828,
+          46.175262451171875
+        ],
+        "stage_gpu_ms_iqr": 0.012622833251953125,
+        "stage_gpu_ms_median": 46.17625427246094,
+        "wall_ms": [
+          60.10365020483732,
+          60.30335510149598,
+          60.70556165650487,
+          60.752006247639656,
+          61.066882219165564,
+          61.316109262406826,
+          61.48233916610479,
+          61.22932396829128,
+          60.71088695898652,
+          61.171520967036486,
+          60.632248874753714,
+          61.16414489224553,
+          60.419365763664246,
+          60.579972341656685,
+          61.103167943656445
+        ]
+      },
+      "strict_equivalence_pass": true,
+      "timing_status": "RECORDED",
+      "torch": "2.11.0+cu128",
+      "triton": "3.6.0",
+      "version": "0.5.0",
+      "warmup": 5,
+      "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+    },
+    "C2|omat-768|float64|o2": {
+      "accuracy_status": "HOLD",
+      "determinism_status": "HOLD",
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "returncode": 1,
+      "status": "ERROR",
+      "stderr_tail": "timing, repeats, repeated_hashes, peak_alloc = _measure_convolution(\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 157, in _measure_convolution\n    out, first_timing = run(record_events=True)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 268, in run\n    return _run_chain(apply, tensors, args.order, graph_apply, record_events=record_events)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 131, in _run_chain\n    g2 = torch.autograd.grad(g1, (g, x, y, w), grad_outputs=(rx, ry, rw), create_graph=order >= 3)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/__init__.py\", line 532, in grad\n    result = _engine_run_backward(\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/graph.py\", line 869, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/function.py\", line 317, in apply\n    return user_fn(self, *args)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py\", line 2768, in backward\n    raise RuntimeError(\nRuntimeError: torch.compile with aot_autograd does not currently support double backward\n\n",
+      "stdout_tail": "",
+      "timing_status": "HOLD"
+    },
+    "C4|omat-768|float32|o0": {
+      "accuracy_status": "PASS",
+      "accuracy_tensors": [
+        {
+          "max_abs_error": 3.1724690907619646e-07,
+          "nonfinite_count": 0,
+          "numel": 19464192,
+          "passed": true,
+          "tensor": "o0_0"
+        }
+      ],
+      "allocation_id": "inspire-p4-h100-si-20261129234035",
+      "backend_version": "0.5.0",
+      "compile": {
+        "backend": "inductor",
+        "boundary": "gather -> upstream TensorProduct -> index_add",
+        "enabled": true,
+        "gradient_status": {
+          "o0": "PASS",
+          "o1": "PASS",
+          "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+          "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+        },
+        "graph_breaks": 1,
+        "graphs": 2
+      },
+      "cuda": "12.8",
+      "determinism_status": "PASS",
+      "device": "cuda:0",
+      "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+      "exclusive_device_probe": {
+        "after_bytes": 3483369472,
+        "allocator": "cudaMalloc",
+        "attempted": true,
+        "before_bytes": 3483369472,
+        "during_bytes": 3550478336,
+        "host_pid": 18857,
+        "probe_bytes": 67108864,
+        "source": "usedGpuMemory",
+        "verified": true
+      },
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "first_step_cum_gpu_ms": 2639.676513671875,
+      "first_step_stage_gpu_ms": 2639.640869140625,
+      "first_step_wall_ms": 2639.9596170522273,
+      "fixture_sha256": "7f8496f6dca23ed220e863dd2445f78797088deb1ad8e167a3cb011650ba484d",
+      "gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "gradient_status": {
+        "o0": "PASS",
+        "o1": "PASS",
+        "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+        "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+      },
+      "graph_sha256": "3bf5fe3bca752b7a424bcddc69dca1fb1671bb3a8ca62aef6a0aa46df7ed3ee6",
+      "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+      "numerical_env": {
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "NVIDIA_TF32_OVERRIDE": "0"
+      },
+      "numerical_environment": {
+        "allow_tf32_cudnn": false,
+        "allow_tf32_matmul": false,
+        "deterministic_algorithms": true,
+        "float32_matmul_precision": "highest"
+      },
+      "nvml_scope": "process_pid",
+      "nvml_scope_counts": {
+        "process_pid": 415
+      },
+      "operator_sha256": "0d5c469487bd8de0d6c6b1c4dd0390d23f79eb5ce42f53349e64f5feeac57d42",
+      "order": 0,
+      "output_sha256": [
+        "0a63b58921fe0705f160a2782c47d26f2b1c18752f2f202acb1ec26cc331b845"
+      ],
+      "peak_alloc_mib": 10537.36376953125,
+      "pre_cell_mem_allocated": 0,
+      "pre_cell_mem_reserved": 0,
+      "problem_identity_sha256": "f912f7b6e0e7b7e30f2ca95840260e3c3a87225da53d50d0e15df45680aac3c2",
+      "process_nvml_peak_bytes": 13908312064,
+      "ref_sha256": "d2fb3cabe140f8f8214c302f7714f4b3591c0454370fc53d7b7e42a4107068d4",
+      "repeat_output_sha256": [
+        [
+          "0a63b58921fe0705f160a2782c47d26f2b1c18752f2f202acb1ec26cc331b845"
+        ],
+        [
+          "0a63b58921fe0705f160a2782c47d26f2b1c18752f2f202acb1ec26cc331b845"
+        ],
+        [
+          "0a63b58921fe0705f160a2782c47d26f2b1c18752f2f202acb1ec26cc331b845"
+        ],
+        [
+          "0a63b58921fe0705f160a2782c47d26f2b1c18752f2f202acb1ec26cc331b845"
+        ],
+        [
+          "0a63b58921fe0705f160a2782c47d26f2b1c18752f2f202acb1ec26cc331b845"
+        ],
+        [
+          "0a63b58921fe0705f160a2782c47d26f2b1c18752f2f202acb1ec26cc331b845"
+        ],
+        [
+          "0a63b58921fe0705f160a2782c47d26f2b1c18752f2f202acb1ec26cc331b845"
+        ],
+        [
+          "0a63b58921fe0705f160a2782c47d26f2b1c18752f2f202acb1ec26cc331b845"
+        ],
+        [
+          "0a63b58921fe0705f160a2782c47d26f2b1c18752f2f202acb1ec26cc331b845"
+        ],
+        [
+          "0a63b58921fe0705f160a2782c47d26f2b1c18752f2f202acb1ec26cc331b845"
+        ],
+        [
+          "0a63b58921fe0705f160a2782c47d26f2b1c18752f2f202acb1ec26cc331b845"
+        ],
+        [
+          "0a63b58921fe0705f160a2782c47d26f2b1c18752f2f202acb1ec26cc331b845"
+        ],
+        [
+          "0a63b58921fe0705f160a2782c47d26f2b1c18752f2f202acb1ec26cc331b845"
+        ],
+        [
+          "0a63b58921fe0705f160a2782c47d26f2b1c18752f2f202acb1ec26cc331b845"
+        ],
+        [
+          "0a63b58921fe0705f160a2782c47d26f2b1c18752f2f202acb1ec26cc331b845"
+        ]
+      ],
+      "repeats": 15,
+      "resolved_variant": "upstream_e3nn_0.5.0",
+      "runtime_provenance": {
+        "cuda": "12.8",
+        "distribution_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+        "package_python_files": 62,
+        "sys_executable": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/bin/python",
+        "sys_prefix": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128",
+        "torch": "2.11.0+cu128",
+        "triton": "3.6.0",
+        "version": "0.5.0",
+        "wheel_path": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/wheelhouse/e3nn-0.5.0-py3-none-any.whl",
+        "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+      },
+      "soabi": "cpython-310-x86_64-linux-gnu",
+      "status": "PASS",
+      "steady": {
+        "cpu_stage_wall_ms": null,
+        "cum_gpu_ms": [
+          23.640159606933594,
+          23.907840728759766,
+          23.969823837280273,
+          23.871583938598633,
+          23.909984588623047,
+          23.9071044921875,
+          23.910079956054688,
+          24.112287521362305,
+          23.951168060302734,
+          23.911840438842773,
+          23.755168914794922,
+          23.907392501831055,
+          23.9268798828125,
+          23.911968231201172,
+          23.821279525756836
+        ],
+        "raw_cum_gpu_ms": [
+          23.640159606933594,
+          23.907840728759766,
+          23.969823837280273,
+          23.871583938598633,
+          23.909984588623047,
+          23.9071044921875,
+          23.910079956054688,
+          24.112287521362305,
+          23.951168060302734,
+          23.911840438842773,
+          23.755168914794922,
+          23.907392501831055,
+          23.9268798828125,
+          23.911968231201172,
+          23.821279525756836
+        ],
+        "raw_stage_gpu_ms": [
+          23.623743057250977,
+          23.89027214050293,
+          23.936992645263672,
+          23.85513687133789,
+          23.89411163330078,
+          23.890592575073242,
+          23.8940486907959,
+          24.094655990600586,
+          23.934751510620117,
+          23.895263671875,
+          23.73923110961914,
+          23.891040802001953,
+          23.909791946411133,
+          23.89561653137207,
+          23.80486488342285
+        ],
+        "stage_gpu_ms": [
+          23.623743057250977,
+          23.89027214050293,
+          23.936992645263672,
+          23.85513687133789,
+          23.89411163330078,
+          23.890592575073242,
+          23.8940486907959,
+          24.094655990600586,
+          23.934751510620117,
+          23.895263671875,
+          23.73923110961914,
+          23.891040802001953,
+          23.909791946411133,
+          23.89561653137207,
+          23.80486488342285
+        ],
+        "stage_gpu_ms_iqr": 0.029999732971191406,
+        "stage_gpu_ms_median": 23.8940486907959,
+        "wall_ms": [
+          23.747011087834835,
+          24.03268776834011,
+          24.09968012943864,
+          24.00491712614894,
+          24.035643320530653,
+          24.05548794195056,
+          24.049404077231884,
+          24.234896060079336,
+          24.085402954369783,
+          24.050098843872547,
+          23.873996920883656,
+          24.051044136285782,
+          24.0662288852036,
+          24.037302937358618,
+          23.949396796524525
+        ]
+      },
+      "strict_equivalence_pass": true,
+      "timing_status": "RECORDED",
+      "torch": "2.11.0+cu128",
+      "triton": "3.6.0",
+      "version": "0.5.0",
+      "warmup": 5,
+      "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+    },
+    "C4|omat-768|float32|o1": {
+      "accuracy_status": "PASS",
+      "accuracy_tensors": [
+        {
+          "max_abs_error": 7.469946479154999e-07,
+          "nonfinite_count": 0,
+          "numel": 3145728,
+          "passed": true,
+          "tensor": "o1_0"
+        },
+        {
+          "max_abs_error": 8.873152185229216e-07,
+          "nonfinite_count": 0,
+          "numel": 596864,
+          "passed": true,
+          "tensor": "o1_1"
+        },
+        {
+          "max_abs_error": 1.0963700347588201e-07,
+          "nonfinite_count": 0,
+          "numel": 219645952,
+          "passed": true,
+          "tensor": "o1_2"
+        }
+      ],
+      "allocation_id": "inspire-p4-h100-si-20261129234035",
+      "backend_version": "0.5.0",
+      "compile": {
+        "backend": "inductor",
+        "boundary": "gather -> upstream TensorProduct -> index_add",
+        "enabled": true,
+        "gradient_status": {
+          "o0": "PASS",
+          "o1": "PASS",
+          "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+          "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+        },
+        "graph_breaks": 1,
+        "graphs": 2
+      },
+      "cuda": "12.8",
+      "determinism_status": "PASS",
+      "device": "cuda:0",
+      "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+      "exclusive_device_probe": {
+        "after_bytes": 3483369472,
+        "allocator": "cudaMalloc",
+        "attempted": true,
+        "before_bytes": 3483369472,
+        "during_bytes": 3550478336,
+        "host_pid": 20916,
+        "probe_bytes": 67108864,
+        "source": "usedGpuMemory",
+        "verified": true
+      },
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "first_step_cum_gpu_ms": 3165.820556640625,
+      "first_step_stage_gpu_ms": 497.08319091796875,
+      "first_step_wall_ms": 3166.4029471576214,
+      "fixture_sha256": "7f8496f6dca23ed220e863dd2445f78797088deb1ad8e167a3cb011650ba484d",
+      "gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "gradient_status": {
+        "o0": "PASS",
+        "o1": "PASS",
+        "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+        "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+      },
+      "graph_sha256": "3bf5fe3bca752b7a424bcddc69dca1fb1671bb3a8ca62aef6a0aa46df7ed3ee6",
+      "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+      "numerical_env": {
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "NVIDIA_TF32_OVERRIDE": "0"
+      },
+      "numerical_environment": {
+        "allow_tf32_cudnn": false,
+        "allow_tf32_matmul": false,
+        "deterministic_algorithms": true,
+        "float32_matmul_precision": "highest"
+      },
+      "nvml_scope": "process_pid",
+      "nvml_scope_counts": {
+        "process_pid": 2178
+      },
+      "operator_sha256": "0d5c469487bd8de0d6c6b1c4dd0390d23f79eb5ce42f53349e64f5feeac57d42",
+      "order": 1,
+      "output_sha256": [
+        "eb0f5fce55c7b3b1fc5dcbf114462f79fe9716ce670c44f56bc8161e5aa6525b",
+        "bf04dbf45a6b2d2ac63d2d3ff82d3864dccc3432c0a65fad1221fa470fe21f41",
+        "0971141831ba2ad0be5645b92558634195f5790f8840d84801f857a468e11fbd"
+      ],
+      "peak_alloc_mib": 14086.158203125,
+      "pre_cell_mem_allocated": 0,
+      "pre_cell_mem_reserved": 0,
+      "problem_identity_sha256": "f912f7b6e0e7b7e30f2ca95840260e3c3a87225da53d50d0e15df45680aac3c2",
+      "process_nvml_peak_bytes": 20346568704,
+      "ref_sha256": "ad6e7abca5b3e2d833e4f83a15ce049fa87bb257cf47ffd850cba5297f6f6a99",
+      "repeat_output_sha256": [
+        [
+          "eb0f5fce55c7b3b1fc5dcbf114462f79fe9716ce670c44f56bc8161e5aa6525b",
+          "720eb39378f57748561b8eb0d93b28fdaa6d9542e29ae0254ee2be779a893454",
+          "0971141831ba2ad0be5645b92558634195f5790f8840d84801f857a468e11fbd"
+        ],
+        [
+          "eb0f5fce55c7b3b1fc5dcbf114462f79fe9716ce670c44f56bc8161e5aa6525b",
+          "720eb39378f57748561b8eb0d93b28fdaa6d9542e29ae0254ee2be779a893454",
+          "0971141831ba2ad0be5645b92558634195f5790f8840d84801f857a468e11fbd"
+        ],
+        [
+          "eb0f5fce55c7b3b1fc5dcbf114462f79fe9716ce670c44f56bc8161e5aa6525b",
+          "720eb39378f57748561b8eb0d93b28fdaa6d9542e29ae0254ee2be779a893454",
+          "0971141831ba2ad0be5645b92558634195f5790f8840d84801f857a468e11fbd"
+        ],
+        [
+          "eb0f5fce55c7b3b1fc5dcbf114462f79fe9716ce670c44f56bc8161e5aa6525b",
+          "720eb39378f57748561b8eb0d93b28fdaa6d9542e29ae0254ee2be779a893454",
+          "0971141831ba2ad0be5645b92558634195f5790f8840d84801f857a468e11fbd"
+        ],
+        [
+          "eb0f5fce55c7b3b1fc5dcbf114462f79fe9716ce670c44f56bc8161e5aa6525b",
+          "720eb39378f57748561b8eb0d93b28fdaa6d9542e29ae0254ee2be779a893454",
+          "0971141831ba2ad0be5645b92558634195f5790f8840d84801f857a468e11fbd"
+        ],
+        [
+          "eb0f5fce55c7b3b1fc5dcbf114462f79fe9716ce670c44f56bc8161e5aa6525b",
+          "720eb39378f57748561b8eb0d93b28fdaa6d9542e29ae0254ee2be779a893454",
+          "0971141831ba2ad0be5645b92558634195f5790f8840d84801f857a468e11fbd"
+        ],
+        [
+          "eb0f5fce55c7b3b1fc5dcbf114462f79fe9716ce670c44f56bc8161e5aa6525b",
+          "720eb39378f57748561b8eb0d93b28fdaa6d9542e29ae0254ee2be779a893454",
+          "0971141831ba2ad0be5645b92558634195f5790f8840d84801f857a468e11fbd"
+        ],
+        [
+          "eb0f5fce55c7b3b1fc5dcbf114462f79fe9716ce670c44f56bc8161e5aa6525b",
+          "720eb39378f57748561b8eb0d93b28fdaa6d9542e29ae0254ee2be779a893454",
+          "0971141831ba2ad0be5645b92558634195f5790f8840d84801f857a468e11fbd"
+        ],
+        [
+          "eb0f5fce55c7b3b1fc5dcbf114462f79fe9716ce670c44f56bc8161e5aa6525b",
+          "720eb39378f57748561b8eb0d93b28fdaa6d9542e29ae0254ee2be779a893454",
+          "0971141831ba2ad0be5645b92558634195f5790f8840d84801f857a468e11fbd"
+        ],
+        [
+          "eb0f5fce55c7b3b1fc5dcbf114462f79fe9716ce670c44f56bc8161e5aa6525b",
+          "720eb39378f57748561b8eb0d93b28fdaa6d9542e29ae0254ee2be779a893454",
+          "0971141831ba2ad0be5645b92558634195f5790f8840d84801f857a468e11fbd"
+        ],
+        [
+          "eb0f5fce55c7b3b1fc5dcbf114462f79fe9716ce670c44f56bc8161e5aa6525b",
+          "720eb39378f57748561b8eb0d93b28fdaa6d9542e29ae0254ee2be779a893454",
+          "0971141831ba2ad0be5645b92558634195f5790f8840d84801f857a468e11fbd"
+        ],
+        [
+          "eb0f5fce55c7b3b1fc5dcbf114462f79fe9716ce670c44f56bc8161e5aa6525b",
+          "720eb39378f57748561b8eb0d93b28fdaa6d9542e29ae0254ee2be779a893454",
+          "0971141831ba2ad0be5645b92558634195f5790f8840d84801f857a468e11fbd"
+        ],
+        [
+          "eb0f5fce55c7b3b1fc5dcbf114462f79fe9716ce670c44f56bc8161e5aa6525b",
+          "720eb39378f57748561b8eb0d93b28fdaa6d9542e29ae0254ee2be779a893454",
+          "0971141831ba2ad0be5645b92558634195f5790f8840d84801f857a468e11fbd"
+        ],
+        [
+          "eb0f5fce55c7b3b1fc5dcbf114462f79fe9716ce670c44f56bc8161e5aa6525b",
+          "720eb39378f57748561b8eb0d93b28fdaa6d9542e29ae0254ee2be779a893454",
+          "0971141831ba2ad0be5645b92558634195f5790f8840d84801f857a468e11fbd"
+        ],
+        [
+          "eb0f5fce55c7b3b1fc5dcbf114462f79fe9716ce670c44f56bc8161e5aa6525b",
+          "720eb39378f57748561b8eb0d93b28fdaa6d9542e29ae0254ee2be779a893454",
+          "0971141831ba2ad0be5645b92558634195f5790f8840d84801f857a468e11fbd"
+        ]
+      ],
+      "repeats": 15,
+      "resolved_variant": "upstream_e3nn_0.5.0",
+      "runtime_provenance": {
+        "cuda": "12.8",
+        "distribution_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+        "package_python_files": 62,
+        "sys_executable": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/bin/python",
+        "sys_prefix": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128",
+        "torch": "2.11.0+cu128",
+        "triton": "3.6.0",
+        "version": "0.5.0",
+        "wheel_path": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/wheelhouse/e3nn-0.5.0-py3-none-any.whl",
+        "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+      },
+      "soabi": "cpython-310-x86_64-linux-gnu",
+      "status": "PASS",
+      "steady": {
+        "cpu_stage_wall_ms": null,
+        "cum_gpu_ms": [
+          108.38380432128906,
+          108.338623046875,
+          108.32505798339844,
+          108.32592010498047,
+          108.36163330078125,
+          108.3279037475586,
+          108.32819366455078,
+          108.33539581298828,
+          108.31021118164062,
+          108.34451293945312,
+          108.31302642822266,
+          108.31136322021484,
+          108.36943817138672,
+          108.34764862060547,
+          108.35244750976562
+        ],
+        "raw_cum_gpu_ms": [
+          108.38380432128906,
+          108.338623046875,
+          108.32505798339844,
+          108.32592010498047,
+          108.36163330078125,
+          108.3279037475586,
+          108.32819366455078,
+          108.33539581298828,
+          108.31021118164062,
+          108.34451293945312,
+          108.31302642822266,
+          108.31136322021484,
+          108.36943817138672,
+          108.34764862060547,
+          108.35244750976562
+        ],
+        "raw_stage_gpu_ms": [
+          84.1783676147461,
+          84.15606689453125,
+          84.15682983398438,
+          84.157470703125,
+          84.1627197265625,
+          84.15286254882812,
+          84.15411376953125,
+          84.1494369506836,
+          84.14220428466797,
+          84.17129516601562,
+          84.1429443359375,
+          84.13878631591797,
+          84.16476440429688,
+          84.15699005126953,
+          84.16022491455078
+        ],
+        "stage_gpu_ms": [
+          84.1783676147461,
+          84.15606689453125,
+          84.15682983398438,
+          84.157470703125,
+          84.1627197265625,
+          84.15286254882812,
+          84.15411376953125,
+          84.1494369506836,
+          84.14220428466797,
+          84.17129516601562,
+          84.1429443359375,
+          84.13878631591797,
+          84.16476440429688,
+          84.15699005126953,
+          84.16022491455078
+        ],
+        "stage_gpu_ms_iqr": 0.01032257080078125,
+        "stage_gpu_ms_median": 84.15682983398438,
+        "wall_ms": [
+          108.82285283878446,
+          108.6668660864234,
+          108.67015924304724,
+          108.62597590312362,
+          108.6624558083713,
+          108.61504497006536,
+          108.78494055941701,
+          108.77218702808022,
+          108.61639399081469,
+          108.6697718128562,
+          108.8089277036488,
+          108.67264121770859,
+          108.83375769481063,
+          108.67673484608531,
+          108.6670309305191
+        ]
+      },
+      "strict_equivalence_pass": true,
+      "timing_status": "RECORDED",
+      "torch": "2.11.0+cu128",
+      "triton": "3.6.0",
+      "version": "0.5.0",
+      "warmup": 5,
+      "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+    },
+    "C4|omat-768|float32|o2": {
+      "accuracy_status": "HOLD",
+      "determinism_status": "HOLD",
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "returncode": 1,
+      "status": "ERROR",
+      "stderr_tail": "timing, repeats, repeated_hashes, peak_alloc = _measure_convolution(\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 157, in _measure_convolution\n    out, first_timing = run(record_events=True)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 268, in run\n    return _run_chain(apply, tensors, args.order, graph_apply, record_events=record_events)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 131, in _run_chain\n    g2 = torch.autograd.grad(g1, (g, x, y, w), grad_outputs=(rx, ry, rw), create_graph=order >= 3)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/__init__.py\", line 532, in grad\n    result = _engine_run_backward(\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/graph.py\", line 869, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/function.py\", line 317, in apply\n    return user_fn(self, *args)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py\", line 2768, in backward\n    raise RuntimeError(\nRuntimeError: torch.compile with aot_autograd does not currently support double backward\n\n",
+      "stdout_tail": "",
+      "timing_status": "HOLD"
+    },
+    "C4|omat-768|float64|o0": {
+      "accuracy_status": "PASS",
+      "accuracy_tensors": [
+        {
+          "max_abs_error": 3.3306690738754696e-16,
+          "nonfinite_count": 0,
+          "numel": 19464192,
+          "passed": true,
+          "tensor": "o0_0"
+        }
+      ],
+      "allocation_id": "inspire-p4-h100-si-20261129234035",
+      "backend_version": "0.5.0",
+      "compile": {
+        "backend": "inductor",
+        "boundary": "gather -> upstream TensorProduct -> index_add",
+        "enabled": true,
+        "gradient_status": {
+          "o0": "PASS",
+          "o1": "PASS",
+          "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+          "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+        },
+        "graph_breaks": 1,
+        "graphs": 2
+      },
+      "cuda": "12.8",
+      "determinism_status": "PASS",
+      "device": "cuda:0",
+      "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+      "exclusive_device_probe": {
+        "after_bytes": 6325010432,
+        "allocator": "cudaMalloc",
+        "attempted": true,
+        "before_bytes": 6325010432,
+        "during_bytes": 6392119296,
+        "host_pid": 27304,
+        "probe_bytes": 67108864,
+        "source": "usedGpuMemory",
+        "verified": true
+      },
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "first_step_cum_gpu_ms": 2975.712646484375,
+      "first_step_stage_gpu_ms": 2975.68994140625,
+      "first_step_wall_ms": 2975.9812420234084,
+      "fixture_sha256": "41313509f95f9ebee244ac926867d63a2199bac0c359f8eb1ca04a9a4ee7fe7d",
+      "gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "gradient_status": {
+        "o0": "PASS",
+        "o1": "PASS",
+        "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+        "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+      },
+      "graph_sha256": "3bf5fe3bca752b7a424bcddc69dca1fb1671bb3a8ca62aef6a0aa46df7ed3ee6",
+      "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+      "numerical_env": {
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "NVIDIA_TF32_OVERRIDE": "0"
+      },
+      "numerical_environment": {
+        "allow_tf32_cudnn": false,
+        "allow_tf32_matmul": false,
+        "deterministic_algorithms": true,
+        "float32_matmul_precision": "highest"
+      },
+      "nvml_scope": "process_pid",
+      "nvml_scope_counts": {
+        "process_pid": 629
+      },
+      "operator_sha256": "0d5c469487bd8de0d6c6b1c4dd0390d23f79eb5ce42f53349e64f5feeac57d42",
+      "order": 0,
+      "output_sha256": [
+        "9cc6229d714fe5b7337d9dda173b5dd560bc1a3f27ffb0a7436daa42b7dbb47f"
+      ],
+      "peak_alloc_mib": 21036.51611328125,
+      "pre_cell_mem_allocated": 0,
+      "pre_cell_mem_reserved": 0,
+      "problem_identity_sha256": "49148c9ec25e396aedcad6976e80d812bba1c2f2a1e275487af8c302c9acd3fb",
+      "process_nvml_peak_bytes": 27074232320,
+      "ref_sha256": "b0603b3663b4076f9c03357cb302880690d499cc00a84c31bbe2f16422e42aad",
+      "repeat_output_sha256": [
+        [
+          "9cc6229d714fe5b7337d9dda173b5dd560bc1a3f27ffb0a7436daa42b7dbb47f"
+        ],
+        [
+          "9cc6229d714fe5b7337d9dda173b5dd560bc1a3f27ffb0a7436daa42b7dbb47f"
+        ],
+        [
+          "9cc6229d714fe5b7337d9dda173b5dd560bc1a3f27ffb0a7436daa42b7dbb47f"
+        ],
+        [
+          "9cc6229d714fe5b7337d9dda173b5dd560bc1a3f27ffb0a7436daa42b7dbb47f"
+        ],
+        [
+          "9cc6229d714fe5b7337d9dda173b5dd560bc1a3f27ffb0a7436daa42b7dbb47f"
+        ],
+        [
+          "9cc6229d714fe5b7337d9dda173b5dd560bc1a3f27ffb0a7436daa42b7dbb47f"
+        ],
+        [
+          "9cc6229d714fe5b7337d9dda173b5dd560bc1a3f27ffb0a7436daa42b7dbb47f"
+        ],
+        [
+          "9cc6229d714fe5b7337d9dda173b5dd560bc1a3f27ffb0a7436daa42b7dbb47f"
+        ],
+        [
+          "9cc6229d714fe5b7337d9dda173b5dd560bc1a3f27ffb0a7436daa42b7dbb47f"
+        ],
+        [
+          "9cc6229d714fe5b7337d9dda173b5dd560bc1a3f27ffb0a7436daa42b7dbb47f"
+        ],
+        [
+          "9cc6229d714fe5b7337d9dda173b5dd560bc1a3f27ffb0a7436daa42b7dbb47f"
+        ],
+        [
+          "9cc6229d714fe5b7337d9dda173b5dd560bc1a3f27ffb0a7436daa42b7dbb47f"
+        ],
+        [
+          "9cc6229d714fe5b7337d9dda173b5dd560bc1a3f27ffb0a7436daa42b7dbb47f"
+        ],
+        [
+          "9cc6229d714fe5b7337d9dda173b5dd560bc1a3f27ffb0a7436daa42b7dbb47f"
+        ],
+        [
+          "9cc6229d714fe5b7337d9dda173b5dd560bc1a3f27ffb0a7436daa42b7dbb47f"
+        ]
+      ],
+      "repeats": 15,
+      "resolved_variant": "upstream_e3nn_0.5.0",
+      "runtime_provenance": {
+        "cuda": "12.8",
+        "distribution_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+        "package_python_files": 62,
+        "sys_executable": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/bin/python",
+        "sys_prefix": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128",
+        "torch": "2.11.0+cu128",
+        "triton": "3.6.0",
+        "version": "0.5.0",
+        "wheel_path": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/wheelhouse/e3nn-0.5.0-py3-none-any.whl",
+        "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+      },
+      "soabi": "cpython-310-x86_64-linux-gnu",
+      "status": "PASS",
+      "steady": {
+        "cpu_stage_wall_ms": null,
+        "cum_gpu_ms": [
+          38.38016128540039,
+          38.550559997558594,
+          38.58860778808594,
+          38.69260787963867,
+          38.580833435058594,
+          38.56719970703125,
+          38.5618896484375,
+          38.5263671875,
+          38.74335861206055,
+          38.51289749145508,
+          38.560447692871094,
+          38.57231903076172,
+          38.523807525634766,
+          38.50377655029297,
+          38.5722541809082
+        ],
+        "raw_cum_gpu_ms": [
+          38.38016128540039,
+          38.550559997558594,
+          38.58860778808594,
+          38.69260787963867,
+          38.580833435058594,
+          38.56719970703125,
+          38.5618896484375,
+          38.5263671875,
+          38.74335861206055,
+          38.51289749145508,
+          38.560447692871094,
+          38.57231903076172,
+          38.523807525634766,
+          38.50377655029297,
+          38.5722541809082
+        ],
+        "raw_stage_gpu_ms": [
+          38.36326217651367,
+          38.5340461730957,
+          38.571903228759766,
+          38.67561721801758,
+          38.563072204589844,
+          38.550559997558594,
+          38.5456657409668,
+          38.50681686401367,
+          38.72499084472656,
+          38.496734619140625,
+          38.54380798339844,
+          38.555423736572266,
+          38.50678253173828,
+          38.486881256103516,
+          38.55491256713867
+        ],
+        "stage_gpu_ms": [
+          38.36326217651367,
+          38.5340461730957,
+          38.571903228759766,
+          38.67561721801758,
+          38.563072204589844,
+          38.550559997558594,
+          38.5456657409668,
+          38.50681686401367,
+          38.72499084472656,
+          38.496734619140625,
+          38.54380798339844,
+          38.555423736572266,
+          38.50678253173828,
+          38.486881256103516,
+          38.55491256713867
+        ],
+        "stage_gpu_ms_iqr": 0.052448272705078125,
+        "stage_gpu_ms_median": 38.5456657409668,
+        "wall_ms": [
+          38.49075315520167,
+          38.73397363349795,
+          38.725897669792175,
+          38.86623494327068,
+          38.73389307409525,
+          38.71046984568238,
+          38.698030170053244,
+          38.66073675453663,
+          43.75791875645518,
+          38.63744391128421,
+          38.69696380570531,
+          38.72029157355428,
+          38.65328198298812,
+          38.64110680297017,
+          38.720963057130575
+        ]
+      },
+      "strict_equivalence_pass": true,
+      "timing_status": "RECORDED",
+      "torch": "2.11.0+cu128",
+      "triton": "3.6.0",
+      "version": "0.5.0",
+      "warmup": 5,
+      "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+    },
+    "C4|omat-768|float64|o1": {
+      "accuracy_status": "PASS",
+      "accuracy_tensors": [
+        {
+          "max_abs_error": 1.3322676295501878e-15,
+          "nonfinite_count": 0,
+          "numel": 3145728,
+          "passed": true,
+          "tensor": "o1_0"
+        },
+        {
+          "max_abs_error": 8.881784197001252e-16,
+          "nonfinite_count": 0,
+          "numel": 596864,
+          "passed": true,
+          "tensor": "o1_1"
+        },
+        {
+          "max_abs_error": 0.0,
+          "nonfinite_count": 0,
+          "numel": 219645952,
+          "passed": true,
+          "tensor": "o1_2"
+        }
+      ],
+      "allocation_id": "inspire-p4-h100-si-20261129234035",
+      "backend_version": "0.5.0",
+      "compile": {
+        "backend": "inductor",
+        "boundary": "gather -> upstream TensorProduct -> index_add",
+        "enabled": true,
+        "gradient_status": {
+          "o0": "PASS",
+          "o1": "PASS",
+          "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+          "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+        },
+        "graph_breaks": 1,
+        "graphs": 2
+      },
+      "cuda": "12.8",
+      "determinism_status": "PASS",
+      "device": "cuda:0",
+      "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+      "exclusive_device_probe": {
+        "after_bytes": 6325010432,
+        "allocator": "cudaMalloc",
+        "attempted": true,
+        "before_bytes": 6325010432,
+        "during_bytes": 6392119296,
+        "host_pid": 29529,
+        "probe_bytes": 67108864,
+        "source": "usedGpuMemory",
+        "verified": true
+      },
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "first_step_cum_gpu_ms": 3200.2880859375,
+      "first_step_stage_gpu_ms": 535.2132568359375,
+      "first_step_wall_ms": 3200.907099992037,
+      "fixture_sha256": "41313509f95f9ebee244ac926867d63a2199bac0c359f8eb1ca04a9a4ee7fe7d",
+      "gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "gradient_status": {
+        "o0": "PASS",
+        "o1": "PASS",
+        "o2": "RuntimeError: torch.compile with aot_autograd does not currently support double backward",
+        "o3": "RuntimeError: torch.compile with aot_autograd does not currently support double backward"
+      },
+      "graph_sha256": "3bf5fe3bca752b7a424bcddc69dca1fb1671bb3a8ca62aef6a0aa46df7ed3ee6",
+      "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+      "numerical_env": {
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "NVIDIA_TF32_OVERRIDE": "0"
+      },
+      "numerical_environment": {
+        "allow_tf32_cudnn": false,
+        "allow_tf32_matmul": false,
+        "deterministic_algorithms": true,
+        "float32_matmul_precision": "highest"
+      },
+      "nvml_scope": "process_pid",
+      "nvml_scope_counts": {
+        "process_pid": 4015
+      },
+      "operator_sha256": "0d5c469487bd8de0d6c6b1c4dd0390d23f79eb5ce42f53349e64f5feeac57d42",
+      "order": 1,
+      "output_sha256": [
+        "c80d2673f49ddef9a3a3deae4dbc21bd316d39349f1f8cc3c500fdd21b54030d",
+        "62ee727374d6c545e409546bb94baf13bdd1c2c3280edb9de4688463540b92ec",
+        "a4b116624052f23283a1cf8a15e0b9794cb07d74fc4f7f311b371a7d02c2476e"
+      ],
+      "peak_alloc_mib": 28093.921875,
+      "pre_cell_mem_allocated": 0,
+      "pre_cell_mem_reserved": 0,
+      "problem_identity_sha256": "49148c9ec25e396aedcad6976e80d812bba1c2f2a1e275487af8c302c9acd3fb",
+      "process_nvml_peak_bytes": 39894122496,
+      "ref_sha256": "c6e6745d901d438f789baf2f7d6c088add98b07033450aae53b7cb9d96e82627",
+      "repeat_output_sha256": [
+        [
+          "c80d2673f49ddef9a3a3deae4dbc21bd316d39349f1f8cc3c500fdd21b54030d",
+          "3c0bca506c1f5533e258c2c6f32ceaab168a225830f8d7fe8c5dd84bb7ab7cef",
+          "a4b116624052f23283a1cf8a15e0b9794cb07d74fc4f7f311b371a7d02c2476e"
+        ],
+        [
+          "c80d2673f49ddef9a3a3deae4dbc21bd316d39349f1f8cc3c500fdd21b54030d",
+          "3c0bca506c1f5533e258c2c6f32ceaab168a225830f8d7fe8c5dd84bb7ab7cef",
+          "a4b116624052f23283a1cf8a15e0b9794cb07d74fc4f7f311b371a7d02c2476e"
+        ],
+        [
+          "c80d2673f49ddef9a3a3deae4dbc21bd316d39349f1f8cc3c500fdd21b54030d",
+          "3c0bca506c1f5533e258c2c6f32ceaab168a225830f8d7fe8c5dd84bb7ab7cef",
+          "a4b116624052f23283a1cf8a15e0b9794cb07d74fc4f7f311b371a7d02c2476e"
+        ],
+        [
+          "c80d2673f49ddef9a3a3deae4dbc21bd316d39349f1f8cc3c500fdd21b54030d",
+          "3c0bca506c1f5533e258c2c6f32ceaab168a225830f8d7fe8c5dd84bb7ab7cef",
+          "a4b116624052f23283a1cf8a15e0b9794cb07d74fc4f7f311b371a7d02c2476e"
+        ],
+        [
+          "c80d2673f49ddef9a3a3deae4dbc21bd316d39349f1f8cc3c500fdd21b54030d",
+          "3c0bca506c1f5533e258c2c6f32ceaab168a225830f8d7fe8c5dd84bb7ab7cef",
+          "a4b116624052f23283a1cf8a15e0b9794cb07d74fc4f7f311b371a7d02c2476e"
+        ],
+        [
+          "c80d2673f49ddef9a3a3deae4dbc21bd316d39349f1f8cc3c500fdd21b54030d",
+          "3c0bca506c1f5533e258c2c6f32ceaab168a225830f8d7fe8c5dd84bb7ab7cef",
+          "a4b116624052f23283a1cf8a15e0b9794cb07d74fc4f7f311b371a7d02c2476e"
+        ],
+        [
+          "c80d2673f49ddef9a3a3deae4dbc21bd316d39349f1f8cc3c500fdd21b54030d",
+          "3c0bca506c1f5533e258c2c6f32ceaab168a225830f8d7fe8c5dd84bb7ab7cef",
+          "a4b116624052f23283a1cf8a15e0b9794cb07d74fc4f7f311b371a7d02c2476e"
+        ],
+        [
+          "c80d2673f49ddef9a3a3deae4dbc21bd316d39349f1f8cc3c500fdd21b54030d",
+          "3c0bca506c1f5533e258c2c6f32ceaab168a225830f8d7fe8c5dd84bb7ab7cef",
+          "a4b116624052f23283a1cf8a15e0b9794cb07d74fc4f7f311b371a7d02c2476e"
+        ],
+        [
+          "c80d2673f49ddef9a3a3deae4dbc21bd316d39349f1f8cc3c500fdd21b54030d",
+          "3c0bca506c1f5533e258c2c6f32ceaab168a225830f8d7fe8c5dd84bb7ab7cef",
+          "a4b116624052f23283a1cf8a15e0b9794cb07d74fc4f7f311b371a7d02c2476e"
+        ],
+        [
+          "c80d2673f49ddef9a3a3deae4dbc21bd316d39349f1f8cc3c500fdd21b54030d",
+          "3c0bca506c1f5533e258c2c6f32ceaab168a225830f8d7fe8c5dd84bb7ab7cef",
+          "a4b116624052f23283a1cf8a15e0b9794cb07d74fc4f7f311b371a7d02c2476e"
+        ],
+        [
+          "c80d2673f49ddef9a3a3deae4dbc21bd316d39349f1f8cc3c500fdd21b54030d",
+          "3c0bca506c1f5533e258c2c6f32ceaab168a225830f8d7fe8c5dd84bb7ab7cef",
+          "a4b116624052f23283a1cf8a15e0b9794cb07d74fc4f7f311b371a7d02c2476e"
+        ],
+        [
+          "c80d2673f49ddef9a3a3deae4dbc21bd316d39349f1f8cc3c500fdd21b54030d",
+          "3c0bca506c1f5533e258c2c6f32ceaab168a225830f8d7fe8c5dd84bb7ab7cef",
+          "a4b116624052f23283a1cf8a15e0b9794cb07d74fc4f7f311b371a7d02c2476e"
+        ],
+        [
+          "c80d2673f49ddef9a3a3deae4dbc21bd316d39349f1f8cc3c500fdd21b54030d",
+          "3c0bca506c1f5533e258c2c6f32ceaab168a225830f8d7fe8c5dd84bb7ab7cef",
+          "a4b116624052f23283a1cf8a15e0b9794cb07d74fc4f7f311b371a7d02c2476e"
+        ],
+        [
+          "c80d2673f49ddef9a3a3deae4dbc21bd316d39349f1f8cc3c500fdd21b54030d",
+          "3c0bca506c1f5533e258c2c6f32ceaab168a225830f8d7fe8c5dd84bb7ab7cef",
+          "a4b116624052f23283a1cf8a15e0b9794cb07d74fc4f7f311b371a7d02c2476e"
+        ],
+        [
+          "c80d2673f49ddef9a3a3deae4dbc21bd316d39349f1f8cc3c500fdd21b54030d",
+          "3c0bca506c1f5533e258c2c6f32ceaab168a225830f8d7fe8c5dd84bb7ab7cef",
+          "a4b116624052f23283a1cf8a15e0b9794cb07d74fc4f7f311b371a7d02c2476e"
+        ]
+      ],
+      "repeats": 15,
+      "resolved_variant": "upstream_e3nn_0.5.0",
+      "runtime_provenance": {
+        "cuda": "12.8",
+        "distribution_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "e3nn_file": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/e3nn/__init__.py",
+        "installed_tree_sha256": "da22eb68e3b8a735ab19543a98589ad37cc88cecfe8112290c9999711af2e30a",
+        "package_python_files": 62,
+        "sys_executable": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/bin/python",
+        "sys_prefix": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128",
+        "torch": "2.11.0+cu128",
+        "triton": "3.6.0",
+        "version": "0.5.0",
+        "wheel_path": "/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/wheelhouse/e3nn-0.5.0-py3-none-any.whl",
+        "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+      },
+      "soabi": "cpython-310-x86_64-linux-gnu",
+      "status": "PASS",
+      "steady": {
+        "cpu_stage_wall_ms": null,
+        "cum_gpu_ms": [
+          191.4846649169922,
+          191.48480224609375,
+          191.46371459960938,
+          191.45977783203125,
+          191.51344299316406,
+          191.4646453857422,
+          191.46067810058594,
+          191.4931182861328,
+          191.4758758544922,
+          191.45657348632812,
+          191.46908569335938,
+          191.4434814453125,
+          191.4998779296875,
+          191.45986938476562,
+          191.73228454589844
+        ],
+        "raw_cum_gpu_ms": [
+          191.4846649169922,
+          191.48480224609375,
+          191.46371459960938,
+          191.45977783203125,
+          191.51344299316406,
+          191.4646453857422,
+          191.46067810058594,
+          191.4931182861328,
+          191.4758758544922,
+          191.45657348632812,
+          191.46908569335938,
+          191.4434814453125,
+          191.4998779296875,
+          191.45986938476562,
+          191.73228454589844
+        ],
+        "raw_stage_gpu_ms": [
+          152.7876434326172,
+          152.79312133789062,
+          152.76368713378906,
+          152.75315856933594,
+          152.77804565429688,
+          152.7644805908203,
+          152.77772521972656,
+          152.77877807617188,
+          152.76885986328125,
+          152.74957275390625,
+          152.75535583496094,
+          152.73155212402344,
+          152.76995849609375,
+          152.75091552734375,
+          152.7487030029297
+        ],
+        "stage_gpu_ms": [
+          152.7876434326172,
+          152.79312133789062,
+          152.76368713378906,
+          152.75315856933594,
+          152.77804565429688,
+          152.7644805908203,
+          152.77772521972656,
+          152.77877807617188,
+          152.76885986328125,
+          152.74957275390625,
+          152.75535583496094,
+          152.73155212402344,
+          152.76995849609375,
+          152.75091552734375,
+          152.7487030029297
+        ],
+        "stage_gpu_ms_iqr": 0.025848388671875,
+        "stage_gpu_ms_median": 152.7644805908203,
+        "wall_ms": [
+          191.81910902261734,
+          191.83516828343272,
+          191.84051407501101,
+          191.92169792950153,
+          191.85873121023178,
+          191.9562560506165,
+          191.90648291260004,
+          192.03534070402384,
+          191.92499294877052,
+          191.9652270153165,
+          191.97959499433637,
+          191.82517612352967,
+          192.01270071789622,
+          191.9276132248342,
+          192.28568114340305
+        ]
+      },
+      "strict_equivalence_pass": true,
+      "timing_status": "RECORDED",
+      "torch": "2.11.0+cu128",
+      "triton": "3.6.0",
+      "version": "0.5.0",
+      "warmup": 5,
+      "wheel_sha256": "c513cf00686204d958f9c44a997b211281ab9914ccb02224b5ce6bc6ab3446df"
+    },
+    "C4|omat-768|float64|o2": {
+      "accuracy_status": "HOLD",
+      "determinism_status": "HOLD",
+      "expected_allocation_id": "inspire-p4-h100-si-20261129234035",
+      "expected_gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+      "returncode": 1,
+      "status": "ERROR",
+      "stderr_tail": "timing, repeats, repeated_hashes, peak_alloc = _measure_convolution(\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 157, in _measure_convolution\n    out, first_timing = run(record_events=True)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 268, in run\n    return _run_chain(apply, tensors, args.order, graph_apply, record_events=record_events)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/T-e3nn/benchmarks/h100_suite/run_upstream_e3nn_worker.py\", line 131, in _run_chain\n    g2 = torch.autograd.grad(g1, (g, x, y, w), grad_outputs=(rx, ry, rw), create_graph=order >= 3)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/__init__.py\", line 532, in grad\n    result = _engine_run_backward(\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/graph.py\", line 869, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/autograd/function.py\", line 317, in apply\n    return user_fn(self, *args)\n  File \"/inspire/qb-ilm/project/cq-scientific-cooperation-zone/public/ky26049/yhy/spingnn2/T-e3nn/.envs/upstream-e3nn-050-cu128/lib/python3.10/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py\", line 2768, in backward\n    raise RuntimeError(\nRuntimeError: torch.compile with aot_autograd does not currently support double backward\n\n",
+      "stdout_tail": "",
+      "timing_status": "HOLD"
+    }
+  },
+  "compute_capability": "9.0",
+  "git_head": "ee9f3052198652c8510caca1c5988326a9a8dc78",
+  "gpu_name": "NVIDIA H100 80GB HBM3",
+  "gpu_uuid": "353d8079-b70b-49d8-d304-26ff60304d99",
+  "schema": "compile-e3nn-si-v1"
+}

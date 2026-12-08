@@ -3,6 +3,15 @@
 User Guide
 ==========
 
+.. rubric:: T-e3nn Guides
+
+.. toctree::
+    :maxdepth: 1
+
+    quickstart
+    magnetic_symmetry
+    performance_and_deployment
+
 .. rubric:: Beginner
 
 .. toctree::

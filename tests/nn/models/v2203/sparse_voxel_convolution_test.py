@@ -1,6 +1,6 @@
 import pytest
 import torch
-from e3nn.o3 import Irreps
+from te3nn.o3 import Irreps
 import math
 
 rotations = [
@@ -41,7 +41,7 @@ def test_equivariance(abc):
     pytest.importorskip("MinkowskiEngine")
 
     from MinkowskiEngine import SparseTensor
-    from e3nn.nn.models.v2203.sparse_voxel_convolution import Convolution
+    from te3nn.nn.models.v2203.sparse_voxel_convolution import Convolution
 
     abc = torch.tensor(abc)
 

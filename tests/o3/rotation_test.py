@@ -1,6 +1,6 @@
 import torch
 
-from e3nn import o3
+from te3nn import o3
 
 
 def test_xyz(float_tolerance):

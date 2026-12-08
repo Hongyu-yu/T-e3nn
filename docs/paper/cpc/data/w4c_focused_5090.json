@@ -1,0 +1,3517 @@
+{
+  "schema": "wave4c-focused-rtx5090-v1",
+  "device_name": "NVIDIA GeForce RTX 5090",
+  "hostname": "r1",
+  "git_head": "226114619b15366cd027aad61b8e76a6bc931044",
+  "prewarm_luna": {
+    "C1|float32": {
+      "status": "OK",
+      "case": "C1",
+      "dtype": "float32",
+      "max_order": 3,
+      "cold_jit_s": 495.593,
+      "elapsed_s": 689.926
+    },
+    "C2|float32": {
+      "status": "OK",
+      "case": "C2",
+      "dtype": "float32",
+      "max_order": 3,
+      "cold_jit_s": 369.279,
+      "elapsed_s": 563.613
+    },
+    "C4|float32": {
+      "status": "OK",
+      "case": "C4",
+      "dtype": "float32",
+      "max_order": 3,
+      "cold_jit_s": 372.44,
+      "elapsed_s": 566.774
+    },
+    "C6|float32": {
+      "status": "OK",
+      "case": "C6",
+      "dtype": "float32",
+      "max_order": 3,
+      "cold_jit_s": 520.064,
+      "elapsed_s": 714.396
+    },
+    "C7|float32": {
+      "status": "OK",
+      "case": "C7",
+      "dtype": "float32",
+      "max_order": 2,
+      "cold_jit_s": 503.14,
+      "elapsed_s": 814.563
+    },
+    "C8|float32": {
+      "status": "OK",
+      "case": "C8",
+      "dtype": "float32",
+      "max_order": 2,
+      "cold_jit_s": 359.618,
+      "elapsed_s": 671.042
+    },
+    "C2|float64": {
+      "status": "OK",
+      "case": "C2",
+      "dtype": "float64",
+      "max_order": 3,
+      "cold_jit_s": 495.816,
+      "elapsed_s": 690.149
+    },
+    "C4|float64": {
+      "status": "OK",
+      "case": "C4",
+      "dtype": "float64",
+      "max_order": 3,
+      "cold_jit_s": 498.784,
+      "elapsed_s": 693.117
+    }
+  },
+  "cells": {
+    "C1|float32|o3": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C1",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 3.001,
+        "cold_jit_s": 24.204,
+        "stage_gpu_ms": {
+          "median": 1.07213,
+          "q25": 1.0711,
+          "q75": 1.07571,
+          "iqr": 0.00461,
+          "mean": 1.07356,
+          "min": 1.06698,
+          "max": 1.0824
+        },
+        "cum_gpu_ms": {
+          "median": 2.69286,
+          "q25": 2.68141,
+          "q75": 2.7008,
+          "iqr": 0.01939,
+          "mean": 2.70345,
+          "min": 2.63795,
+          "max": 2.89069
+        },
+        "peak_alloc_mib": 1314.01,
+        "peak_reserved_mib": 1404.0,
+        "base_alloc_mib": 710.89,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 960,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 57.444
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C1",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.259,
+        "cold_jit_s": 0.107,
+        "stage_gpu_ms": {
+          "median": 1.10115,
+          "q25": 1.09854,
+          "q75": 1.10866,
+          "iqr": 0.01011,
+          "mean": 1.10084,
+          "min": 1.07725,
+          "max": 1.11517
+        },
+        "cum_gpu_ms": {
+          "median": 2.45824,
+          "q25": 2.43291,
+          "q75": 2.47141,
+          "iqr": 0.0385,
+          "mean": 2.44468,
+          "min": 2.34118,
+          "max": 2.48896
+        },
+        "peak_alloc_mib": 1325.28,
+        "peak_reserved_mib": 1402.0,
+        "base_alloc_mib": 710.91,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 960,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 31.447
+      }
+    },
+    "C2|float32|o3": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.497,
+        "cold_jit_s": 28.976,
+        "stage_gpu_ms": {
+          "median": 2.65213,
+          "q25": 2.64344,
+          "q75": 2.65522,
+          "iqr": 0.01178,
+          "mean": 2.6495,
+          "min": 2.63782,
+          "max": 2.6583
+        },
+        "cum_gpu_ms": {
+          "median": 5.22874,
+          "q25": 5.2231,
+          "q75": 5.23987,
+          "iqr": 0.01677,
+          "mean": 5.26467,
+          "min": 5.19715,
+          "max": 5.74682
+        },
+        "peak_alloc_mib": 3018.6,
+        "peak_reserved_mib": 3124.0,
+        "base_alloc_mib": 1621.4,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 54.364
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.362,
+        "cold_jit_s": 0.142,
+        "stage_gpu_ms": {
+          "median": 2.68182,
+          "q25": 2.67725,
+          "q75": 2.688,
+          "iqr": 0.01075,
+          "mean": 2.68137,
+          "min": 2.66854,
+          "max": 2.69107
+        },
+        "cum_gpu_ms": {
+          "median": 5.16666,
+          "q25": 5.14976,
+          "q75": 5.17738,
+          "iqr": 0.02762,
+          "mean": 5.17792,
+          "min": 5.12547,
+          "max": 5.41818
+        },
+        "peak_alloc_mib": 3045.52,
+        "peak_reserved_mib": 3122.0,
+        "base_alloc_mib": 1621.39,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 32.846
+      }
+    },
+    "C4|float32|o3": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.37,
+        "cold_jit_s": 45.938,
+        "stage_gpu_ms": {
+          "median": 7.13421,
+          "q25": 7.12702,
+          "q75": 7.14035,
+          "iqr": 0.01333,
+          "mean": 7.13407,
+          "min": 7.11373,
+          "max": 7.15878
+        },
+        "cum_gpu_ms": {
+          "median": 14.148,
+          "q25": 14.14398,
+          "q75": 14.16,
+          "iqr": 0.01602,
+          "mean": 14.1516,
+          "min": 14.11904,
+          "max": 14.20304
+        },
+        "peak_alloc_mib": 8160.78,
+        "peak_reserved_mib": 8408.0,
+        "base_alloc_mib": 4382.59,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 74.465
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 9.147,
+        "cold_jit_s": 0.216,
+        "stage_gpu_ms": {
+          "median": 7.33699,
+          "q25": 7.33267,
+          "q75": 7.34618,
+          "iqr": 0.0135,
+          "mean": 7.33919,
+          "min": 7.32672,
+          "max": 7.35539
+        },
+        "cum_gpu_ms": {
+          "median": 14.59133,
+          "q25": 14.58086,
+          "q75": 14.5976,
+          "iqr": 0.01674,
+          "mean": 14.59314,
+          "min": 14.56282,
+          "max": 14.64038
+        },
+        "peak_alloc_mib": 8256.71,
+        "peak_reserved_mib": 8406.0,
+        "base_alloc_mib": 4382.52,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 34.077
+      }
+    },
+    "C6|float32|o3": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C6",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 2.067,
+        "cold_jit_s": 241.66,
+        "stage_gpu_ms": {
+          "median": 7.7752,
+          "q25": 7.74758,
+          "q75": 7.82336,
+          "iqr": 0.07578,
+          "mean": 7.78124,
+          "min": 7.72506,
+          "max": 7.8377
+        },
+        "cum_gpu_ms": {
+          "median": 14.55562,
+          "q25": 14.49979,
+          "q75": 14.62405,
+          "iqr": 0.12426,
+          "mean": 14.55749,
+          "min": 14.48106,
+          "max": 14.6353
+        },
+        "peak_alloc_mib": 7559.38,
+        "peak_reserved_mib": 7684.0,
+        "base_alloc_mib": 4042.59,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 5376,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 267.269
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C6",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 10.249,
+        "cold_jit_s": 0.59,
+        "stage_gpu_ms": {
+          "median": 7.51002,
+          "q25": 7.49058,
+          "q75": 7.51517,
+          "iqr": 0.02459,
+          "mean": 7.50292,
+          "min": 7.44858,
+          "max": 7.54074
+        },
+        "cum_gpu_ms": {
+          "median": 13.87827,
+          "q25": 13.85152,
+          "q75": 13.90547,
+          "iqr": 0.05395,
+          "mean": 13.87956,
+          "min": 13.79667,
+          "max": 13.95693
+        },
+        "peak_alloc_mib": 7710.97,
+        "peak_reserved_mib": 7898.0,
+        "base_alloc_mib": 4042.49,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 5376,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 41.887
+      }
+    },
+    "C2|float32|o1": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.744,
+        "cold_jit_s": 5.918,
+        "stage_gpu_ms": {
+          "median": 0.768,
+          "q25": 0.75314,
+          "q75": 0.77773,
+          "iqr": 0.02459,
+          "mean": 0.76492,
+          "min": 0.71168,
+          "max": 0.80691
+        },
+        "cum_gpu_ms": {
+          "median": 1.1224,
+          "q25": 1.0541,
+          "q75": 1.12795,
+          "iqr": 0.07386,
+          "mean": 1.09395,
+          "min": 1.01053,
+          "max": 1.15712
+        },
+        "peak_alloc_mib": 1314.85,
+        "peak_reserved_mib": 1574.0,
+        "base_alloc_mib": 963.47,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": false
+        },
+        "total_wall_s": 36.884
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 9.287,
+        "cold_jit_s": 0.016,
+        "stage_gpu_ms": {
+          "median": 0.7209,
+          "q25": 0.71885,
+          "q75": 0.72397,
+          "iqr": 0.00512,
+          "mean": 0.72137,
+          "min": 0.71578,
+          "max": 0.72909
+        },
+        "cum_gpu_ms": {
+          "median": 1.03459,
+          "q25": 1.03154,
+          "q75": 1.03757,
+          "iqr": 0.00603,
+          "mean": 1.03099,
+          "min": 1.00045,
+          "max": 1.0415
+        },
+        "peak_alloc_mib": 1314.85,
+        "peak_reserved_mib": 1572.0,
+        "base_alloc_mib": 963.46,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 34.12
+      }
+    },
+    "C2|float32|o2": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.574,
+        "cold_jit_s": 5.645,
+        "stage_gpu_ms": {
+          "median": 1.4377,
+          "q25": 1.43462,
+          "q75": 1.44181,
+          "iqr": 0.00718,
+          "mean": 1.45101,
+          "min": 1.43155,
+          "max": 1.61075
+        },
+        "cum_gpu_ms": {
+          "median": 2.60422,
+          "q25": 2.58582,
+          "q75": 2.63933,
+          "iqr": 0.0535,
+          "mean": 2.61695,
+          "min": 2.55126,
+          "max": 2.77398
+        },
+        "peak_alloc_mib": 1973.55,
+        "peak_reserved_mib": 2194.0,
+        "base_alloc_mib": 1279.12,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 30.347
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.317,
+        "cold_jit_s": 0.057,
+        "stage_gpu_ms": {
+          "median": 1.42947,
+          "q25": 1.42541,
+          "q75": 1.43258,
+          "iqr": 0.00717,
+          "mean": 1.42867,
+          "min": 1.42128,
+          "max": 1.43562
+        },
+        "cum_gpu_ms": {
+          "median": 2.464,
+          "q25": 2.45771,
+          "q75": 2.46509,
+          "iqr": 0.00738,
+          "mean": 2.45821,
+          "min": 2.42538,
+          "max": 2.47152
+        },
+        "peak_alloc_mib": 1973.54,
+        "peak_reserved_mib": 2192.0,
+        "base_alloc_mib": 1279.12,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 30.074
+      }
+    },
+    "C2|float64|o0": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "te3nn_auto",
+        "order": 0,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.216,
+        "cold_jit_s": 3.017,
+        "stage_gpu_ms": {
+          "median": 2.34394,
+          "q25": 2.33507,
+          "q75": 2.35182,
+          "iqr": 0.01675,
+          "mean": 2.34536,
+          "min": 2.3224,
+          "max": 2.3799
+        },
+        "cum_gpu_ms": {
+          "median": 2.34394,
+          "q25": 2.33507,
+          "q75": 2.35182,
+          "iqr": 0.01675,
+          "mean": 2.34536,
+          "min": 2.3224,
+          "max": 2.3799
+        },
+        "peak_alloc_mib": 792.28,
+        "peak_reserved_mib": 1264.0,
+        "base_alloc_mib": 739.03,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": false
+        },
+        "total_wall_s": 28.024
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "luna",
+        "order": 0,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.829,
+        "cold_jit_s": 0.007,
+        "stage_gpu_ms": {
+          "median": 2.30131,
+          "q25": 2.29366,
+          "q75": 2.31891,
+          "iqr": 0.02525,
+          "mean": 2.30376,
+          "min": 2.26496,
+          "max": 2.32851
+        },
+        "cum_gpu_ms": {
+          "median": 2.30131,
+          "q25": 2.29366,
+          "q75": 2.31891,
+          "iqr": 0.02525,
+          "mean": 2.30376,
+          "min": 2.26496,
+          "max": 2.32851
+        },
+        "peak_alloc_mib": 792.24,
+        "peak_reserved_mib": 1262.0,
+        "base_alloc_mib": 738.99,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float64",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 33.412
+      }
+    },
+    "C2|float64|o1": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "te3nn_auto",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.568,
+        "cold_jit_s": 6.277,
+        "stage_gpu_ms": {
+          "median": 5.92282,
+          "q25": 5.91973,
+          "q75": 5.93611,
+          "iqr": 0.01638,
+          "mean": 5.92376,
+          "min": 5.87981,
+          "max": 5.95558
+        },
+        "cum_gpu_ms": {
+          "median": 8.34874,
+          "q25": 8.32448,
+          "q75": 8.36552,
+          "iqr": 0.04104,
+          "mean": 8.34387,
+          "min": 8.27942,
+          "max": 8.38298
+        },
+        "peak_alloc_mib": 2646.77,
+        "peak_reserved_mib": 3124.0,
+        "base_alloc_mib": 1925.78,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 34.219
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "luna",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.2,
+        "cold_jit_s": 0.032,
+        "stage_gpu_ms": {
+          "median": 5.23059,
+          "q25": 5.21419,
+          "q75": 5.23571,
+          "iqr": 0.02152,
+          "mean": 5.23591,
+          "min": 5.20803,
+          "max": 5.39238
+        },
+        "cum_gpu_ms": {
+          "median": 7.58758,
+          "q25": 7.56726,
+          "q75": 7.60829,
+          "iqr": 0.04102,
+          "mean": 7.59471,
+          "min": 7.52314,
+          "max": 7.74621
+        },
+        "peak_alloc_mib": 2660.22,
+        "peak_reserved_mib": 3122.0,
+        "base_alloc_mib": 1925.74,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float64",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 31.004
+      }
+    },
+    "C2|float64|o2": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "te3nn_auto",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.633,
+        "cold_jit_s": 9.486,
+        "stage_gpu_ms": {
+          "median": 12.99251,
+          "q25": 12.98125,
+          "q75": 13.04064,
+          "iqr": 0.05939,
+          "mean": 13.01122,
+          "min": 12.9577,
+          "max": 13.09901
+        },
+        "cum_gpu_ms": {
+          "median": 21.38422,
+          "q25": 21.34317,
+          "q75": 21.41291,
+          "iqr": 0.06974,
+          "mean": 21.37764,
+          "min": 21.30288,
+          "max": 21.44445
+        },
+        "peak_alloc_mib": 3980.84,
+        "peak_reserved_mib": 4364.0,
+        "base_alloc_mib": 2557.09,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 36.058
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "luna",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.444,
+        "cold_jit_s": 0.091,
+        "stage_gpu_ms": {
+          "median": 12.24704,
+          "q25": 12.2409,
+          "q75": 12.25216,
+          "iqr": 0.01126,
+          "mean": 12.24731,
+          "min": 12.23066,
+          "max": 12.26954
+        },
+        "cum_gpu_ms": {
+          "median": 19.85898,
+          "q25": 19.8371,
+          "q75": 19.87101,
+          "iqr": 0.0339,
+          "mean": 19.85412,
+          "min": 19.7913,
+          "max": 19.90208
+        },
+        "peak_alloc_mib": 3944.37,
+        "peak_reserved_mib": 4362.0,
+        "base_alloc_mib": 2557.04,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float64",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 33.0
+      }
+    },
+    "C2|float64|o3": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "te3nn_auto",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.481,
+        "cold_jit_s": 20.609,
+        "stage_gpu_ms": {
+          "median": 32.32566,
+          "q25": 32.29387,
+          "q75": 32.36557,
+          "iqr": 0.0717,
+          "mean": 32.33137,
+          "min": 32.21709,
+          "max": 32.45875
+        },
+        "cum_gpu_ms": {
+          "median": 53.75513,
+          "q25": 53.70456,
+          "q75": 53.79394,
+          "iqr": 0.08938,
+          "mean": 53.75298,
+          "min": 53.56861,
+          "max": 53.95952
+        },
+        "peak_alloc_mib": 6035.89,
+        "peak_reserved_mib": 6224.0,
+        "base_alloc_mib": 3241.64,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 44.813
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "luna",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.607,
+        "cold_jit_s": 0.216,
+        "stage_gpu_ms": {
+          "median": 30.77939,
+          "q25": 30.73845,
+          "q75": 30.79166,
+          "iqr": 0.05322,
+          "mean": 30.77379,
+          "min": 30.73024,
+          "max": 30.83882
+        },
+        "cum_gpu_ms": {
+          "median": 50.61587,
+          "q25": 50.59602,
+          "q75": 50.6441,
+          "iqr": 0.04808,
+          "mean": 50.61751,
+          "min": 50.55437,
+          "max": 50.67207
+        },
+        "peak_alloc_mib": 6089.85,
+        "peak_reserved_mib": 6222.0,
+        "base_alloc_mib": 3241.6,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float64",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 34.041
+      }
+    },
+    "C4|float64|o0": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "te3nn_auto",
+        "order": 0,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.556,
+        "cold_jit_s": 7.205,
+        "stage_gpu_ms": {
+          "median": 7.20614,
+          "q25": 7.2001,
+          "q75": 7.22347,
+          "iqr": 0.02338,
+          "mean": 7.21248,
+          "min": 7.19398,
+          "max": 7.24195
+        },
+        "cum_gpu_ms": {
+          "median": 7.20614,
+          "q25": 7.2001,
+          "q75": 7.22347,
+          "iqr": 0.02338,
+          "mean": 7.21248,
+          "min": 7.19398,
+          "max": 7.24195
+        },
+        "peak_alloc_mib": 2151.41,
+        "peak_reserved_mib": 3404.0,
+        "base_alloc_mib": 2002.91,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": false
+        },
+        "total_wall_s": 37.522
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "luna",
+        "order": 0,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 9.252,
+        "cold_jit_s": 0.019,
+        "stage_gpu_ms": {
+          "median": 6.99549,
+          "q25": 6.98542,
+          "q75": 7.00562,
+          "iqr": 0.02019,
+          "mean": 6.9974,
+          "min": 6.96656,
+          "max": 7.04448
+        },
+        "cum_gpu_ms": {
+          "median": 6.99549,
+          "q25": 6.98542,
+          "q75": 7.00562,
+          "iqr": 0.02019,
+          "mean": 6.9974,
+          "min": 6.96656,
+          "max": 7.04448
+        },
+        "peak_alloc_mib": 2151.24,
+        "peak_reserved_mib": 3402.0,
+        "base_alloc_mib": 2002.74,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float64",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 31.883
+      }
+    },
+    "C4|float64|o1": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "te3nn_auto",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.352,
+        "cold_jit_s": 9.273,
+        "stage_gpu_ms": {
+          "median": 17.28922,
+          "q25": 17.24621,
+          "q75": 17.35373,
+          "iqr": 0.10752,
+          "mean": 17.29454,
+          "min": 17.18067,
+          "max": 17.41414
+        },
+        "cum_gpu_ms": {
+          "median": 24.61123,
+          "q25": 24.56096,
+          "q75": 24.63971,
+          "iqr": 0.07875,
+          "mean": 24.60236,
+          "min": 24.45408,
+          "max": 24.72211
+        },
+        "peak_alloc_mib": 7168.76,
+        "peak_reserved_mib": 8432.0,
+        "base_alloc_mib": 5206.41,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 32.621
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "luna",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.092,
+        "cold_jit_s": 0.06,
+        "stage_gpu_ms": {
+          "median": 15.84022,
+          "q25": 15.83411,
+          "q75": 15.8423,
+          "iqr": 0.00819,
+          "mean": 15.83875,
+          "min": 15.82797,
+          "max": 15.84845
+        },
+        "cum_gpu_ms": {
+          "median": 22.91987,
+          "q25": 22.90792,
+          "q75": 22.94691,
+          "iqr": 0.03899,
+          "mean": 22.92722,
+          "min": 22.88067,
+          "max": 22.97507
+        },
+        "peak_alloc_mib": 7198.37,
+        "peak_reserved_mib": 8430.0,
+        "base_alloc_mib": 5206.24,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float64",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 29.14
+      }
+    },
+    "C4|float64|o2": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "te3nn_auto",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.541,
+        "cold_jit_s": 8.398,
+        "stage_gpu_ms": {
+          "median": 39.75475,
+          "q25": 39.74144,
+          "q75": 39.76397,
+          "iqr": 0.02253,
+          "mean": 39.75229,
+          "min": 39.70147,
+          "max": 39.8121
+        },
+        "cum_gpu_ms": {
+          "median": 64.35606,
+          "q25": 64.32877,
+          "q75": 64.42142,
+          "iqr": 0.09266,
+          "mean": 64.36586,
+          "min": 64.20675,
+          "max": 64.49958
+        },
+        "peak_alloc_mib": 10762.79,
+        "peak_reserved_mib": 11784.0,
+        "base_alloc_mib": 6910.97,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 32.645
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "luna",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.72,
+        "cold_jit_s": 0.177,
+        "stage_gpu_ms": {
+          "median": 37.19987,
+          "q25": 37.19885,
+          "q75": 37.4743,
+          "iqr": 0.27546,
+          "mean": 37.34665,
+          "min": 37.19574,
+          "max": 37.75898
+        },
+        "cum_gpu_ms": {
+          "median": 60.1553,
+          "q25": 60.1341,
+          "q75": 60.42643,
+          "iqr": 0.29234,
+          "mean": 60.28918,
+          "min": 60.09497,
+          "max": 60.69968
+        },
+        "peak_alloc_mib": 10762.62,
+        "peak_reserved_mib": 11782.0,
+        "base_alloc_mib": 6910.79,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float64",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 33.856
+      }
+    },
+    "C4|float64|o3": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "te3nn_auto",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.532,
+        "cold_jit_s": 34.756,
+        "stage_gpu_ms": {
+          "median": 98.50983,
+          "q25": 98.4617,
+          "q75": 98.54567,
+          "iqr": 0.08397,
+          "mean": 98.50341,
+          "min": 98.3849,
+          "max": 98.65932
+        },
+        "cum_gpu_ms": {
+          "median": 162.92989,
+          "q25": 162.88689,
+          "q75": 163.021,
+          "iqr": 0.1341,
+          "mean": 162.95379,
+          "min": 162.80246,
+          "max": 163.11284
+        },
+        "peak_alloc_mib": 16319.17,
+        "peak_reserved_mib": 16812.0,
+        "base_alloc_mib": 8764.02,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 62.143
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "luna",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.426,
+        "cold_jit_s": 0.408,
+        "stage_gpu_ms": {
+          "median": 98.09818,
+          "q25": 97.93024,
+          "q75": 98.15244,
+          "iqr": 0.22219,
+          "mean": 98.01222,
+          "min": 97.69366,
+          "max": 98.19444
+        },
+        "cum_gpu_ms": {
+          "median": 158.256,
+          "q25": 158.0928,
+          "q75": 158.31793,
+          "iqr": 0.22514,
+          "mean": 158.18542,
+          "min": 157.86942,
+          "max": 158.38339
+        },
+        "peak_alloc_mib": 16511.0,
+        "peak_reserved_mib": 16810.0,
+        "base_alloc_mib": 8763.85,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float64",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 37.833
+      }
+    },
+    "C7|float32|o0": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C7",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 0,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.801,
+        "cold_jit_s": 14.007,
+        "stage_gpu_ms": {
+          "median": 0.60198,
+          "q25": 0.60104,
+          "q75": 0.60291,
+          "iqr": 0.00187,
+          "mean": 0.60196,
+          "min": 0.59955,
+          "max": 0.60422
+        },
+        "cum_gpu_ms": {
+          "median": 0.60198,
+          "q25": 0.60104,
+          "q75": 0.60291,
+          "iqr": 0.00187,
+          "mean": 0.60196,
+          "min": 0.59955,
+          "max": 0.60422
+        },
+        "peak_alloc_mib": 628.16,
+        "peak_reserved_mib": 908.0,
+        "base_alloc_mib": 569.57,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 3104,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": false
+        },
+        "total_wall_s": 41.45
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C7",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 0,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.506,
+        "cold_jit_s": 0.002,
+        "stage_gpu_ms": {
+          "median": 0.45619,
+          "q25": 0.4545,
+          "q75": 0.45842,
+          "iqr": 0.00392,
+          "mean": 0.457,
+          "min": 0.45318,
+          "max": 0.46662
+        },
+        "cum_gpu_ms": {
+          "median": 0.45619,
+          "q25": 0.4545,
+          "q75": 0.45842,
+          "iqr": 0.00392,
+          "mean": 0.457,
+          "min": 0.45318,
+          "max": 0.46662
+        },
+        "peak_alloc_mib": 628.03,
+        "peak_reserved_mib": 906.0,
+        "base_alloc_mib": 569.44,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 3104,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 29.118
+      }
+    },
+    "C7|float32|o1": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C7",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 5.658,
+        "cold_jit_s": 40.39,
+        "stage_gpu_ms": {
+          "median": 1.3312,
+          "q25": 1.3271,
+          "q75": 1.33325,
+          "iqr": 0.00614,
+          "mean": 1.33112,
+          "min": 1.32301,
+          "max": 1.33939
+        },
+        "cum_gpu_ms": {
+          "median": 2.00752,
+          "q25": 2.00538,
+          "q75": 2.0132,
+          "iqr": 0.00782,
+          "mean": 2.00079,
+          "min": 1.95766,
+          "max": 2.01907
+        },
+        "peak_alloc_mib": 1955.86,
+        "peak_reserved_mib": 2234.0,
+        "base_alloc_mib": 1394.97,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 3104,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 70.663
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C7",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 9.44,
+        "cold_jit_s": 0.131,
+        "stage_gpu_ms": {
+          "median": 1.16736,
+          "q25": 1.16531,
+          "q75": 1.16941,
+          "iqr": 0.0041,
+          "mean": 1.16804,
+          "min": 1.16326,
+          "max": 1.1776
+        },
+        "cum_gpu_ms": {
+          "median": 1.65411,
+          "q25": 1.65186,
+          "q75": 1.65979,
+          "iqr": 0.00794,
+          "mean": 1.65332,
+          "min": 1.62416,
+          "max": 1.66429
+        },
+        "peak_alloc_mib": 1953.35,
+        "peak_reserved_mib": 2232.0,
+        "base_alloc_mib": 1394.84,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 3104,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 32.729
+      }
+    },
+    "C7|float32|o2": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C7",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.614,
+        "cold_jit_s": 79.502,
+        "stage_gpu_ms": {
+          "median": 2.80678,
+          "q25": 2.80472,
+          "q75": 2.80984,
+          "iqr": 0.00512,
+          "mean": 2.80685,
+          "min": 2.79859,
+          "max": 2.8119
+        },
+        "cum_gpu_ms": {
+          "median": 4.81302,
+          "q25": 4.8085,
+          "q75": 4.81846,
+          "iqr": 0.00997,
+          "mean": 4.81114,
+          "min": 4.75946,
+          "max": 4.83014
+        },
+        "peak_alloc_mib": 2916.57,
+        "peak_reserved_mib": 3118.0,
+        "base_alloc_mib": 1846.03,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 3104,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 103.81
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C7",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 10.171,
+        "cold_jit_s": 0.494,
+        "stage_gpu_ms": {
+          "median": 2.3399,
+          "q25": 2.33427,
+          "q75": 2.34704,
+          "iqr": 0.01277,
+          "mean": 2.34146,
+          "min": 2.33059,
+          "max": 2.35834
+        },
+        "cum_gpu_ms": {
+          "median": 4.01002,
+          "q25": 3.99258,
+          "q75": 4.02907,
+          "iqr": 0.0365,
+          "mean": 4.0132,
+          "min": 3.98883,
+          "max": 4.05174
+        },
+        "peak_alloc_mib": 2924.32,
+        "peak_reserved_mib": 3116.0,
+        "base_alloc_mib": 1845.9,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 3104,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 33.718
+      }
+    },
+    "C8|float32|o0": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C8",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 0,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 2.243,
+        "cold_jit_s": 16.62,
+        "stage_gpu_ms": {
+          "median": 1.20307,
+          "q25": 1.20221,
+          "q75": 1.20565,
+          "iqr": 0.00344,
+          "mean": 1.20474,
+          "min": 1.20208,
+          "max": 1.21482
+        },
+        "cum_gpu_ms": {
+          "median": 1.20307,
+          "q25": 1.20221,
+          "q75": 1.20565,
+          "iqr": 0.00344,
+          "mean": 1.20474,
+          "min": 1.20208,
+          "max": 1.21482
+        },
+        "peak_alloc_mib": 1344.87,
+        "peak_reserved_mib": 1916.0,
+        "base_alloc_mib": 1216.34,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 6624,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": false
+        },
+        "total_wall_s": 48.028
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C8",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 0,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 9.338,
+        "cold_jit_s": 0.004,
+        "stage_gpu_ms": {
+          "median": 0.97267,
+          "q25": 0.97099,
+          "q75": 0.97368,
+          "iqr": 0.00269,
+          "mean": 0.97262,
+          "min": 0.96742,
+          "max": 0.97978
+        },
+        "cum_gpu_ms": {
+          "median": 0.97267,
+          "q25": 0.97099,
+          "q75": 0.97368,
+          "iqr": 0.00269,
+          "mean": 0.97262,
+          "min": 0.96742,
+          "max": 0.97978
+        },
+        "peak_alloc_mib": 1344.65,
+        "peak_reserved_mib": 1914.0,
+        "base_alloc_mib": 1216.12,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 6624,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 37.078
+      }
+    },
+    "C8|float32|o1": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C8",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.667,
+        "cold_jit_s": 27.796,
+        "stage_gpu_ms": {
+          "median": 2.74125,
+          "q25": 2.74022,
+          "q75": 2.74741,
+          "iqr": 0.00718,
+          "mean": 2.74357,
+          "min": 2.7351,
+          "max": 2.75354
+        },
+        "cum_gpu_ms": {
+          "median": 4.01533,
+          "q25": 4.01267,
+          "q75": 4.01838,
+          "iqr": 0.00571,
+          "mean": 4.01211,
+          "min": 3.97142,
+          "max": 4.028
+        },
+        "peak_alloc_mib": 4151.65,
+        "peak_reserved_mib": 4748.0,
+        "base_alloc_mib": 2973.04,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 6624,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 53.466
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C8",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 9.471,
+        "cold_jit_s": 0.131,
+        "stage_gpu_ms": {
+          "median": 2.56,
+          "q25": 2.54771,
+          "q75": 2.57536,
+          "iqr": 0.02765,
+          "mean": 2.56171,
+          "min": 2.54054,
+          "max": 2.5815
+        },
+        "cum_gpu_ms": {
+          "median": 3.5784,
+          "q25": 3.55466,
+          "q75": 3.59731,
+          "iqr": 0.04266,
+          "mean": 3.57358,
+          "min": 3.51981,
+          "max": 3.60675
+        },
+        "peak_alloc_mib": 4171.68,
+        "peak_reserved_mib": 4746.0,
+        "base_alloc_mib": 2972.82,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 6624,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 31.422
+      }
+    },
+    "C8|float32|o2": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C8",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 2.021,
+        "cold_jit_s": 79.264,
+        "stage_gpu_ms": {
+          "median": 5.67808,
+          "q25": 5.67296,
+          "q75": 5.73131,
+          "iqr": 0.05835,
+          "mean": 5.69678,
+          "min": 5.66989,
+          "max": 5.7559
+        },
+        "cum_gpu_ms": {
+          "median": 9.68774,
+          "q25": 9.67786,
+          "q75": 9.7556,
+          "iqr": 0.07774,
+          "mean": 9.71269,
+          "min": 9.6713,
+          "max": 9.79958
+        },
+        "peak_alloc_mib": 6195.92,
+        "peak_reserved_mib": 6636.0,
+        "base_alloc_mib": 3930.91,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 6624,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 103.846
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C8",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 9.048,
+        "cold_jit_s": 0.544,
+        "stage_gpu_ms": {
+          "median": 4.88,
+          "q25": 4.87424,
+          "q75": 4.89331,
+          "iqr": 0.01907,
+          "mean": 4.88014,
+          "min": 4.8431,
+          "max": 4.90659
+        },
+        "cum_gpu_ms": {
+          "median": 8.46896,
+          "q25": 8.45446,
+          "q75": 8.50194,
+          "iqr": 0.04747,
+          "mean": 8.4731,
+          "min": 8.38934,
+          "max": 8.52781
+        },
+        "peak_alloc_mib": 6215.95,
+        "peak_reserved_mib": 6634.0,
+        "base_alloc_mib": 3930.69,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 6624,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 31.646
+      }
+    }
+  },
+  "o3_forkjoin_vs_serial": {
+    "C1|float32|o3": {
+      "forkjoin": {
+        "status": "OK",
+        "case": "C1",
+        "dtype": "float32",
+        "mode_label": "forkjoin",
+        "order": 3,
+        "fork_workers_active": true,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0
+      },
+      "serial": {
+        "status": "OK",
+        "case": "C1",
+        "dtype": "float32",
+        "mode_label": "serial",
+        "order": 3,
+        "fork_workers_active": false,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0,
+        "vs_forkjoin_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "vs_forkjoin_total_diff_bytes": 0
+      },
+      "zero_differing_uint8_bytes": true
+    },
+    "C2|float32|o3": {
+      "forkjoin": {
+        "status": "OK",
+        "case": "C2",
+        "dtype": "float32",
+        "mode_label": "forkjoin",
+        "order": 3,
+        "fork_workers_active": true,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0
+      },
+      "serial": {
+        "status": "OK",
+        "case": "C2",
+        "dtype": "float32",
+        "mode_label": "serial",
+        "order": 3,
+        "fork_workers_active": false,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0,
+        "vs_forkjoin_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "vs_forkjoin_total_diff_bytes": 0
+      },
+      "zero_differing_uint8_bytes": true
+    },
+    "C4|float32|o3": {
+      "forkjoin": {
+        "status": "OK",
+        "case": "C4",
+        "dtype": "float32",
+        "mode_label": "forkjoin",
+        "order": 3,
+        "fork_workers_active": true,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0
+      },
+      "serial": {
+        "status": "OK",
+        "case": "C4",
+        "dtype": "float32",
+        "mode_label": "serial",
+        "order": 3,
+        "fork_workers_active": false,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0,
+        "vs_forkjoin_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "vs_forkjoin_total_diff_bytes": 0
+      },
+      "zero_differing_uint8_bytes": true
+    },
+    "C6|float32|o3": {
+      "forkjoin": {
+        "status": "OK",
+        "case": "C6",
+        "dtype": "float32",
+        "mode_label": "forkjoin",
+        "order": 3,
+        "fork_workers_active": true,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0
+      },
+      "serial": {
+        "status": "OK",
+        "case": "C6",
+        "dtype": "float32",
+        "mode_label": "serial",
+        "order": 3,
+        "fork_workers_active": false,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0,
+        "vs_forkjoin_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "vs_forkjoin_total_diff_bytes": 0
+      },
+      "zero_differing_uint8_bytes": true
+    },
+    "C2|float64|o3": {
+      "forkjoin": {
+        "status": "OK",
+        "case": "C2",
+        "dtype": "float64",
+        "mode_label": "forkjoin",
+        "order": 3,
+        "fork_workers_active": true,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0
+      },
+      "serial": {
+        "status": "OK",
+        "case": "C2",
+        "dtype": "float64",
+        "mode_label": "serial",
+        "order": 3,
+        "fork_workers_active": false,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0,
+        "vs_forkjoin_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "vs_forkjoin_total_diff_bytes": 0
+      },
+      "zero_differing_uint8_bytes": true
+    },
+    "C4|float64|o3": {
+      "forkjoin": {
+        "status": "OK",
+        "case": "C4",
+        "dtype": "float64",
+        "mode_label": "forkjoin",
+        "order": 3,
+        "fork_workers_active": true,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0
+      },
+      "serial": {
+        "status": "OK",
+        "case": "C4",
+        "dtype": "float64",
+        "mode_label": "serial",
+        "order": 3,
+        "fork_workers_active": false,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0,
+        "vs_forkjoin_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "vs_forkjoin_total_diff_bytes": 0
+      },
+      "zero_differing_uint8_bytes": true
+    }
+  },
+  "o3_nvml_200_step": {
+    "C2": {
+      "status": "OK",
+      "case": "C2",
+      "dtype": "float32",
+      "steps": 200,
+      "mode_label": "forkjoin",
+      "pre_cell_mem_allocated": 0,
+      "nvml_baseline_mib": 3182.0,
+      "nvml_peak_mib": 3182.0,
+      "nvml_drift_peak_mib": 0.0,
+      "nvml_after_sync_mib": 3182.0,
+      "nvml_drift_after_sync_mib": 0.0,
+      "fork_workers_active": true,
+      "zero_mib_drift": true
+    },
+    "C4": {
+      "status": "OK",
+      "case": "C4",
+      "dtype": "float32",
+      "steps": 200,
+      "mode_label": "forkjoin",
+      "pre_cell_mem_allocated": 0,
+      "nvml_baseline_mib": 7410.0,
+      "nvml_peak_mib": 7410.0,
+      "nvml_drift_peak_mib": 0.0,
+      "nvml_after_sync_mib": 7410.0,
+      "nvml_drift_after_sync_mib": 0.0,
+      "fork_workers_active": true,
+      "zero_mib_drift": true
+    }
+  },
+  "live_cubin_audit": {
+    "C1|float32|o3": {
+      "status": "OK",
+      "case": "C1",
+      "dtype": "float32",
+      "order": 3,
+      "num_kernels": 7,
+      "num_a3_kernels": 1,
+      "num_a6_kernels": 1,
+      "num_bcd2_kernels": 2,
+      "num_bcd3_kernels": 3,
+      "a6_present": true,
+      "bcd3_present": true,
+      "all_ptx_available": true,
+      "all_zero_spills": true,
+      "all_zero_ptx_atomics": true,
+      "a6_zero_smem": true,
+      "bcd3_zero_smem": true,
+      "max_regs": 128,
+      "kernels": [
+        {
+          "name": "sform_a3_164b1d4ab1bc0c42",
+          "n_regs": 80,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 80,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_a6_0847e76e5f6ab8c1",
+          "n_regs": 96,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 96,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_23f6af4eb8f31d41_0",
+          "n_regs": 80,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 80,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_23f6af4eb8f31d41_1",
+          "n_regs": 80,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 80,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_23f6af4eb8f31d41_all_0",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_23f6af4eb8f31d41_all_1",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_23f6af4eb8f31d41_all_2",
+          "n_regs": 80,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 80,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        }
+      ],
+      "resource_checks_pass": true
+    },
+    "C2|float32|o3": {
+      "status": "OK",
+      "case": "C2",
+      "dtype": "float32",
+      "order": 3,
+      "num_kernels": 6,
+      "num_a3_kernels": 1,
+      "num_a6_kernels": 1,
+      "num_bcd2_kernels": 1,
+      "num_bcd3_kernels": 3,
+      "a6_present": true,
+      "bcd3_present": true,
+      "all_ptx_available": true,
+      "all_zero_spills": true,
+      "all_zero_ptx_atomics": true,
+      "a6_zero_smem": true,
+      "bcd3_zero_smem": true,
+      "max_regs": 168,
+      "kernels": [
+        {
+          "name": "sform_a3_9969a2ad88517206",
+          "n_regs": 92,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 4,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 92,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_a6_bdb5354cde3d43eb",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_26d85dfdaa3703d0_0",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_26d85dfdaa3703d0_all_0",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_26d85dfdaa3703d0_all_1",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_26d85dfdaa3703d0_all_2",
+          "n_regs": 80,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 80,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        }
+      ],
+      "resource_checks_pass": true
+    },
+    "C4|float32|o3": {
+      "status": "OK",
+      "case": "C4",
+      "dtype": "float32",
+      "order": 3,
+      "num_kernels": 8,
+      "num_a3_kernels": 1,
+      "num_a6_kernels": 1,
+      "num_bcd2_kernels": 2,
+      "num_bcd3_kernels": 4,
+      "a6_present": true,
+      "bcd3_present": true,
+      "all_ptx_available": true,
+      "all_zero_spills": true,
+      "all_zero_ptx_atomics": true,
+      "a6_zero_smem": true,
+      "bcd3_zero_smem": true,
+      "max_regs": 255,
+      "kernels": [
+        {
+          "name": "sform_a3_10e14d9478e572b9",
+          "n_regs": 96,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 2,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 96,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_a6_7a1e54790e433ed7",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_5b1f06c7bd139e79_0",
+          "n_regs": 96,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 96,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_5b1f06c7bd139e79_1",
+          "n_regs": 80,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 80,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_all_0",
+          "n_regs": 255,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 255,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_all_1",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_all_2",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_all_3",
+          "n_regs": 80,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 80,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        }
+      ],
+      "resource_checks_pass": true
+    },
+    "C6|float32|o3": {
+      "status": "OK",
+      "case": "C6",
+      "dtype": "float32",
+      "order": 3,
+      "num_kernels": 10,
+      "num_a3_kernels": 1,
+      "num_a6_kernels": 1,
+      "num_bcd2_kernels": 2,
+      "num_bcd3_kernels": 6,
+      "a6_present": true,
+      "bcd3_present": true,
+      "all_ptx_available": true,
+      "all_zero_spills": true,
+      "all_zero_ptx_atomics": true,
+      "a6_zero_smem": true,
+      "bcd3_zero_smem": true,
+      "max_regs": 255,
+      "kernels": [
+        {
+          "name": "sform_a3_e2e4173634c6c7ef",
+          "n_regs": 207,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 4,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 207,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_a6_59d73ae7d8c86e1f",
+          "n_regs": 208,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 208,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_80113a590a880f5d_0",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_80113a590a880f5d_1",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_80113a590a880f5d_all_1",
+          "n_regs": 255,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 255,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_80113a590a880f5d_all_2",
+          "n_regs": 255,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 255,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_80113a590a880f5d_all_3",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_80113a590a880f5d_all_4",
+          "n_regs": 96,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 96,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_80113a590a880f5d_x_0",
+          "n_regs": 245,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 245,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_80113a590a880f5d_y_0",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        }
+      ],
+      "resource_checks_pass": true
+    },
+    "C2|float64|o3": {
+      "status": "OK",
+      "case": "C2",
+      "dtype": "float64",
+      "order": 3,
+      "num_kernels": 10,
+      "num_a3_kernels": 1,
+      "num_a6_kernels": 1,
+      "num_bcd2_kernels": 3,
+      "num_bcd3_kernels": 5,
+      "a6_present": true,
+      "bcd3_present": true,
+      "all_ptx_available": true,
+      "all_zero_spills": true,
+      "all_zero_ptx_atomics": true,
+      "a6_zero_smem": true,
+      "bcd3_zero_smem": true,
+      "max_regs": 244,
+      "kernels": [
+        {
+          "name": "sform_a3_417d2100ba77a176",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 4,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_a6_bdb5354cde3d43eb",
+          "n_regs": 244,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 244,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_26d85dfdaa3703d0_0",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_26d85dfdaa3703d0_1",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_26d85dfdaa3703d0_2",
+          "n_regs": 80,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 80,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_26d85dfdaa3703d0_all_2",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_26d85dfdaa3703d0_x_0",
+          "n_regs": 196,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 196,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_26d85dfdaa3703d0_x_1",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_26d85dfdaa3703d0_y_0",
+          "n_regs": 218,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 218,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_26d85dfdaa3703d0_y_1",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        }
+      ],
+      "resource_checks_pass": true
+    },
+    "C4|float64|o3": {
+      "status": "OK",
+      "case": "C4",
+      "dtype": "float64",
+      "order": 3,
+      "num_kernels": 13,
+      "num_a3_kernels": 1,
+      "num_a6_kernels": 1,
+      "num_bcd2_kernels": 4,
+      "num_bcd3_kernels": 7,
+      "a6_present": true,
+      "bcd3_present": true,
+      "all_ptx_available": true,
+      "all_zero_spills": true,
+      "all_zero_ptx_atomics": true,
+      "a6_zero_smem": true,
+      "bcd3_zero_smem": true,
+      "max_regs": 254,
+      "kernels": [
+        {
+          "name": "sform_a3_55d3a64b1382da2f",
+          "n_regs": 122,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 4,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 122,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_a6_7a1e54790e433ed7",
+          "n_regs": 254,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 254,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_5b1f06c7bd139e79_0",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_5b1f06c7bd139e79_1",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_5b1f06c7bd139e79_2",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_5b1f06c7bd139e79_3",
+          "n_regs": 80,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 80,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_all_3",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_x_0",
+          "n_regs": 204,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 204,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_x_1",
+          "n_regs": 196,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 196,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_x_2",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_y_0",
+          "n_regs": 240,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 240,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_y_1",
+          "n_regs": 218,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 218,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_y_2",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        }
+      ],
+      "resource_checks_pass": true
+    }
+  },
+  "total_wall_s": 435.66
+}

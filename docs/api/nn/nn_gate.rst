@@ -1,10 +1,10 @@
 Gate
 ====
 
-.. autoclass:: e3nn.nn.Activation
+.. autoclass:: te3nn.nn.Activation
     :members:
     :show-inheritance:
 
-.. autoclass:: e3nn.nn.Gate
+.. autoclass:: te3nn.nn.Gate
     :members:
     :show-inheritance:

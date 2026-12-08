@@ -1,0 +1,3517 @@
+{
+  "schema": "wave4c-focused-rtx5090-v1",
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "hostname": "o1",
+  "git_head": "226114619b15366cd027aad61b8e76a6bc931044",
+  "prewarm_luna": {
+    "C1|float32": {
+      "status": "OK",
+      "case": "C1",
+      "dtype": "float32",
+      "max_order": 3,
+      "cold_jit_s": 510.09,
+      "elapsed_s": 722.503
+    },
+    "C2|float32": {
+      "status": "OK",
+      "case": "C2",
+      "dtype": "float32",
+      "max_order": 3,
+      "cold_jit_s": 393.95,
+      "elapsed_s": 606.361
+    },
+    "C4|float32": {
+      "status": "OK",
+      "case": "C4",
+      "dtype": "float32",
+      "max_order": 3,
+      "cold_jit_s": 395.793,
+      "elapsed_s": 608.208
+    },
+    "C6|float32": {
+      "status": "OK",
+      "case": "C6",
+      "dtype": "float32",
+      "max_order": 3,
+      "cold_jit_s": 529.212,
+      "elapsed_s": 741.628
+    },
+    "C7|float32": {
+      "status": "OK",
+      "case": "C7",
+      "dtype": "float32",
+      "max_order": 2,
+      "cold_jit_s": 508.624,
+      "elapsed_s": 721.036
+    },
+    "C8|float32": {
+      "status": "OK",
+      "case": "C8",
+      "dtype": "float32",
+      "max_order": 2,
+      "cold_jit_s": 315.103,
+      "elapsed_s": 497.97
+    },
+    "C2|float64": {
+      "status": "OK",
+      "case": "C2",
+      "dtype": "float64",
+      "max_order": 3,
+      "cold_jit_s": 510.401,
+      "elapsed_s": 722.814
+    },
+    "C4|float64": {
+      "status": "OK",
+      "case": "C4",
+      "dtype": "float64",
+      "max_order": 3,
+      "cold_jit_s": 513.016,
+      "elapsed_s": 725.427
+    }
+  },
+  "cells": {
+    "C1|float32|o3": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C1",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 2.477,
+        "cold_jit_s": 23.787,
+        "stage_gpu_ms": {
+          "median": 1.89645,
+          "q25": 1.8432,
+          "q75": 1.89738,
+          "iqr": 0.05418,
+          "mean": 1.87738,
+          "min": 1.83194,
+          "max": 1.89952
+        },
+        "cum_gpu_ms": {
+          "median": 4.13875,
+          "q25": 4.10458,
+          "q75": 4.16605,
+          "iqr": 0.06147,
+          "mean": 4.15181,
+          "min": 4.08576,
+          "max": 4.3776
+        },
+        "peak_alloc_mib": 1314.01,
+        "peak_reserved_mib": 1404.0,
+        "base_alloc_mib": 710.89,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 960,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 54.683
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C1",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 9.175,
+        "cold_jit_s": 0.111,
+        "stage_gpu_ms": {
+          "median": 1.85242,
+          "q25": 1.84339,
+          "q75": 1.86272,
+          "iqr": 0.01933,
+          "mean": 1.85551,
+          "min": 1.83603,
+          "max": 1.89344
+        },
+        "cum_gpu_ms": {
+          "median": 3.85024,
+          "q25": 3.8272,
+          "q75": 3.8697,
+          "iqr": 0.0425,
+          "mean": 3.84577,
+          "min": 3.74557,
+          "max": 3.93114
+        },
+        "peak_alloc_mib": 1325.28,
+        "peak_reserved_mib": 1402.0,
+        "base_alloc_mib": 710.91,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 960,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 33.841
+      }
+    },
+    "C2|float32|o3": {
+      "luna": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 9.265,
+        "cold_jit_s": 0.147,
+        "stage_gpu_ms": {
+          "median": 4.3776,
+          "q25": 4.36787,
+          "q75": 4.38784,
+          "iqr": 0.01997,
+          "mean": 4.37781,
+          "min": 4.352,
+          "max": 4.40115
+        },
+        "cum_gpu_ms": {
+          "median": 8.59238,
+          "q25": 8.57181,
+          "q75": 8.59994,
+          "iqr": 0.02813,
+          "mean": 8.5864,
+          "min": 8.54733,
+          "max": 8.62208
+        },
+        "peak_alloc_mib": 3045.52,
+        "peak_reserved_mib": 3122.0,
+        "base_alloc_mib": 1621.39,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 33.353
+      },
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.806,
+        "cold_jit_s": 33.215,
+        "stage_gpu_ms": {
+          "median": 4.55162,
+          "q25": 4.53014,
+          "q75": 4.56038,
+          "iqr": 0.03024,
+          "mean": 4.5474,
+          "min": 4.52096,
+          "max": 4.57318
+        },
+        "cum_gpu_ms": {
+          "median": 9.07875,
+          "q25": 9.05259,
+          "q75": 9.11974,
+          "iqr": 0.06715,
+          "mean": 9.08243,
+          "min": 8.99674,
+          "max": 9.16173
+        },
+        "peak_alloc_mib": 3018.6,
+        "peak_reserved_mib": 3124.0,
+        "base_alloc_mib": 1621.4,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 60.344
+      }
+    },
+    "C4|float32|o3": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.658,
+        "cold_jit_s": 46.571,
+        "stage_gpu_ms": {
+          "median": 12.23885,
+          "q25": 12.23014,
+          "q75": 12.24491,
+          "iqr": 0.01477,
+          "mean": 12.23762,
+          "min": 12.22144,
+          "max": 12.25011
+        },
+        "cum_gpu_ms": {
+          "median": 23.84166,
+          "q25": 23.82678,
+          "q75": 23.84947,
+          "iqr": 0.02269,
+          "mean": 23.83819,
+          "min": 23.81517,
+          "max": 23.86022
+        },
+        "peak_alloc_mib": 8160.78,
+        "peak_reserved_mib": 8408.0,
+        "base_alloc_mib": 4382.59,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 76.702
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.933,
+        "cold_jit_s": 0.23,
+        "stage_gpu_ms": {
+          "median": 12.00333,
+          "q25": 11.99003,
+          "q75": 12.01408,
+          "iqr": 0.02405,
+          "mean": 12.00881,
+          "min": 11.98285,
+          "max": 12.08013
+        },
+        "cum_gpu_ms": {
+          "median": 24.74394,
+          "q25": 24.73062,
+          "q75": 24.75664,
+          "iqr": 0.02602,
+          "mean": 24.75625,
+          "min": 24.70502,
+          "max": 24.89651
+        },
+        "peak_alloc_mib": 8256.71,
+        "peak_reserved_mib": 8406.0,
+        "base_alloc_mib": 4382.52,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 34.673
+      }
+    },
+    "C6|float32|o3": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C6",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.765,
+        "cold_jit_s": 254.811,
+        "stage_gpu_ms": {
+          "median": 12.55824,
+          "q25": 12.54963,
+          "q75": 12.56038,
+          "iqr": 0.01075,
+          "mean": 12.5605,
+          "min": 12.53581,
+          "max": 12.61261
+        },
+        "cum_gpu_ms": {
+          "median": 23.53152,
+          "q25": 23.52538,
+          "q75": 23.56106,
+          "iqr": 0.03568,
+          "mean": 23.55011,
+          "min": 23.50278,
+          "max": 23.66464
+        },
+        "peak_alloc_mib": 7559.38,
+        "peak_reserved_mib": 7684.0,
+        "base_alloc_mib": 4042.59,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 5376,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 281.158
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C6",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.756,
+        "cold_jit_s": 0.614,
+        "stage_gpu_ms": {
+          "median": 11.904,
+          "q25": 11.89837,
+          "q75": 11.91526,
+          "iqr": 0.0169,
+          "mean": 11.90935,
+          "min": 11.89274,
+          "max": 11.94598
+        },
+        "cum_gpu_ms": {
+          "median": 22.6007,
+          "q25": 22.59149,
+          "q75": 22.6135,
+          "iqr": 0.02202,
+          "mean": 22.60302,
+          "min": 22.56486,
+          "max": 22.66419
+        },
+        "peak_alloc_mib": 7710.97,
+        "peak_reserved_mib": 7898.0,
+        "base_alloc_mib": 4042.49,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 5376,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 34.704
+      }
+    },
+    "C2|float32|o1": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.546,
+        "cold_jit_s": 5.365,
+        "stage_gpu_ms": {
+          "median": 1.39878,
+          "q25": 1.39366,
+          "q75": 1.40542,
+          "iqr": 0.01176,
+          "mean": 1.39939,
+          "min": 1.3865,
+          "max": 1.4121
+        },
+        "cum_gpu_ms": {
+          "median": 1.93331,
+          "q25": 1.92714,
+          "q75": 1.93995,
+          "iqr": 0.01282,
+          "mean": 1.924,
+          "min": 1.84627,
+          "max": 1.94845
+        },
+        "peak_alloc_mib": 1314.85,
+        "peak_reserved_mib": 1574.0,
+        "base_alloc_mib": 963.47,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": false
+        },
+        "total_wall_s": 31.299
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.928,
+        "cold_jit_s": 0.018,
+        "stage_gpu_ms": {
+          "median": 1.24518,
+          "q25": 1.24211,
+          "q75": 1.24774,
+          "iqr": 0.00563,
+          "mean": 1.24538,
+          "min": 1.23494,
+          "max": 1.2544
+        },
+        "cum_gpu_ms": {
+          "median": 1.75923,
+          "q25": 1.73619,
+          "q75": 1.76326,
+          "iqr": 0.02707,
+          "mean": 1.74852,
+          "min": 1.70573,
+          "max": 1.76742
+        },
+        "peak_alloc_mib": 1314.85,
+        "peak_reserved_mib": 1572.0,
+        "base_alloc_mib": 963.46,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 31.055
+      }
+    },
+    "C2|float32|o2": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.508,
+        "cold_jit_s": 2.855,
+        "stage_gpu_ms": {
+          "median": 2.63782,
+          "q25": 2.62758,
+          "q75": 2.64038,
+          "iqr": 0.0128,
+          "mean": 2.62626,
+          "min": 2.58026,
+          "max": 2.64294
+        },
+        "cum_gpu_ms": {
+          "median": 4.57216,
+          "q25": 4.54656,
+          "q75": 4.57421,
+          "iqr": 0.02765,
+          "mean": 4.56342,
+          "min": 4.51277,
+          "max": 4.62848
+        },
+        "peak_alloc_mib": 1973.55,
+        "peak_reserved_mib": 2194.0,
+        "base_alloc_mib": 1279.12,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 26.64
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 9.329,
+        "cold_jit_s": 0.06,
+        "stage_gpu_ms": {
+          "median": 2.46579,
+          "q25": 2.45658,
+          "q75": 2.49637,
+          "iqr": 0.03979,
+          "mean": 2.47407,
+          "min": 2.42995,
+          "max": 2.52928
+        },
+        "cum_gpu_ms": {
+          "median": 4.20659,
+          "q25": 4.17683,
+          "q75": 4.2423,
+          "iqr": 0.06547,
+          "mean": 4.21535,
+          "min": 4.1695,
+          "max": 4.28118
+        },
+        "peak_alloc_mib": 1973.54,
+        "peak_reserved_mib": 2192.0,
+        "base_alloc_mib": 1279.12,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 32.516
+      }
+    },
+    "C2|float64|o0": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "te3nn_auto",
+        "order": 0,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.418,
+        "cold_jit_s": 5.638,
+        "stage_gpu_ms": {
+          "median": 3.50106,
+          "q25": 3.49901,
+          "q75": 3.50734,
+          "iqr": 0.00834,
+          "mean": 3.50498,
+          "min": 3.49286,
+          "max": 3.52358
+        },
+        "cum_gpu_ms": {
+          "median": 3.50106,
+          "q25": 3.49901,
+          "q75": 3.50734,
+          "iqr": 0.00834,
+          "mean": 3.50498,
+          "min": 3.49286,
+          "max": 3.52358
+        },
+        "peak_alloc_mib": 792.28,
+        "peak_reserved_mib": 1264.0,
+        "base_alloc_mib": 739.03,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": false
+        },
+        "total_wall_s": 32.119
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "luna",
+        "order": 0,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.668,
+        "cold_jit_s": 0.011,
+        "stage_gpu_ms": {
+          "median": 3.44166,
+          "q25": 3.42416,
+          "q75": 3.46254,
+          "iqr": 0.03838,
+          "mean": 3.44528,
+          "min": 3.41117,
+          "max": 3.48672
+        },
+        "cum_gpu_ms": {
+          "median": 3.44166,
+          "q25": 3.42416,
+          "q75": 3.46254,
+          "iqr": 0.03838,
+          "mean": 3.44528,
+          "min": 3.41117,
+          "max": 3.48672
+        },
+        "peak_alloc_mib": 792.24,
+        "peak_reserved_mib": 1262.0,
+        "base_alloc_mib": 738.99,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float64",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 33.527
+      }
+    },
+    "C2|float64|o1": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "te3nn_auto",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.507,
+        "cold_jit_s": 6.445,
+        "stage_gpu_ms": {
+          "median": 8.61184,
+          "q25": 8.60211,
+          "q75": 9.40237,
+          "iqr": 0.80026,
+          "mean": 8.93947,
+          "min": 8.57312,
+          "max": 9.41056
+        },
+        "cum_gpu_ms": {
+          "median": 12.23149,
+          "q25": 12.20042,
+          "q75": 13.00992,
+          "iqr": 0.8095,
+          "mean": 12.5398,
+          "min": 12.16205,
+          "max": 13.01606
+        },
+        "peak_alloc_mib": 2646.77,
+        "peak_reserved_mib": 3124.0,
+        "base_alloc_mib": 1925.78,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 33.868
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "luna",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 9.304,
+        "cold_jit_s": 0.035,
+        "stage_gpu_ms": {
+          "median": 7.96467,
+          "q25": 7.64109,
+          "q75": 7.97645,
+          "iqr": 0.33536,
+          "mean": 7.8399,
+          "min": 7.5265,
+          "max": 7.98822
+        },
+        "cum_gpu_ms": {
+          "median": 11.45856,
+          "q25": 11.03155,
+          "q75": 11.48058,
+          "iqr": 0.44902,
+          "mean": 11.28646,
+          "min": 10.81536,
+          "max": 11.52384
+        },
+        "peak_alloc_mib": 2660.22,
+        "peak_reserved_mib": 3122.0,
+        "base_alloc_mib": 1925.74,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float64",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 33.438
+      }
+    },
+    "C2|float64|o2": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "te3nn_auto",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.612,
+        "cold_jit_s": 7.109,
+        "stage_gpu_ms": {
+          "median": 18.5856,
+          "q25": 18.57434,
+          "q75": 18.59174,
+          "iqr": 0.01741,
+          "mean": 18.56352,
+          "min": 18.38387,
+          "max": 18.6072
+        },
+        "cum_gpu_ms": {
+          "median": 30.09024,
+          "q25": 30.07742,
+          "q75": 30.7244,
+          "iqr": 0.64698,
+          "mean": 30.31178,
+          "min": 29.79533,
+          "max": 30.89613
+        },
+        "peak_alloc_mib": 3980.84,
+        "peak_reserved_mib": 4364.0,
+        "base_alloc_mib": 2557.09,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 34.295
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "luna",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.895,
+        "cold_jit_s": 0.103,
+        "stage_gpu_ms": {
+          "median": 17.3568,
+          "q25": 17.35424,
+          "q75": 17.53514,
+          "iqr": 0.1809,
+          "mean": 17.43858,
+          "min": 17.34758,
+          "max": 17.54214
+        },
+        "cum_gpu_ms": {
+          "median": 28.13542,
+          "q25": 28.11648,
+          "q75": 28.39486,
+          "iqr": 0.27838,
+          "mean": 28.24319,
+          "min": 28.05043,
+          "max": 28.41286
+        },
+        "peak_alloc_mib": 3944.37,
+        "peak_reserved_mib": 4362.0,
+        "base_alloc_mib": 2557.04,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float64",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 33.539
+      }
+    },
+    "C2|float64|o3": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "te3nn_auto",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.503,
+        "cold_jit_s": 20.666,
+        "stage_gpu_ms": {
+          "median": 45.58234,
+          "q25": 45.53715,
+          "q75": 45.59872,
+          "iqr": 0.06157,
+          "mean": 45.57365,
+          "min": 45.50656,
+          "max": 45.66221
+        },
+        "cum_gpu_ms": {
+          "median": 76.08832,
+          "q25": 75.42363,
+          "q75": 76.16547,
+          "iqr": 0.74184,
+          "mean": 75.89133,
+          "min": 75.35719,
+          "max": 76.21907
+        },
+        "peak_alloc_mib": 6035.89,
+        "peak_reserved_mib": 6224.0,
+        "base_alloc_mib": 3241.64,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 48.972
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C2",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "luna",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 7.632,
+        "cold_jit_s": 0.243,
+        "stage_gpu_ms": {
+          "median": 43.80877,
+          "q25": 43.76883,
+          "q75": 43.87384,
+          "iqr": 0.10501,
+          "mean": 43.81565,
+          "min": 43.65722,
+          "max": 43.95418
+        },
+        "cum_gpu_ms": {
+          "median": 71.92653,
+          "q25": 71.91501,
+          "q75": 71.99539,
+          "iqr": 0.08038,
+          "mean": 71.93935,
+          "min": 71.77113,
+          "max": 72.07834
+        },
+        "peak_alloc_mib": 6089.85,
+        "peak_reserved_mib": 6222.0,
+        "base_alloc_mib": 3241.6,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float64",
+          "weight_numel": 2176,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 19.116
+      }
+    },
+    "C4|float64|o0": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "te3nn_auto",
+        "order": 0,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 0.615,
+        "cold_jit_s": 4.487,
+        "stage_gpu_ms": {
+          "median": 11.12166,
+          "q25": 10.48822,
+          "q75": 11.13488,
+          "iqr": 0.64666,
+          "mean": 10.84777,
+          "min": 10.46733,
+          "max": 11.14522
+        },
+        "cum_gpu_ms": {
+          "median": 11.12166,
+          "q25": 10.48822,
+          "q75": 11.13488,
+          "iqr": 0.64666,
+          "mean": 10.84777,
+          "min": 10.46733,
+          "max": 11.14522
+        },
+        "peak_alloc_mib": 2151.41,
+        "peak_reserved_mib": 3404.0,
+        "base_alloc_mib": 2002.91,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": false
+        },
+        "total_wall_s": 14.508
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "luna",
+        "order": 0,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 3.593,
+        "cold_jit_s": 0.03,
+        "stage_gpu_ms": {
+          "median": 10.02701,
+          "q25": 10.00331,
+          "q75": 10.03818,
+          "iqr": 0.03486,
+          "mean": 10.01943,
+          "min": 9.96454,
+          "max": 10.05875
+        },
+        "cum_gpu_ms": {
+          "median": 10.02701,
+          "q25": 10.00331,
+          "q75": 10.03818,
+          "iqr": 0.03486,
+          "mean": 10.01943,
+          "min": 9.96454,
+          "max": 10.05875
+        },
+        "peak_alloc_mib": 2151.24,
+        "peak_reserved_mib": 3402.0,
+        "base_alloc_mib": 2002.74,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float64",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 13.933
+      }
+    },
+    "C4|float64|o1": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "te3nn_auto",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 0.894,
+        "cold_jit_s": 6.72,
+        "stage_gpu_ms": {
+          "median": 24.78182,
+          "q25": 24.76083,
+          "q75": 24.8023,
+          "iqr": 0.04147,
+          "mean": 24.82375,
+          "min": 24.69786,
+          "max": 25.14022
+        },
+        "cum_gpu_ms": {
+          "median": 35.22662,
+          "q25": 35.18566,
+          "q75": 35.31366,
+          "iqr": 0.128,
+          "mean": 35.29644,
+          "min": 35.11808,
+          "max": 35.70586
+        },
+        "peak_alloc_mib": 7168.76,
+        "peak_reserved_mib": 8432.0,
+        "base_alloc_mib": 5206.41,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 17.506
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "luna",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 2.994,
+        "cold_jit_s": 0.076,
+        "stage_gpu_ms": {
+          "median": 22.74509,
+          "q25": 22.73894,
+          "q75": 22.74816,
+          "iqr": 0.00922,
+          "mean": 22.76982,
+          "min": 22.73485,
+          "max": 22.97958
+        },
+        "cum_gpu_ms": {
+          "median": 32.71066,
+          "q25": 32.68232,
+          "q75": 32.73408,
+          "iqr": 0.05176,
+          "mean": 32.73812,
+          "min": 32.6305,
+          "max": 33.06189
+        },
+        "peak_alloc_mib": 7198.37,
+        "peak_reserved_mib": 8430.0,
+        "base_alloc_mib": 5206.24,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float64",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 12.159
+      }
+    },
+    "C4|float64|o2": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "te3nn_auto",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.149,
+        "cold_jit_s": 8.853,
+        "stage_gpu_ms": {
+          "median": 57.11769,
+          "q25": 57.10285,
+          "q75": 57.126,
+          "iqr": 0.02315,
+          "mean": 57.11628,
+          "min": 57.09312,
+          "max": 57.15149
+        },
+        "cum_gpu_ms": {
+          "median": 92.33817,
+          "q25": 92.31718,
+          "q75": 92.35803,
+          "iqr": 0.04085,
+          "mean": 92.334,
+          "min": 92.26445,
+          "max": 92.38631
+        },
+        "peak_alloc_mib": 10762.79,
+        "peak_reserved_mib": 11784.0,
+        "base_alloc_mib": 6910.97,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 30.103
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "luna",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 7.87,
+        "cold_jit_s": 0.213,
+        "stage_gpu_ms": {
+          "median": 52.91315,
+          "q25": 52.91162,
+          "q75": 52.9153,
+          "iqr": 0.00368,
+          "mean": 52.91483,
+          "min": 52.90906,
+          "max": 52.92646
+        },
+        "cum_gpu_ms": {
+          "median": 85.64317,
+          "q25": 85.62376,
+          "q75": 85.65944,
+          "iqr": 0.03568,
+          "mean": 85.63677,
+          "min": 85.56739,
+          "max": 85.67895
+        },
+        "peak_alloc_mib": 10762.62,
+        "peak_reserved_mib": 11782.0,
+        "base_alloc_mib": 6910.79,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float64",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 20.464
+      }
+    },
+    "C4|float64|o3": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "te3nn_auto",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 0.486,
+        "cold_jit_s": 34.548,
+        "stage_gpu_ms": {
+          "median": 141.01402,
+          "q25": 140.96486,
+          "q75": 141.03245,
+          "iqr": 0.06759,
+          "mean": 141.00504,
+          "min": 140.93517,
+          "max": 141.09184
+        },
+        "cum_gpu_ms": {
+          "median": 233.42183,
+          "q25": 233.33987,
+          "q75": 233.47964,
+          "iqr": 0.13977,
+          "mean": 233.41372,
+          "min": 233.29076,
+          "max": 233.5826
+        },
+        "peak_alloc_mib": 16319.17,
+        "peak_reserved_mib": 16812.0,
+        "base_alloc_mib": 8764.02,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 49.702
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C4",
+        "graph": "omat-768",
+        "dtype": "float64",
+        "backend": "luna",
+        "order": 3,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 3.043,
+        "cold_jit_s": 0.481,
+        "stage_gpu_ms": {
+          "median": 139.72173,
+          "q25": 139.62701,
+          "q75": 139.76474,
+          "iqr": 0.13773,
+          "mean": 139.7056,
+          "min": 139.53741,
+          "max": 139.90822
+        },
+        "cum_gpu_ms": {
+          "median": 225.46404,
+          "q25": 225.35988,
+          "q75": 225.55387,
+          "iqr": 0.19399,
+          "mean": 225.45307,
+          "min": 225.27078,
+          "max": 225.60564
+        },
+        "peak_alloc_mib": 16511.0,
+        "peak_reserved_mib": 16810.0,
+        "base_alloc_mib": 8763.85,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float64",
+          "weight_numel": 5888,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 18.201
+      }
+    },
+    "C7|float32|o0": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C7",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 0,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 0.892,
+        "cold_jit_s": 12.741,
+        "stage_gpu_ms": {
+          "median": 0.8408,
+          "q25": 0.84013,
+          "q75": 0.8428,
+          "iqr": 0.00267,
+          "mean": 0.84232,
+          "min": 0.83866,
+          "max": 0.85504
+        },
+        "cum_gpu_ms": {
+          "median": 0.8408,
+          "q25": 0.84013,
+          "q75": 0.8428,
+          "iqr": 0.00267,
+          "mean": 0.84232,
+          "min": 0.83866,
+          "max": 0.85504
+        },
+        "peak_alloc_mib": 628.16,
+        "peak_reserved_mib": 908.0,
+        "base_alloc_mib": 569.57,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 3104,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": false
+        },
+        "total_wall_s": 23.005
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C7",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 0,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 3.288,
+        "cold_jit_s": 0.003,
+        "stage_gpu_ms": {
+          "median": 0.70246,
+          "q25": 0.70142,
+          "q75": 0.70349,
+          "iqr": 0.00206,
+          "mean": 0.70321,
+          "min": 0.70038,
+          "max": 0.71475
+        },
+        "cum_gpu_ms": {
+          "median": 0.70246,
+          "q25": 0.70142,
+          "q75": 0.70349,
+          "iqr": 0.00206,
+          "mean": 0.70321,
+          "min": 0.70038,
+          "max": 0.71475
+        },
+        "peak_alloc_mib": 628.03,
+        "peak_reserved_mib": 906.0,
+        "base_alloc_mib": 569.44,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 3104,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 12.378
+      }
+    },
+    "C7|float32|o1": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C7",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 0.843,
+        "cold_jit_s": 24.431,
+        "stage_gpu_ms": {
+          "median": 2.11046,
+          "q25": 2.10688,
+          "q75": 2.12224,
+          "iqr": 0.01536,
+          "mean": 2.11355,
+          "min": 2.1033,
+          "max": 2.12787
+        },
+        "cum_gpu_ms": {
+          "median": 3.06483,
+          "q25": 3.05971,
+          "q75": 3.07251,
+          "iqr": 0.0128,
+          "mean": 3.05537,
+          "min": 2.98269,
+          "max": 3.08941
+        },
+        "peak_alloc_mib": 1955.86,
+        "peak_reserved_mib": 2234.0,
+        "base_alloc_mib": 1394.97,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 3104,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 34.468
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C7",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 3.291,
+        "cold_jit_s": 0.136,
+        "stage_gpu_ms": {
+          "median": 1.8944,
+          "q25": 1.89082,
+          "q75": 1.8955,
+          "iqr": 0.00469,
+          "mean": 1.89332,
+          "min": 1.88621,
+          "max": 1.89952
+        },
+        "cum_gpu_ms": {
+          "median": 2.6583,
+          "q25": 2.65502,
+          "q75": 2.66086,
+          "iqr": 0.00584,
+          "mean": 2.65273,
+          "min": 2.61213,
+          "max": 2.66342
+        },
+        "peak_alloc_mib": 1953.35,
+        "peak_reserved_mib": 2232.0,
+        "base_alloc_mib": 1394.84,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 3104,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 11.682
+      }
+    },
+    "C7|float32|o2": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C7",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 0.818,
+        "cold_jit_s": 78.219,
+        "stage_gpu_ms": {
+          "median": 4.3303,
+          "q25": 4.32896,
+          "q75": 4.3351,
+          "iqr": 0.00614,
+          "mean": 4.33185,
+          "min": 4.32435,
+          "max": 4.34074
+        },
+        "cum_gpu_ms": {
+          "median": 7.40659,
+          "q25": 7.39523,
+          "q75": 7.42246,
+          "iqr": 0.02723,
+          "mean": 7.40841,
+          "min": 7.38509,
+          "max": 7.4281
+        },
+        "peak_alloc_mib": 2916.57,
+        "peak_reserved_mib": 3118.0,
+        "base_alloc_mib": 1846.03,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 3104,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 88.979
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C7",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.916,
+        "cold_jit_s": 0.515,
+        "stage_gpu_ms": {
+          "median": 4.05606,
+          "q25": 4.05453,
+          "q75": 4.06429,
+          "iqr": 0.00976,
+          "mean": 4.05907,
+          "min": 4.04275,
+          "max": 4.07859
+        },
+        "cum_gpu_ms": {
+          "median": 6.71408,
+          "q25": 6.70362,
+          "q75": 6.73675,
+          "iqr": 0.03314,
+          "mean": 6.71798,
+          "min": 6.67546,
+          "max": 6.76224
+        },
+        "peak_alloc_mib": 2924.32,
+        "peak_reserved_mib": 3116.0,
+        "base_alloc_mib": 1845.9,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 3104,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 34.6
+      }
+    },
+    "C8|float32|o0": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C8",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 0,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 0.873,
+        "cold_jit_s": 16.193,
+        "stage_gpu_ms": {
+          "median": 1.77664,
+          "q25": 1.77568,
+          "q75": 1.7787,
+          "iqr": 0.00302,
+          "mean": 1.77804,
+          "min": 1.77459,
+          "max": 1.79098
+        },
+        "cum_gpu_ms": {
+          "median": 1.77664,
+          "q25": 1.77568,
+          "q75": 1.7787,
+          "iqr": 0.00302,
+          "mean": 1.77804,
+          "min": 1.77459,
+          "max": 1.79098
+        },
+        "peak_alloc_mib": 1344.87,
+        "peak_reserved_mib": 1916.0,
+        "base_alloc_mib": 1216.34,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 6624,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": false
+        },
+        "total_wall_s": 27.217
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C8",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 0,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 3.201,
+        "cold_jit_s": 0.006,
+        "stage_gpu_ms": {
+          "median": 1.55955,
+          "q25": 1.55838,
+          "q75": 1.56011,
+          "iqr": 0.00173,
+          "mean": 1.56051,
+          "min": 1.55648,
+          "max": 1.57373
+        },
+        "cum_gpu_ms": {
+          "median": 1.55955,
+          "q25": 1.55838,
+          "q75": 1.56011,
+          "iqr": 0.00173,
+          "mean": 1.56051,
+          "min": 1.55648,
+          "max": 1.57373
+        },
+        "peak_alloc_mib": 1344.65,
+        "peak_reserved_mib": 1914.0,
+        "base_alloc_mib": 1216.12,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 6624,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 13.038
+      }
+    },
+    "C8|float32|o1": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C8",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 1.895,
+        "cold_jit_s": 42.163,
+        "stage_gpu_ms": {
+          "median": 4.36122,
+          "q25": 4.35046,
+          "q75": 4.37722,
+          "iqr": 0.02675,
+          "mean": 4.36243,
+          "min": 4.33357,
+          "max": 4.38995
+        },
+        "cum_gpu_ms": {
+          "median": 6.22675,
+          "q25": 6.18598,
+          "q75": 6.23858,
+          "iqr": 0.05259,
+          "mean": 6.21306,
+          "min": 6.13581,
+          "max": 6.26141
+        },
+        "peak_alloc_mib": 4151.65,
+        "peak_reserved_mib": 4748.0,
+        "base_alloc_mib": 2973.04,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 6624,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 71.914
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C8",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 1,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 8.54,
+        "cold_jit_s": 0.137,
+        "stage_gpu_ms": {
+          "median": 4.25165,
+          "q25": 4.24962,
+          "q75": 4.25728,
+          "iqr": 0.00766,
+          "mean": 4.25276,
+          "min": 4.24448,
+          "max": 4.26291
+        },
+        "cum_gpu_ms": {
+          "median": 5.86752,
+          "q25": 5.86394,
+          "q75": 5.87264,
+          "iqr": 0.0087,
+          "mean": 5.86379,
+          "min": 5.8153,
+          "max": 5.88051
+        },
+        "peak_alloc_mib": 4171.68,
+        "peak_reserved_mib": 4746.0,
+        "base_alloc_mib": 2972.82,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 6624,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 29.421
+      }
+    },
+    "C8|float32|o2": {
+      "te3nn_auto": {
+        "status": "OK",
+        "case": "C8",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "te3nn_auto",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 0.843,
+        "cold_jit_s": 84.04,
+        "stage_gpu_ms": {
+          "median": 9.32045,
+          "q25": 9.31686,
+          "q75": 9.32352,
+          "iqr": 0.00666,
+          "mean": 9.31992,
+          "min": 9.30611,
+          "max": 9.33206
+        },
+        "cum_gpu_ms": {
+          "median": 15.55837,
+          "q25": 15.53698,
+          "q75": 15.5689,
+          "iqr": 0.03192,
+          "mean": 15.55124,
+          "min": 15.49517,
+          "max": 15.59859
+        },
+        "peak_alloc_mib": 6195.92,
+        "peak_reserved_mib": 6636.0,
+        "base_alloc_mib": 3930.91,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "te3nn_auto",
+          "resolved_backend": "triton",
+          "weight_numel": 6624,
+          "edge_permutation": false,
+          "last_impl": "triton",
+          "fallback_reason": "",
+          "fork_workers_active": true
+        },
+        "total_wall_s": 94.865
+      },
+      "luna": {
+        "status": "OK",
+        "case": "C8",
+        "graph": "omat-768",
+        "dtype": "float32",
+        "backend": "luna",
+        "order": 2,
+        "gpu_name": "NVIDIA GeForce RTX 4090",
+        "pre_cell_mem_allocated": 0,
+        "pre_cell_mem_reserved": 0,
+        "build_s": 9.868,
+        "cold_jit_s": 0.564,
+        "stage_gpu_ms": {
+          "median": 8.16349,
+          "q25": 8.15872,
+          "q75": 8.17603,
+          "iqr": 0.01731,
+          "mean": 8.16871,
+          "min": 8.15338,
+          "max": 8.19814
+        },
+        "cum_gpu_ms": {
+          "median": 14.02547,
+          "q25": 14.02163,
+          "q75": 14.04643,
+          "iqr": 0.0248,
+          "mean": 14.03035,
+          "min": 13.98666,
+          "max": 14.06259
+        },
+        "peak_alloc_mib": 6215.95,
+        "peak_reserved_mib": 6634.0,
+        "base_alloc_mib": 3930.69,
+        "repeat_uint8_diff_bytes": 0,
+        "repeat_mismatch_tensors": 0,
+        "meta": {
+          "backend": "luna",
+          "class": "TensorProductConv",
+          "dtype": "torch.float32",
+          "weight_numel": 6624,
+          "edge_permutation": false,
+          "sorted_by": "dst",
+          "weight_layout": "e3nn",
+          "path_weight_error": 0.0
+        },
+        "total_wall_s": 35.628
+      }
+    }
+  },
+  "o3_forkjoin_vs_serial": {
+    "C1|float32|o3": {
+      "forkjoin": {
+        "status": "OK",
+        "case": "C1",
+        "dtype": "float32",
+        "mode_label": "forkjoin",
+        "order": 3,
+        "fork_workers_active": true,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0
+      },
+      "serial": {
+        "status": "OK",
+        "case": "C1",
+        "dtype": "float32",
+        "mode_label": "serial",
+        "order": 3,
+        "fork_workers_active": false,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0,
+        "vs_forkjoin_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "vs_forkjoin_total_diff_bytes": 0
+      },
+      "zero_differing_uint8_bytes": true
+    },
+    "C4|float32|o3": {
+      "forkjoin": {
+        "status": "OK",
+        "case": "C4",
+        "dtype": "float32",
+        "mode_label": "forkjoin",
+        "order": 3,
+        "fork_workers_active": true,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0
+      },
+      "serial": {
+        "status": "OK",
+        "case": "C4",
+        "dtype": "float32",
+        "mode_label": "serial",
+        "order": 3,
+        "fork_workers_active": false,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0,
+        "vs_forkjoin_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "vs_forkjoin_total_diff_bytes": 0
+      },
+      "zero_differing_uint8_bytes": true
+    },
+    "C6|float32|o3": {
+      "forkjoin": {
+        "status": "OK",
+        "case": "C6",
+        "dtype": "float32",
+        "mode_label": "forkjoin",
+        "order": 3,
+        "fork_workers_active": true,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0
+      },
+      "serial": {
+        "status": "OK",
+        "case": "C6",
+        "dtype": "float32",
+        "mode_label": "serial",
+        "order": 3,
+        "fork_workers_active": false,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0,
+        "vs_forkjoin_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "vs_forkjoin_total_diff_bytes": 0
+      },
+      "zero_differing_uint8_bytes": true
+    },
+    "C2|float64|o3": {
+      "forkjoin": {
+        "status": "OK",
+        "case": "C2",
+        "dtype": "float64",
+        "mode_label": "forkjoin",
+        "order": 3,
+        "fork_workers_active": true,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0
+      },
+      "serial": {
+        "status": "OK",
+        "case": "C2",
+        "dtype": "float64",
+        "mode_label": "serial",
+        "order": 3,
+        "fork_workers_active": false,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0,
+        "vs_forkjoin_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "vs_forkjoin_total_diff_bytes": 0
+      },
+      "zero_differing_uint8_bytes": true
+    },
+    "C2|float32|o3": {
+      "forkjoin": {
+        "status": "OK",
+        "case": "C2",
+        "dtype": "float32",
+        "mode_label": "forkjoin",
+        "order": 3,
+        "fork_workers_active": true,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0
+      },
+      "serial": {
+        "status": "OK",
+        "case": "C2",
+        "dtype": "float32",
+        "mode_label": "serial",
+        "order": 3,
+        "fork_workers_active": false,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0,
+        "vs_forkjoin_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "vs_forkjoin_total_diff_bytes": 0
+      },
+      "zero_differing_uint8_bytes": true
+    },
+    "C4|float64|o3": {
+      "forkjoin": {
+        "status": "OK",
+        "case": "C4",
+        "dtype": "float64",
+        "mode_label": "forkjoin",
+        "order": 3,
+        "fork_workers_active": true,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0
+      },
+      "serial": {
+        "status": "OK",
+        "case": "C4",
+        "dtype": "float64",
+        "mode_label": "serial",
+        "order": 3,
+        "fork_workers_active": false,
+        "repeat_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "repeat_total_diff_bytes": 0,
+        "vs_forkjoin_uint8_diff_bytes": {
+          "o3_g": 0,
+          "o3_x": 0,
+          "o3_y": 0,
+          "o3_w": 0,
+          "o3_rx": 0,
+          "o3_ry": 0,
+          "o3_rw": 0
+        },
+        "vs_forkjoin_total_diff_bytes": 0
+      },
+      "zero_differing_uint8_bytes": true
+    }
+  },
+  "o3_nvml_200_step": {
+    "C2": {
+      "status": "OK",
+      "case": "C2",
+      "dtype": "float32",
+      "steps": 200,
+      "mode_label": "forkjoin",
+      "pre_cell_mem_allocated": 0,
+      "nvml_baseline_mib": 2972.0,
+      "nvml_peak_mib": 2972.0,
+      "nvml_drift_peak_mib": 0.0,
+      "nvml_after_sync_mib": 2972.0,
+      "nvml_drift_after_sync_mib": 0.0,
+      "fork_workers_active": true,
+      "zero_mib_drift": true
+    },
+    "C4": {
+      "status": "OK",
+      "case": "C4",
+      "dtype": "float32",
+      "steps": 200,
+      "mode_label": "forkjoin",
+      "pre_cell_mem_allocated": 0,
+      "nvml_baseline_mib": 7200.0,
+      "nvml_peak_mib": 7200.0,
+      "nvml_drift_peak_mib": 0.0,
+      "nvml_after_sync_mib": 7200.0,
+      "nvml_drift_after_sync_mib": 0.0,
+      "fork_workers_active": true,
+      "zero_mib_drift": true
+    }
+  },
+  "live_cubin_audit": {
+    "C1|float32|o3": {
+      "status": "OK",
+      "case": "C1",
+      "dtype": "float32",
+      "order": 3,
+      "num_kernels": 7,
+      "num_a3_kernels": 1,
+      "num_a6_kernels": 1,
+      "num_bcd2_kernels": 2,
+      "num_bcd3_kernels": 3,
+      "a6_present": true,
+      "bcd3_present": true,
+      "all_ptx_available": true,
+      "all_zero_spills": true,
+      "all_zero_ptx_atomics": true,
+      "a6_zero_smem": true,
+      "bcd3_zero_smem": true,
+      "max_regs": 168,
+      "kernels": [
+        {
+          "name": "sform_a3_164b1d4ab1bc0c42",
+          "n_regs": 96,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 96,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_a6_0847e76e5f6ab8c1",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_23f6af4eb8f31d41_0",
+          "n_regs": 80,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 80,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_23f6af4eb8f31d41_1",
+          "n_regs": 80,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 80,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_23f6af4eb8f31d41_all_0",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_23f6af4eb8f31d41_all_1",
+          "n_regs": 140,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 140,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_23f6af4eb8f31d41_all_2",
+          "n_regs": 80,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 80,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        }
+      ],
+      "resource_checks_pass": true
+    },
+    "C4|float32|o3": {
+      "status": "OK",
+      "case": "C4",
+      "dtype": "float32",
+      "order": 3,
+      "num_kernels": 8,
+      "num_a3_kernels": 1,
+      "num_a6_kernels": 1,
+      "num_bcd2_kernels": 2,
+      "num_bcd3_kernels": 4,
+      "a6_present": true,
+      "bcd3_present": true,
+      "all_ptx_available": true,
+      "all_zero_spills": true,
+      "all_zero_ptx_atomics": true,
+      "a6_zero_smem": true,
+      "bcd3_zero_smem": true,
+      "max_regs": 255,
+      "kernels": [
+        {
+          "name": "sform_a3_10e14d9478e572b9",
+          "n_regs": 119,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 2,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 119,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_a6_7a1e54790e433ed7",
+          "n_regs": 161,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 161,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_5b1f06c7bd139e79_0",
+          "n_regs": 96,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 96,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_5b1f06c7bd139e79_1",
+          "n_regs": 96,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 96,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_all_0",
+          "n_regs": 255,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 255,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_all_1",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_all_2",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_all_3",
+          "n_regs": 96,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 96,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        }
+      ],
+      "resource_checks_pass": true
+    },
+    "C6|float32|o3": {
+      "status": "OK",
+      "case": "C6",
+      "dtype": "float32",
+      "order": 3,
+      "num_kernels": 10,
+      "num_a3_kernels": 1,
+      "num_a6_kernels": 1,
+      "num_bcd2_kernels": 2,
+      "num_bcd3_kernels": 6,
+      "a6_present": true,
+      "bcd3_present": true,
+      "all_ptx_available": true,
+      "all_zero_spills": true,
+      "all_zero_ptx_atomics": true,
+      "a6_zero_smem": true,
+      "bcd3_zero_smem": true,
+      "max_regs": 255,
+      "kernels": [
+        {
+          "name": "sform_a3_e2e4173634c6c7ef",
+          "n_regs": 222,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 4,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 222,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_a6_59d73ae7d8c86e1f",
+          "n_regs": 224,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 224,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_80113a590a880f5d_0",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_80113a590a880f5d_1",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_80113a590a880f5d_all_1",
+          "n_regs": 255,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 255,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_80113a590a880f5d_all_2",
+          "n_regs": 255,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 255,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_80113a590a880f5d_all_3",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_80113a590a880f5d_all_4",
+          "n_regs": 118,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 118,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_80113a590a880f5d_x_0",
+          "n_regs": 255,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 255,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_80113a590a880f5d_y_0",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        }
+      ],
+      "resource_checks_pass": true
+    },
+    "C2|float64|o3": {
+      "status": "OK",
+      "case": "C2",
+      "dtype": "float64",
+      "order": 3,
+      "num_kernels": 10,
+      "num_a3_kernels": 1,
+      "num_a6_kernels": 1,
+      "num_bcd2_kernels": 3,
+      "num_bcd3_kernels": 5,
+      "a6_present": true,
+      "bcd3_present": true,
+      "all_ptx_available": true,
+      "all_zero_spills": true,
+      "all_zero_ptx_atomics": true,
+      "a6_zero_smem": true,
+      "bcd3_zero_smem": true,
+      "max_regs": 232,
+      "kernels": [
+        {
+          "name": "sform_a3_417d2100ba77a176",
+          "n_regs": 122,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 4,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 122,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_a6_bdb5354cde3d43eb",
+          "n_regs": 232,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 232,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_26d85dfdaa3703d0_0",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_26d85dfdaa3703d0_1",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_26d85dfdaa3703d0_2",
+          "n_regs": 80,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 80,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_26d85dfdaa3703d0_all_2",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_26d85dfdaa3703d0_x_0",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_26d85dfdaa3703d0_x_1",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_26d85dfdaa3703d0_y_0",
+          "n_regs": 230,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 230,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_26d85dfdaa3703d0_y_1",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        }
+      ],
+      "resource_checks_pass": true
+    },
+    "C2|float32|o3": {
+      "status": "OK",
+      "case": "C2",
+      "dtype": "float32",
+      "order": 3,
+      "num_kernels": 6,
+      "num_a3_kernels": 1,
+      "num_a6_kernels": 1,
+      "num_bcd2_kernels": 1,
+      "num_bcd3_kernels": 3,
+      "a6_present": true,
+      "bcd3_present": true,
+      "all_ptx_available": true,
+      "all_zero_spills": true,
+      "all_zero_ptx_atomics": true,
+      "a6_zero_smem": true,
+      "bcd3_zero_smem": true,
+      "max_regs": 255,
+      "kernels": [
+        {
+          "name": "sform_a3_9969a2ad88517206",
+          "n_regs": 89,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 4,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 89,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_a6_bdb5354cde3d43eb",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_26d85dfdaa3703d0_0",
+          "n_regs": 255,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 255,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_26d85dfdaa3703d0_all_0",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_26d85dfdaa3703d0_all_1",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_26d85dfdaa3703d0_all_2",
+          "n_regs": 96,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 96,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        }
+      ],
+      "resource_checks_pass": true
+    },
+    "C4|float64|o3": {
+      "status": "OK",
+      "case": "C4",
+      "dtype": "float64",
+      "order": 3,
+      "num_kernels": 13,
+      "num_a3_kernels": 1,
+      "num_a6_kernels": 1,
+      "num_bcd2_kernels": 4,
+      "num_bcd3_kernels": 7,
+      "a6_present": true,
+      "bcd3_present": true,
+      "all_ptx_available": true,
+      "all_zero_spills": true,
+      "all_zero_ptx_atomics": true,
+      "a6_zero_smem": true,
+      "bcd3_zero_smem": true,
+      "max_regs": 255,
+      "kernels": [
+        {
+          "name": "sform_a3_55d3a64b1382da2f",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 4,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_a6_7a1e54790e433ed7",
+          "n_regs": 255,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 255,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_5b1f06c7bd139e79_0",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_5b1f06c7bd139e79_1",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_5b1f06c7bd139e79_2",
+          "n_regs": 128,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 128,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd2_5b1f06c7bd139e79_3",
+          "n_regs": 80,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 80,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_all_3",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_x_0",
+          "n_regs": 204,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 204,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_x_1",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_x_2",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_y_0",
+          "n_regs": 236,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 236,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_y_1",
+          "n_regs": 230,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 230,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        },
+        {
+          "name": "sform_bcd3_5b1f06c7bd139e79_y_2",
+          "n_regs": 168,
+          "n_spills": 0,
+          "metadata_shared_bytes": 0,
+          "num_warps": 1,
+          "num_stages": 1,
+          "ptx_available": true,
+          "ptx_atomic_count": 0,
+          "ptx_bar_sync_count": 0,
+          "ptx_atomics_sample": [],
+          "cubin": {
+            "reg": 168,
+            "stack_bytes": 0,
+            "local_bytes": 0,
+            "shared_bytes": 0,
+            "sass_stl_count": 0,
+            "sass_ldl_count": 0
+          }
+        }
+      ],
+      "resource_checks_pass": true
+    }
+  },
+  "total_wall_s": 698.21
+}

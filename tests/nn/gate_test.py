@@ -1,9 +1,9 @@
 import torch
 
-from e3nn.o3 import Irreps
-from e3nn.nn import Gate
-from e3nn.nn._gate import _Sortcut
-from e3nn.util.test import assert_equivariant, assert_auto_jitable, assert_normalized
+from te3nn.o3 import Irreps
+from te3nn.nn import Gate
+from te3nn.nn._gate import _Sortcut
+from te3nn.util.test import assert_equivariant, assert_auto_jitable, assert_normalized
 
 
 def test_gate():

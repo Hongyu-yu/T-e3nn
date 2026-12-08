@@ -1,6 +1,6 @@
 import pytest
 
-from e3nn.util import test
+from te3nn.util import test
 
 
 @pytest.fixture(autouse=True)
